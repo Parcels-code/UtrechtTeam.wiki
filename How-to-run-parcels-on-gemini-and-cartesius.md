@@ -46,7 +46,7 @@ module load netcdf`, `module load nco`. The documentation is very good! If you m
 * To use parcels, put the path to your parcels directory in your PYTHONPATH, e.g. put the following line in your .bashrc: `export PYTHONPATH="$PYTHONPATH:/home/pathtoyourparcelsdirectory"`.
 
 # Scratch-spaces
-There are two scratch directories: local and shared. You can create your own directory in the scratches as explained here: https://userinfo.surfsara.nl/systems/cartesius/filesystems. If you write data to scratch, write it to scratch-shared/yourname (not to scratch-local, which does not work).
+There are two scratch directories: local and shared. You can create your own directory in the scratches as explained here: https://userinfo.surfsara.nl/systems/cartesius/filesystems. If you write data to scratch, write it to scratch-shared/yourname (not to scratch-local, it does not work).
 
 # Special issue on submitting several jobs with parcels
 So far parcels can be run only in serial mode. Through the compilation there are some files created in your local scratch for each execution of parcels. It was found out that there can be conflicts at the execution of several runs. This is solved by putting a `sleep` command between the different executions. In this [example](files/Cartesiusexample.sh "Cartesiusexample.sh"), we do five runs, each at a different core (note the `&` at the end of the lines). 
