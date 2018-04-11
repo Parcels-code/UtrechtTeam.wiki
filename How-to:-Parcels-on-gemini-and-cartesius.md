@@ -4,6 +4,7 @@
 * If you don't want to do this again every time, create a config-file in ~/.ssh/
 
 ## Working with parcels
-There are two options to work with parcels on gemini:
-1. Use your local version, i.e. just as on your own computer. In order to do that, you need to add the parcels directory to your PYTHONPATH in your ~/.bashrc. E.g: `export PYTHONPATH="$PYTHONPATH:/home/staff/wichm003/parcels"`. In this case, use the  `-V` option for submitting jobs: `qsub -V jobscript.sh`
+There are two options to work with parcels on gemini: with your local parcels version or with the parcels module available on gemini. In either case, jobs need to be submitted with the `-V` option: `qsub -V jobscript.sh`.
+1. Use your local version, i.e. just as on your own computer. In order to do that, you need to add the parcels directory to your PYTHONPATH in your ~/.bashrc. E.g: `export PYTHONPATH="$PYTHONPATH:/home/staff/wichm003/parcels"`.
 2. Use the parcels module available on gemini. Type (or add to your .bashrc) the command `module load parcels`
+
