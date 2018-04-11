@@ -2,6 +2,7 @@
 ## How to connect to gemini?
 * Type ssh yoursolisid@gemini.science.uu.nl and enter your solis-password
 * If you don't want to do this again every time, create a config-file in ~/.ssh/
+* To disconnect, type `exit`
 
 ## Running jobs on gemini
 You can run your codes with python just as usual: python your_file.py. However, this will run the file on the front node, which is not good practice. You can use it for a very short test, but not for a large run. For larger runs, submit a job with qsub (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html). See this
@@ -20,8 +21,8 @@ You have only very limited space in your home directory on gemini. If you write 
 ## Copying files between your local computer and gemini
 Use `scp` or `rsync`. E.g. type on your local computer `scp wichm003@gemini.science.uu.nl:/home/staff/wichm003/file ./` to copy the file `file` to your computer.
 
-## The two nodes
-
+## The two nodes (important if you don't find your output files in scratch!)
+There are two nodes available on gemini, called **science-bs35** and **science-bs36**. After connecting to gemini, you will be logged in to bs35. Importantly, you have different scratch-directories on both nodes. If you just submit your job as explained above, either one of the nodes could be used, so check both scratch-directories if you are missing output files. If you want to submit to a specific node, use the `-l hostname=<nodename>` option: `qsub -l hostname=science-bs36 -V TestSubmit.sh`. Note that it might be necessary to load the parcels module from the same terminal window on the node you want to execute from. Also note that the parcels versions on both nodes are not necessarily the same.
 
 ## Working with parcels
 There are two options to work with parcels on gemini: with your local parcels version or with the parcels module available on gemini. In either case, jobs need to be submitted with the `-V` option: `qsub -V jobscript.sh`.
