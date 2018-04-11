@@ -38,7 +38,7 @@ If you have problems, ask the other people in the group. If they don't know, ask
 * Connect via `ssh yourcartesiusname@cartesius.surfsara.nl`
 
 # Using cartesius
-We use the `sbatch` command for job submission. There is a very good documentation available here: https://userinfo.surfsara.nl/systems/cartesius/usage.
+We use the `sbatch` command for job submission. There is a very good documentation available here: https://userinfo.surfsara.nl/systems/cartesius/usage. Read the important parts about the number of cores per node and the parameters that should be in your script.
 
 # Python, parcels and other modules
 * There are many modules available on cartesius, which have to be loaded before each session. Examples are python, netcdf and nco. To load them, enter the following lines or put them in your .bashrc: `module load python`, `
