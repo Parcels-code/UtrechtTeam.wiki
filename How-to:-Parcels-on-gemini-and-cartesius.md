@@ -7,6 +7,10 @@
 You can run your codes with python just as usual: python your_file.py. However, this will run the file on the front node, which is not good practice. You can use it for a very short test, but not for a large run. For larger runs, submit a job with qsub (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html). See this
 [example](files/examplejob.sh "examplejob.sh") for an example. To submit a job, use `qsub -V examplejob.sh`.
 
+## Useful commands for submitted jobs
+* `qstat` displays the jobs you are currently running
+* `qdel 123` to kill the job with id 123 (you can see the id when using qstat). You can of course only kill your own jobs.
+
 ## Working with parcels
 There are two options to work with parcels on gemini: with your local parcels version or with the parcels module available on gemini. In either case, jobs need to be submitted with the `-V` option: `qsub -V jobscript.sh`.
 1. Use your local version, i.e. just as on your own computer. In order to do that, you need to add the parcels directory to your PYTHONPATH in your ~/.bashrc. E.g: `export PYTHONPATH="$PYTHONPATH:/home/staff/wichm003/parcels"`.
