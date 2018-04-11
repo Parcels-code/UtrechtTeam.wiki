@@ -41,12 +41,12 @@ If you have problems, ask the other people in the group. If they don't know, ask
 We use the `sbatch` command for job submission. There is a very good documentation available here: https://userinfo.surfsara.nl/systems/cartesius/usage.
 
 # Python, parcels and other modules
-* There are many modules available on cartesius, which have to be loaded before each session. Examples are python, netcdf and nco. To load them, put the following lines in your .bashrc: `module load python`, `
+* There are many modules available on cartesius, which have to be loaded before each session. Examples are python, netcdf and nco. To load them, enter the following lines or put them in your .bashrc: `module load python`, `
 module load netcdf`, `module load nco`. The documentation is very good! If you miss a module, just google how to load it on cartesius. 
-* To use parcels, put the path to your parcels directory in your PYTHONPAYTH, e.g. put the following line in your .bashrc: `export PYTHONPATH="$PYTHONPATH:/home/pathtoyourparcelsdirectory"`.
+* To use parcels, put the path to your parcels directory in your PYTHONPATH, e.g. put the following line in your .bashrc: `export PYTHONPATH="$PYTHONPATH:/home/pathtoyourparcelsdirectory"`.
 
 # Scratch-spaces
-There are two scratch directories: local and shared. You can create your own directory in the scratches as explained here: https://userinfo.surfsara.nl/systems/cartesius/filesystems.
+There are two scratch directories: local and shared. You can create your own directory in the scratches as explained here: https://userinfo.surfsara.nl/systems/cartesius/filesystems. If you write data to scratch, write it to scratch-shared/yourname (not to scratch-local, which does not work).
 
-# Special issue on submitting several jobs of parcels
-So far parcels can be run only in serial mode. Through the compilation there are some files created in your local scratch for each execution of parcels. It was found out that there can be conflicts at the execution of several runs. This is solved by putting `sleep 5` between the different executions. In this [example](files/Cartesiusexample.sh "Cartesiusexample.sh"), we do five runs, each at a different core (note the `&` at the end of the lines). 
+# Special issue on submitting several jobs with parcels
+So far parcels can be run only in serial mode. Through the compilation there are some files created in your local scratch for each execution of parcels. It was found out that there can be conflicts at the execution of several runs. This is solved by putting a `sleep` command between the different executions. In this [example](files/Cartesiusexample.sh "Cartesiusexample.sh"), we do five runs, each at a different core (note the `&` at the end of the lines). 
