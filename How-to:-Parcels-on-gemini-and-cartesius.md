@@ -29,4 +29,24 @@ There are two options to work with parcels on gemini: with your local parcels ve
 1. Use your local version, i.e. just as on your own computer. In order to do that, you need to add the parcels directory to your PYTHONPATH in your ~/.bashrc. E.g: `export PYTHONPATH="$PYTHONPATH:/home/staff/wichm003/parcels"`.
 2. Use the parcels module available on gemini. Type (or add to your .bashrc) the command `module load parcels`. To display the available modules, type `module avail`. Other options for modules are displayed after logging in to gemini.  
 
+## Who is the expert
+If you have problems, ask the other people in the group. If they don't know, ask Carel: c.g.vanderwerf@uu.nl.
 
+# Cartesius
+## How to connect to cartesius?
+* You need an account. Ask the PI of your project to ask for one with an E-Mail to helpdesk@surfsara.nl.
+* Connect via `ssh yourcartesiusname@cartesius.surfsara.nl`
+
+# Using cartesius
+We use the `sbatch` command for job submission. There is a very good documentation available here: https://userinfo.surfsara.nl/systems/cartesius/usage.
+
+# Python, parcels and other modules
+* There are many modules available on cartesius, which have to be loaded before each session. Examples are python, netcdf and nco. To load them, put the following lines in your .bashrc: `module load python`, `
+module load netcdf`, `module load nco`. The documentation is very good! If you miss a module, just google how to load it on cartesius. 
+* To use parcels, put the path to your parcels directory in your PYTHONPAYTH, e.g. put the following line in your .bashrc: `export PYTHONPATH="$PYTHONPATH:/home/pathtoyourparcelsdirectory"`.
+
+# Scratch-spaces
+There are two scratch directories: local and shared. You can create your own directory in the scratches as explained here: https://userinfo.surfsara.nl/systems/cartesius/filesystems.
+
+# Special issue on submitting several jobs of parcels
+So far parcels can be run only in serial mode. Through the compilation there are some files created in your local scratch for each execution of parcels. If 
