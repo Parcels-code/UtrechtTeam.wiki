@@ -49,4 +49,4 @@ module load netcdf`, `module load nco`. The documentation is very good! If you m
 There are two scratch directories: local and shared. You can create your own directory in the scratches as explained here: https://userinfo.surfsara.nl/systems/cartesius/filesystems.
 
 # Special issue on submitting several jobs of parcels
-So far parcels can be run only in serial mode. Through the compilation there are some files created in your local scratch for each execution of parcels. If 
+So far parcels can be run only in serial mode. Through the compilation there are some files created in your local scratch for each execution of parcels. It was found out that there can be conflicts at the execution of several runs. This is solved by putting `sleep 5` between the different executions, see this [example](files/Cartesiusexample.sh "Cartesiusexample.sh")
