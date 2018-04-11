@@ -4,8 +4,8 @@
 * If you don't want to do this again every time, create a config-file in ~/.ssh/
 
 ## Running jobs on gemini
-You can run your codes with python just as usual: python your_file.py. However, this will run the file on the front node, which is not good practice. You can use it for a very short test, but not for a large run. For larger runs, submit a job with qsub (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html).
-[Example script](files/examplejob.sh "examplejob.sh")
+You can run your codes with python just as usual: python your_file.py. However, this will run the file on the front node, which is not good practice. You can use it for a very short test, but not for a large run. For larger runs, submit a job with qsub (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html). See this
+[example](files/examplejob.sh "examplejob.sh") for an example. To submit a job, use `qsub -V examplejob.sh`.
 
 ## Working with parcels
 There are two options to work with parcels on gemini: with your local parcels version or with the parcels module available on gemini. In either case, jobs need to be submitted with the `-V` option: `qsub -V jobscript.sh`.
