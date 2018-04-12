@@ -30,23 +30,26 @@ There are two options to work with parcels on gemini: with your local parcels ve
 2. Use the parcels module available on gemini. Type (or add to your .bashrc) the command `module load parcels`. To display the available modules, type `module avail`. Other options for modules are displayed after logging in to gemini.  
 
 ## In case of problems
-If you have problems, ask the other people in the group. If they don't know, ask Carel: c.g.vanderwerf@uu.nl.
+If you have problems, ask the other people in the group. If they don't know, ask Carel van der Werf.
 
 # Cartesius
 ## How to connect to cartesius?
 * You need an account. Ask the PI of your project to ask for one with an E-Mail to helpdesk@surfsara.nl.
 * Connect via `ssh yourcartesiusname@cartesius.surfsara.nl`
 
-# Using cartesius
+## Using cartesius
 We use the `sbatch` command for job submission. There is a very good documentation available here: https://userinfo.surfsara.nl/systems/cartesius/usage. Read the important parts about the number of cores per node and the parameters that should be in your script.
 
-# Python, parcels and other modules
+## Python, parcels and other modules
 * There are many modules available on cartesius, which have to be loaded before each session. Examples are python, netcdf and nco. To load them, enter the following lines or put them in your .bashrc: `module load python`, `
 module load netcdf`, `module load nco`. The documentation is very good! If you miss a module, just google how to load it on cartesius. 
 * To use parcels, put the path to your parcels directory in your PYTHONPATH, e.g. put the following line in your .bashrc: `export PYTHONPATH="$PYTHONPATH:/home/pathtoyourparcelsdirectory"`.
 
-# Scratch-spaces
+## Scratch-spaces
 There are two scratch directories: local and shared. You can create your own directory in the scratches as explained here: https://userinfo.surfsara.nl/systems/cartesius/filesystems. If you write data to scratch, write it to scratch-shared/yourname (not to scratch-local, it does not work).
 
-# Special issue on submitting several jobs with parcels
+## Special issue on submitting several jobs with parcels
 So far parcels can be run only in serial mode. Through the compilation there are some files created in your local scratch for each execution of parcels. It was found out that there can be conflicts at the execution of several runs. This is solved by putting a `sleep` command between the different executions. In this [example](files/Cartesiusexample.sh "Cartesiusexample.sh"), we do five runs, each at a different core (note the `&` at the end of the lines). 
+
+## In case of problems
+Surfsara has a very good helpdesk where you receive an answer usually within a few hours: helpdesk@surfsara.nl.
