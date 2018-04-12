@@ -52,7 +52,7 @@ There are two scratch directories: local and shared. You can create your own dir
 So far parcels can be run only in serial mode. Through the compilation there are some files created in your local scratch for each execution of parcels. It was found out that there can be conflicts at the execution of several runs. This is solved by putting a `sleep` command between the different executions. In this [example](files/Cartesiusexample.sh "Cartesiusexample.sh"), we do five runs, each at a different core (note the `&` at the end of the lines). 
 
 ## Hydrodynamic data on cartesius
-Our data is stored at `/projects/0/topios/`.
+Our data is stored at `/projects/0/topios`.
 
 ## In case of problems
 Surfsara has a very good helpdesk where you receive an answer usually within a few hours: helpdesk@surfsara.nl.
