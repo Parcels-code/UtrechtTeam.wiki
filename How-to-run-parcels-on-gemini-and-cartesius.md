@@ -29,6 +29,9 @@ There are two options to work with parcels on gemini: with your local parcels ve
 1. Use your local version, i.e. just as on your own computer. In order to do that, you need to add the parcels directory to your PYTHONPATH in your ~/.bashrc: `export PYTHONPATH="$PYTHONPATH:/home/staff/wichm003/parcels"`.
 2. Use the parcels module available on gemini. Type (or add to your .bashrc) the command `module load parcels`. To display the available modules, type `module avail`. Other options for modules are displayed after logging in to gemini.  
 
+## Remote access via Jupyter and a browser
+It is possible to access the gemini node directly via Jupyter. For that, install [miniconda](https://docs.conda.io/en/latest/miniconda.html) on your Gemini home account and additionally install the `jupyter` package. Then, follow [these steps](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL2_Jupyter-notebooks/Jupyter_on_Gemini.md) from the Python for Lunch group how to access jupyter on Gemini from your browser
+
 ## In case of problems
 If you have problems, ask the other people in the group. If they don't know, ask Carel van der Werf.
 
