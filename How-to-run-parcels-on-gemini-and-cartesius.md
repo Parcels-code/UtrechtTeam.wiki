@@ -32,6 +32,9 @@ There are two options to work with parcels on gemini: with your local parcels ve
 ## Remote access via Jupyter and a browser
 It is possible to access the gemini node directly via Jupyter. For that, install [miniconda](https://docs.conda.io/en/latest/miniconda.html) on your Gemini home account (to execute: type `bash MINICONDAINSTALLER.sh` and additionally install the [`jupyter lab`](https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html) and `parcels` package. Then, follow [these steps](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL2_Jupyter-notebooks/Jupyter_on_Gemini.md) from the Python for Lunch group how to access jupyter on Gemini from your browser. To know more about environments, jupyter notebooks and other things, have a look on [Python for Lunch Github](https://github.com/UU-IMAU/Python-for-lunch-Notebooks).
 
+## Access to gemini on windows
+[Bitvise Client](https://www.bitvise.com/ssh-client-download) is a program that helps to access gemini very easily on windows. It has a file browser and a terminal. Use host: `gemini.science.uu.nl` and port: `22` and log in with your solis-id password.
+
 ## In case of problems
 If you have problems, ask the other people in the group. If they don't know, ask Carel van der Werf.
 
