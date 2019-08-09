@@ -13,7 +13,7 @@ You can run your codes with python just as usual: python your_file.py. However, 
 * `qdel 123` to kill the job with id 123 (you can see the id when using qstat). You can of course only kill your own jobs.
 
 ## Hydrodynamic data on gemini
-Our data is stored in `/data2/imau/oceanparcels`.
+Our data is stored in `/data/oceanparcels/input_data`.
 
 ## Space and scratch directories
 You have only very limited space in your home directory on gemini. If you write large files, write them to your scratch directory: `/scratch/yourname`. If this directory does not exist, create it with `mkdir /scratch/yourname`.
