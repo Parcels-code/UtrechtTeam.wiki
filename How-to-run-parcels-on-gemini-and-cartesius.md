@@ -62,7 +62,7 @@ If you have problems, ask the other people in the group. If they don't know, ask
 ## Using cartesius
 Use the `sbatch` command for job submission. There is a very good documentation available here: https://userinfo.surfsara.nl/systems/cartesius/usage. Read the important parts about the number of cores per node and the parameters that should be in your script.
 
-## Setting up parcels on gemini
+## Setting up parcels on cartesius
 * This is similar to gemini, but you load anaconda in the following way (put it in your ~/.bashrc):
 
 `module load 2019`
