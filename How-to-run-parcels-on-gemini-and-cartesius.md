@@ -4,6 +4,18 @@
 * If you don't want to do this again every time, create a config-file in ~/.ssh/
 * To disconnect, type `exit`
 
+## Setting up parcels on gemini
+Follow these steps in this order:
+* Load miniconda by typing `module load miniconda/2`. Put this line into your ~/.bashrc such that it is executed automatically every time on startup. Make sure that your ~/.bash_profile says `source $HOME/.bashrc`
+*  git clone parcels into your home directory, i.e. go to your home directory and type `git clone https://github.com/OceanParcels/parcels.git`. You can also put it somewhere else of course, then you need to choose that path by setting the PYTHONPATH variable later
+* Go into the newly created parcels folder with `cd parcels`.
+* Install the needed environment (if it does not exist yet from previous parcels versions) by typing `conda env create -f environment_py3_linux.yml`
+* Activate the environment: `conda activate py3_parcels`
+* Still in the parcels directory, type `python setup.py install`
+* Add this line to your ~/.bashrc: `export PYTHONPATH="$PYTHONPATH:$HOME/parcels"` (change to other path if parcels is not in your $HOME)
+* exit gemini and connect again for the .bashrc to be sourced
+* parcels is now set up. To run it, always activate the parcels environment first with `conda activate py3_parcels`
+
 ## Running jobs on gemini
 You can run your codes with python just as usual: python your_file.py. However, this will run the file on the front node, which is not good practice. You can use it for a very short test, but not for a large run. For larger runs, submit a job with qsub (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html), see this
 [example](files/examplejob.sh "examplejob.sh"). To submit a job, use `qsub -V examplejob.sh` (the `-V` is necessary!).
