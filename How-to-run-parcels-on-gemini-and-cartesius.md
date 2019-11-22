@@ -58,10 +58,18 @@ If you have problems, ask the other people in the group. If they don't know, ask
 ## Using cartesius
 Use the `sbatch` command for job submission. There is a very good documentation available here: https://userinfo.surfsara.nl/systems/cartesius/usage. Read the important parts about the number of cores per node and the parameters that should be in your script.
 
-## Python, parcels and other modules
-* There are many modules available on cartesius, which have to be loaded before each session. Examples are python, netcdf and nco. To load them, enter the following lines or put them in your .bashrc: `module load python`, `
-module load netcdf`, `module load nco`. The documentation is very good! If you miss a module, just google how to load it on cartesius. 
-* To use parcels, put the path to your parcels directory in your PYTHONPATH, e.g. put the following line in your .bashrc: `export PYTHONPATH="$PYTHONPATH:/home/pathtoyourparcelsdirectory"`.
+## Setting up parcels on gemini
+* This is similar to gemini, but you load anaconda in the following way (put it in your ~/.bashrc):
+
+`module load 2019`
+
+`module load Anaconda3/2018.12`
+
+* The rest is completely similar to gemini.  
+
+## Other modules
+* There are many modules available on cartesius, which have to be loaded manually. For example, type `module load nco`. The documentation of surfsara is very good! If you miss a module, just google how to load it on cartesius. 
+* Note that ncdump will work within your parcels environment
 
 ## Scratch-spaces
 There are two scratch directories: local and shared. You can create your own directory in the scratches as explained here: https://userinfo.surfsara.nl/systems/cartesius/filesystems. If you write data to scratch, write it to scratch-shared/yourname (not to scratch-local, it does not work).
