@@ -6,8 +6,10 @@
 
 ## Setting up parcels on gemini
 The easiest way to run the latest official release of parcels on gemini is to use the `module` command:
-* `module load python/3.6`
-* `module load parcels`
+```
+module load python/3.6
+module load parcels
+```
 
 If you want an even newer version of parcels, or one that you can change yourself, follow these steps in this order:
 * Load miniconda by typing `module load miniconda/2`. Put this line into your ~/.bashrc such that it is executed automatically every time on startup. Make sure that your ~/.bash_profile says `source $HOME/.bashrc`
@@ -42,11 +44,17 @@ There are two nodes available on gemini, called **science-bs35** and **science-b
 
 ## Working with parcels
 There are two options to work with parcels on gemini: with your local parcels version or with the parcels module available on gemini. In either case, jobs need to be submitted with the `-V` option: `qsub -V jobscript.sh`.
-1. Use your local version, i.e. just as on your own computer. In order to do that, you need to add the parcels directory to your PYTHONPATH in your ~/.bashrc: `export PYTHONPATH="$PYTHONPATH:/home/staff/wichm003/parcels"`.
-2. Use the parcels module available on gemini. Type (or add to your .bashrc) the command `module load parcels`. To display the available modules, type `module avail`. Other options for modules are displayed after logging in to gemini.  
+1. Use the parcels module available on gemini. Type (or add to your .bashrc) the command `module load parcels`. To display the available modules, type `module avail`. Other options for modules are displayed after logging in to gemini.  
+2. Use your local version, i.e. just as on your own computer. In order to do that, you need to add the parcels directory to your PYTHONPATH in your ~/.bashrc: `export PYTHONPATH="$PYTHONPATH:/home/staff/wichm003/parcels"`.
 
 ## Remote access via Jupyter and a browser
-It is possible to access the gemini node directly via Jupyter. For that, install [miniconda](https://docs.conda.io/en/latest/miniconda.html) on your Gemini home account (to execute: type `bash MINICONDAINSTALLER.sh` and additionally install the [`jupyter lab`](https://jupyterlab.readthedocs.io/en/stable/getting_started/installation.html) and `parcels` package. Then, follow [these steps](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md) from the Python for Lunch group how to access jupyter on Gemini from your browser. To know more about environments, jupyter notebooks and other things, have a look on [Python for Lunch Github](https://github.com/UU-IMAU/Python-for-lunch-Notebooks).
+It is possible to access the gemini node directly via Jupyter. This is based on [these steps](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md):
+```
+module load python/3.6
+module load parcels
+jupyter notebook --no-browser --ip=`hostname`
+```
+And then follow [Step 3](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md#step-3) and [Step 4](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md#step-4) from the Python for Lunch group how to access jupyter on Gemini from your browser.
 
 ## Access to gemini on windows
 [Bitvise Client](https://www.bitvise.com/ssh-client-download) is a program that helps to access gemini very easily on windows. It has a file browser and a terminal. Use host: `gemini.science.uu.nl` and port: `22` and log in with your solis-id password.
