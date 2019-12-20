@@ -56,6 +56,8 @@ jupyter notebook --no-browser --ip=`hostname`
 ```
 And then follow [Step 3](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md#step-3) and [Step 4](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md#step-4) from the Python for Lunch group how to access jupyter on Gemini from your browser.
 
+_* Note that there seems to be a problem with the installation of `cartopy` on gemini, so that `ax.coastlines()` does not work. However, explicitly adding a resolution (e.g. `ax.coastlines(resolution='50m')`) does seem to work *_
+
 ## Access to gemini on windows
 [Bitvise Client](https://www.bitvise.com/ssh-client-download) is a program that helps to access gemini very easily on windows. It has a file browser and a terminal. Use host: `gemini.science.uu.nl` and port: `22` and log in with your solis-id password.
 
