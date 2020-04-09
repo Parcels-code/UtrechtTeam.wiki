@@ -12,7 +12,7 @@ All of the scripts required to run, analyse and plot the trajectories used in pa
 
 Experiments with OceanParcels will almost always require input data in the form of hydrodynamic ocean model data in NetCDF format. These are at least the velocities, but can also include other variables such as temperature, salinity, plankton concentration etc. Each Parcels python script and jupyter notebook should clearly state the source of these NetCDF files (ideally as a DOI if known, or otherwise as a web archive). Even if the data is already stored locally, it is still better to give, as a comment, the original source of the NetCDF files.
 
-Within TOPIOS, datasets of observational data as reported in the literature will also be collected. These should be converted to NetCDF format where possible, with clear attribution to the original study (including DOI) in the comments attribute. The resulting NetCDF data files will be stored on an appropriate platform such as https://yoda.sites.uu.nl (TBD).
+Within TOPIOS, datasets of observational data as reported in the literature will also be collected. These should be converted to NetCDF format where possible, with clear attribution to the original study (including DOI) in the comments attribute. The resulting NetCDF data files will be stored on YODA, see [this tutorial](https://github.com/IMAU-oceans/data_management/blob/master/yoda.md).
 
 
 # Data Access and Security
