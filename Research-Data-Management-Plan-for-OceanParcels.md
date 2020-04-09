@@ -36,6 +36,6 @@ All code will in principle fall under the same MIT license as the Parcels licens
 | Partner organizations | Utrecht University, Imperial College London |
 | Project duration | Start: 2017-04-01  End: 2022-03-31 |
 | Date first version | 2017-08-17 |
-| Date last update | 2018-09-27 |
-| Current Version | V1.0 |
+| Date last update | 2020-04-09 |
+| Current Version | V1.1 |
 | Name of researcher with responsibilities for data management | The final responsibility for this DMP lies with Dr Erik van Sebille (E.vanSebille@uu.nl) |
