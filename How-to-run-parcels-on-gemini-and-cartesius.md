@@ -15,7 +15,7 @@ If you want an even newer version of parcels, or one that you can change yoursel
 * Load miniconda by typing `module load miniconda/2`. Put this line into your ~/.bashrc such that it is executed automatically every time on startup. Make sure that your ~/.bash_profile says `source $HOME/.bashrc`
 *  git clone parcels into your home directory, i.e. go to your home directory and type `git clone https://github.com/OceanParcels/parcels.git`. You can also put it somewhere else of course, then you need to choose that path by setting the PYTHONPATH variable later
 * Go into the newly created parcels folder with `cd parcels`.
-* Install the needed environment (if it does not exist yet from previous parcels versions) by typing `conda env create -f environment_py3_linux.yml`. Note that you have very limited space on gemini, so you cannot have many environments. If you want to delete an old one, check out this [page](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).
+* Install the needed environment (if it does not exist yet from previous parcels versions) by typing `conda env create -f environment_py3p6_linux.yml`. Note that you have very limited space on gemini, so you cannot have many environments. If you want to delete an old one, check out this [page](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).
 * Activate the environment: `conda activate py3_parcels`
 * Still in the parcels directory, type `python setup.py install`
 * Add this line to your ~/.bashrc: `export PYTHONPATH="$PYTHONPATH:$HOME/parcels"` (change to other path if parcels is not in your $HOME)
@@ -52,10 +52,12 @@ Sometimes, you may need to adapt the parameters of *qsub* to run larger experime
 
 echo 'Running Stommel example ...'
 cd ${HOME}/parcels/parcels/examples
-python example_stommel.py
+python3 example_stommel.py
 echo 'Finished computation.'
 ```
 You can put this directly into a shell script, e.g. `experiment.sh`, replace `python example_stommel.py` with your own experiment and the placeholders with your own information, and then run it via `qsub -v experiment.sh`.
+
+Warning for windows users: If you create a shell script on your own windows device, the job subscription might return an error starting with "failed searching requested shell because:". If so, make sure the line endings in your shell script do not include the "^M" character. To check this you can use vim as described [here](https://stackoverflow.com/questions/3860519/see-line-breaks-and-carriage-returns-in-editor/3860538) and solve the problem with the answers [here](https://stackoverflow.com/questions/82726/convert-dos-line-endings-to-linux-line-endings-in-vim)
 
 ## Useful commands for submitted jobs
 * `qstat` displays the jobs you have submitted
