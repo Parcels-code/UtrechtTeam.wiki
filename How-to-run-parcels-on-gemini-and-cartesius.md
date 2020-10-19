@@ -16,7 +16,7 @@ If you want an even newer version of parcels, or one that you can change yoursel
 *  git clone parcels into your home directory, i.e. go to your home directory and type `git clone https://github.com/OceanParcels/parcels.git`. You can also put it somewhere else of course, then you need to choose that path by setting the PYTHONPATH variable later
 * Go into the newly created parcels folder with `cd parcels`.
 * Install the needed environment (if it does not exist yet from previous parcels versions) by typing `conda env create -f environment_py3p6_linux.yml`. Note that you have very limited space on gemini, so you cannot have many environments. If you want to delete an old one, check out this [page](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).
-* Activate the environment: `conda activate py3_parcels`
+* Activate the environment: `conda activate py3_parcels`. To be able to use `conda activate` you might need to first initialize the conda commands by typing `conda init bash`.
 * Still in the parcels directory, type `python setup.py install`
 * Add this line to your ~/.bashrc: `export PYTHONPATH="$PYTHONPATH:$HOME/parcels"` (change to other path if parcels is not in your $HOME)
 * exit gemini and connect again for the .bashrc to be sourced
@@ -64,7 +64,7 @@ Warning for windows users: If you create a shell script on your own windows devi
 * `qdel 123` to kill the job with id 123 (you can see the id when using qstat). You can of course only kill your own jobs.
 
 ## Hydrodynamic data on gemini
-Our data is stored in `/data/oceanparcels/input_data`.
+Our data is stored in `/data/oceanparcels/input_data`. If you encounter an error due to not having permission to access the data, contact e.vansebille@uu.nl
 
 ## Space and scratch directories
 You have only very limited space in your home directory on gemini. If you write large files, write them to your scratch directory: `/scratch/yourname`. If this directory does not exist, create it with `mkdir /scratch/yourname`.
