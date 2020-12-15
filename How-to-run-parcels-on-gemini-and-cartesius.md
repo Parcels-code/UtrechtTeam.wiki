@@ -9,6 +9,7 @@ The easiest way to run the latest official release of parcels on gemini is to us
 ```
 module load python/3.6
 module load parcels
+module load devtoolset/8.3.1
 ```
 
 If you want an even newer version of parcels, or one that you can change yourself, follow these steps in this order:
