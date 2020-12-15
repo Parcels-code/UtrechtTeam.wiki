@@ -86,6 +86,7 @@ It is possible to access the gemini node directly via Jupyter. This is based on 
 ```
 module load python/3.6
 module load parcels
+module load devtoolset/8.3.1
 jupyter notebook --no-browser --ip=`hostname`
 ```
 And then follow [Step 3](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md#step-3) and [Step 4](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md#step-4) from the Python for Lunch group how to access jupyter on Gemini from your browser.
