@@ -65,7 +65,7 @@ Once a job is submitted you can check for warnings and errors in the file <JOB N
 /bin/bash: module: line 1: syntax error: unexpected end of file
 /bin/bash: error importing function definition for `BASH_FUNC_module'
 ```
-This should not cause any problems for your python script however, so you can simply ignore it. Should you want to remove the warning you can type `unset module` before submitting the job using qsub.
+This should not cause any problems for your python script however, so you can simply ignore it.
 
 ## Useful commands for submitted jobs
 * `qstat` displays the jobs you have submitted
