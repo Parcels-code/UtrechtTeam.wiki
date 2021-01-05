@@ -60,6 +60,13 @@ You can put this directly into a shell script, e.g. `experiment.sh`, replace `py
 
 Warning for windows users: If you create a shell script on your own windows device, the job subscription might return an error starting with "failed searching requested shell because:". If so, make sure the line endings in your shell script do not include the "^M" character. To check this you can use vim as described [here](https://stackoverflow.com/questions/3860519/see-line-breaks-and-carriage-returns-in-editor/3860538) and solve the problem with the answers [here](https://stackoverflow.com/questions/82726/convert-dos-line-endings-to-linux-line-endings-in-vim)
 
+Once a job is submitted you can check for warnings and errors in the file <JOB NAME>.e<JOB ID> where the job ID is the number you get to see when submitting a job. Note that there is an unsolved issue with bash that always leads to the following error:
+```
+/bin/bash: module: line 1: syntax error: unexpected end of file
+/bin/bash: error importing function definition for `BASH_FUNC_module'
+```
+This should not cause any problems for your python script however, so you can simply ignore it. Should you want to remove the warning you can type `unset module` before submitting the job using qsub.
+
 ## Useful commands for submitted jobs
 * `qstat` displays the jobs you have submitted
 * `qdel 123` to kill the job with id 123 (you can see the id when using qstat). You can of course only kill your own jobs.
