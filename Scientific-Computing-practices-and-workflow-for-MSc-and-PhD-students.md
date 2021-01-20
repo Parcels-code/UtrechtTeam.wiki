@@ -6,6 +6,9 @@ Software Carpentry https://doi.org/10.1371/journal.pbio.1001745
 
 ## Tips
 ### Version Control
+All [OceanParcels](https://oceanparcels.org/) and [TOPIOS](https://topios.org/) projects [have a GitHub repository](https://github.com/OceanParcels/UtrechtTeam/wiki/Research-Data-Management-Plan-for-OceanParcels) to store and share the created code. Learning how to use this repository can help structure your project and keep track of code you have written months ago. Because all changes are tracked, you do not have to worry about removing code you think is unnecessary or expired. To work with this repository you can either work [from the command line](http://swcarpentry.github.io/git-novice/) (useful if you also work remotely, like on gemini or cartesius) or [from GitHub Desktop](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop) (very easy to use). 
+
+If you want to access your repository from the command line, the starting point is to git clone the repository onto your system, e.g. `git clone https://github.com/OceanParcels/parcels.git`. Then you want to become familiar with the [basic git commands](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html) or work through a [guide](http://swcarpentry.github.io/git-novice/).
 
 ### Structure your programming workflow
 #### Repositories, data flow
