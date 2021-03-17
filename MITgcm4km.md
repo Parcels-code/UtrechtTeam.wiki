@@ -1,0 +1,11 @@
+- **Location on gemini**: /GMITgcm4km/
+- **Simulation**: -
+- **Region**: -
+- **Period**: -
+- **Frequency**: -
+- **Variables**: -
+- **Vertical levels**: -
+- **Grid**: -
+- **Source**: -
+- **Documentation**: -
+- **Used by**: Daan Reijnders?
