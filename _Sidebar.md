@@ -13,5 +13,6 @@
   <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/Available-data-on-gemini>Available data</a></li>
   <ul>
     <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/HYCOM>HYCOM</a></li>
-    
+    <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/SMOC>SMOC</a></li>
+
 </ul>
