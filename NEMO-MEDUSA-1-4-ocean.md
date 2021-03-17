@@ -1,0 +1,11 @@
+- **Location on gemini**: /NEMO-MEDUSA/ORCA025-N006/
+- **Simulation**: -
+- **Region**: -
+- **Period**: -
+- **Frequency**: -
+- **Variables**: -
+- **Vertical levels**: -
+- **Grid**: -
+- **Source**: -
+- **Documentation**: -
+- **Used by**: -
