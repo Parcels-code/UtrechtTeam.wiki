@@ -1,12 +1,13 @@
-- Simulation: [GLOBAL_ANALYSIS_FORECAST_PHY_001_024](https://resources.marine.copernicus.eu/?option=com_csw&view=details&product_id=GLOBAL_ANALYSIS_FORECAST_PHY_001_024)
-- Region: Global
-- Period: 01/04/2016 - 01/09/2020
-- Frequency: hourly
-- Variables: utotal, vtotal, u0, v0, utide, vtide, vsdx, vsdy
-- Horizontal resolution: 1/12 degree
-- Vertical levels: surface
-- Grid: rectilinear A-grid 
-- Source: https://resources.marine.copernicus.eu/?option=com_csw&view=details&product_id=GLOBAL_ANALYSIS_FORECAST_PHY_001_024
-- Documentation: https://marine.copernicus.eu/sites/default/files/wp-content/uploads/2019/04/Poster_SMOC_EGU2018APRIL.pdf
+- **Location on gemini**: /CMEMS/GLOBAL_ANALYSIS_FORECAST_PHY_001_024_SMOC/
+- **Simulation**: [GLOBAL_ANALYSIS_FORECAST_PHY_001_024](https://resources.marine.copernicus.eu/?option=com_csw&view=details&product_id=GLOBAL_ANALYSIS_FORECAST_PHY_001_024)
+- **Region**: Global
+- **Period**: 01/04/2016 - 01/09/2020
+- **Frequency**: hourly
+- **Variables**: utotal, vtotal, u0, v0, utide, vtide, vsdx, vsdy
+- **Horizontal resolution**: 1/12 degree
+- **Vertical levels**: surface
+- **Grid**: rectilinear A-grid 
+- **Source**: https://resources.marine.copernicus.eu/?option=com_csw&view=details&product_id=GLOBAL_ANALYSIS_FORECAST_PHY_001_024
+- **Documentation**: https://marine.copernicus.eu/sites/default/files/wp-content/uploads/2019/04/Poster_SMOC_EGU2018APRIL.pdf
   https://resources.marine.copernicus.eu/documents/PUM/CMEMS-GLO-PUM-001-024.pdf
-- Used by: Reint Fischer, Steffie Ypma, Claudio Pierard
+- **Used by**: Reint Fischer, Steffie Ypma, Claudio Pierard
