@@ -1,11 +1,24 @@
-- **Location on gemini**: /eNATL60/
-- **Simulation**: -
-- **Region**: -
-- **Period**: -
-- **Frequency**: -
-- **Variables**: -
-- **Vertical levels**: -
-- **Grid**: -
-- **Source**: -
-- **Documentation**: -
-- **Used by**: Laura Gomez Navarro?
+# eNATL60 surface velocities Azores
+
+ - **Simulations** :
+        - Without tidal forcing : BLB002
+        - With tidal forcing : BLBT02
+ - **Region** : Azores
+ - **Period** : 01/07/2009-30/06/2010
+ - **Frequency** : 1h
+ - **Resolution** :
+    - time : 1h
+    - space : 1/60 degree
+ - **Coverage** :
+    - time : 01/07/2009 -
+    - space : [-35, -18, 30, 40] (minlon, maxlon, minlat, maxlat)
+ - **Variables** : somecrty, sozocrtx (meridional, zonal velocity)
+ - **Vertical levels** : surface
+ - **Parcels users** :
+        - Laura Gomez Navarro
+ - Copied to GEMINI by : Laura Gomez Navarro
+ - **Data source** : Aurelie Albert (Ocean-Next, Grenoble, France)
+ - Contact person to inform of data use : Julien Le Sommer (email) and Aurelier Albert (email)
+ - References :
+        - xx
+        - xxx
