@@ -1,0 +1,11 @@
+- **Location on gemini**: /eNATL60/
+- **Simulation**: -
+- **Region**: -
+- **Period**: -
+- **Frequency**: -
+- **Variables**: -
+- **Vertical levels**: -
+- **Grid**: -
+- **Source**: -
+- **Documentation**: -
+- **Used by**: Laura Gomez Navarro?
