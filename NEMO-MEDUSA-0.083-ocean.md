@@ -1,11 +1,12 @@
 - **Location on gemini**: /NEMO-MEDUSA/ORCA0083-N006/
 - **Simulation**: -
-- **Region**: -
-- **Period**: -
-- **Frequency**: -
-- **Variables**: -
+- **Region**: - Global
+- **Period**: - 01/04/2013 - 31/12/2015
+- **Frequency**: - Every 5 days
+- **Variables**: - uo, vo, wo
+- **Horizontal resolution**: - 1/12°
 - **Vertical levels**: -
-- **Grid**: -
+- **Grid**: - C- Grid
 - **Source**: -
-- **Documentation**: -
-- **Used by**: Reint Fischer
+- **Documentation**: - 
+- **Used by**: Reint Fischer, Darshika Manral
