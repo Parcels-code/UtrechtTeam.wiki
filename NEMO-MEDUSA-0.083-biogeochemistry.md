@@ -1,0 +1,11 @@
+- **Location on gemini**: /NEMO-MEDUSA_BGC/ORCA0083-N006/
+- **Simulation**: -
+- **Region**: -
+- **Period**: -
+- **Frequency**: -
+- **Variables**: -
+- **Vertical levels**: -
+- **Grid**: -
+- **Source**: -
+- **Documentation**: -
+- **Used by**: Reint Fischer, Delphine Lobelle
