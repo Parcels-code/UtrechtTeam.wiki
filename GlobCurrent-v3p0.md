@@ -1,11 +1,11 @@
 - **Location on gemini**: /GlobCurrent/v3p0/
 - **Simulation**: -
 - **Region**: Global
-- **Period**: 3 hours
-- **Frequency**: -
-- **Variables**: -
+- **Period**: -
+- **Frequency**: 3 hours
+- **Variables**: 'eastward_eulerian_current_velocity', 'northward_eulerian_current_velocity'
 - **Vertical levels**: Surface
 - **Grid**: 0.25 degree
 - **Source**: 'http://www.ifremer.fr/opendap/cerdap1/globcurrent/v3.0/global_025_deg/total_hs'
-- **Documentation**: -
+- **Documentation**: http://www.globcurrent.org/, https://doi.org/10.1002/2014GL061773
 - **Used by**: Victor Onink
