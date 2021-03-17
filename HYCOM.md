@@ -1,11 +1,11 @@
-- Simulation: [GOFS 3.1: 41-layer HYCOM + NCODA Global 1/12° Reanalysis Experiment 53.X](https://www.hycom.org/dataserver/gofs-3pt1/reanalysis)
-- Region: Global
-- Period: 01/01/2005 - ?
-- Frequency: 3 hourly
-- Variables: water_u, water_v
-- Vertical levels: surface
-- Grid: GLBv0.08 Native C-grid [MITgcm style?](https://nbviewer.jupyter.org/github/OceanParcels/parcels/blob/master/parcels/examples/documentation_indexing.ipynb) GLBb0.08 interpolated to GLBy0.08
-- Source: http://tds.hycom.org/thredds/catalogs/GLBv0.08/expt_53.X.html
-- Documentation: https://www.hycom.org/attachments/063_hycom_users_guide.pdf
-- Used by: Victor Onink, Sophie Schmiz
+- **Simulation**: [GOFS 3.1: 41-layer HYCOM + NCODA Global 1/12° Reanalysis Experiment 53.X](https://www.hycom.org/dataserver/gofs-3pt1/reanalysis)
+- **Region**: Global
+- **Period**: 01/01/2005 - ?
+- **Frequency**: 3 hourly
+- **Variables**: water_u, water_v
+- **Vertical levels**: surface
+- **Grid**: GLBv0.08 Native C-grid [MITgcm style?](https://nbviewer.jupyter.org/github/OceanParcels/parcels/blob/master/parcels/examples/documentation_indexing.ipynb) GLBb0.08 interpolated to GLBy0.08 rectilinear
+- **Source**: http://tds.hycom.org/thredds/catalogs/GLBv0.08/expt_53.X.html
+- **Documentation**: https://www.hycom.org/attachments/063_hycom_users_guide.pdf
+- **Used by**: Victor Onink, Sophie Schmiz
 
