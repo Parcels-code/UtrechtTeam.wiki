@@ -1,0 +1,11 @@
+- **Location on gemini**: /NEMO16_CMCC/
+- **Simulation**: -
+- **Region**: -
+- **Period**: -
+- **Frequency**: -
+- **Variables**: -
+- **Vertical levels**: -
+- **Grid**: -
+- **Source**: -
+- **Documentation**: -
+- **Used by**: Darshika Manral?
