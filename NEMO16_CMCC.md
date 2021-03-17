@@ -4,8 +4,9 @@
 - **Period**: - January 2009- December 2018
 - **Frequency**: - Per day
 - **Variables**: - U, V
+- **Horizontal resolution**: - 1/16° 
 - **Vertical levels**: - 50 
-- **Grid**: - 1/16°
+- **Grid**: - C - Grid
 - **Source**: -
 - **Documentation**: -
 - **Used by**: Darshika Manral
