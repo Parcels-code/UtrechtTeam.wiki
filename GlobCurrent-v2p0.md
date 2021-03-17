@@ -1,0 +1,11 @@
+- **Location on gemini**: /GlobCurrent/v2p0/
+- **Simulation**: -
+- **Region**: -
+- **Period**: -
+- **Frequency**: -
+- **Variables**: -
+- **Vertical levels**: -
+- **Grid**: -
+- **Source**: -
+- **Documentation**: -
+- **Used by**: -
