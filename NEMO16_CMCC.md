@@ -1,12 +1,13 @@
 - **Location on gemini**: /NEMO16_CMCC/
 - **Simulation**: -
 - **Region**: - Atlantic Ocean
-- **Period**: - January 2009- December 2018
-- **Frequency**: - Per day
-- **Variables**: - U, V
-- **Horizontal resolution**: - 1/16° 
+- **Period**: - 01/01/2009 - 31/12/2018
+- **Frequency**: - Per day at 12:00:00
+- **Variables**: - uo, vo
+- **Horizontal resolution**: - 1/16° (0.0625)
 - **Vertical levels**: - 50 
 - **Grid**: - C - Grid
+- **Mask file**: - GLOB16L98_mesh_mask_atlantic.nc
 - **Source**: -
-- **Documentation**: -
+- **Documentation**: - 
 - **Used by**: Darshika Manral
