@@ -1,11 +1,11 @@
 - **Location on gemini**: /GlobCurrent/v3p0/
 - **Simulation**: -
-- **Region**: -
-- **Period**: -
+- **Region**: Global
+- **Period**: 3 hours
 - **Frequency**: -
 - **Variables**: -
-- **Vertical levels**: -
-- **Grid**: -
-- **Source**: -
+- **Vertical levels**: Surface
+- **Grid**: 0.25 degree
+- **Source**: 'http://www.ifremer.fr/opendap/cerdap1/globcurrent/v3.0/global_025_deg/total_hs'
 - **Documentation**: -
-- **Used by**: -
+- **Used by**: Victor Onink
