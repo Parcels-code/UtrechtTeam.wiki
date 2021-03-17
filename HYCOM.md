@@ -1,3 +1,4 @@
+- **Location on gemini**: /HYCOM/
 - **Simulation**: [GOFS 3.1: 41-layer HYCOM + NCODA Global 1/12° Reanalysis Experiment 53.X](https://www.hycom.org/dataserver/gofs-3pt1/reanalysis)
 - **Region**: Global
 - **Period**: 01/01/2005 - ?
