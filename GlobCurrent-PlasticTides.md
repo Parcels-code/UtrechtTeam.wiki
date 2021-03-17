@@ -1,0 +1,11 @@
+- **Location on gemini**: /DataPlasticTides/GlobCurrent/
+- **Simulation**: -
+- **Region**: -
+- **Period**: -
+- **Frequency**: -
+- **Variables**: -
+- **Vertical levels**: -
+- **Grid**: -
+- **Source**: -
+- **Documentation**: -
+- **Used by**: -
