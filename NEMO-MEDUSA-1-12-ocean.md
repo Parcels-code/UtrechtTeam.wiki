@@ -1,0 +1,11 @@
+- **Location on gemini**: /NEMO-MEDUSA/ORCA0083-N006/
+- **Simulation**: -
+- **Region**: -
+- **Period**: -
+- **Frequency**: -
+- **Variables**: -
+- **Vertical levels**: -
+- **Grid**: -
+- **Source**: -
+- **Documentation**: -
+- **Used by**: Reint Fischer
