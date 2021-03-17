@@ -1,11 +1,11 @@
 - **Location on gemini**: /NEMO16_CMCC/
 - **Simulation**: -
-- **Region**: -
-- **Period**: -
-- **Frequency**: -
-- **Variables**: -
-- **Vertical levels**: -
-- **Grid**: -
+- **Region**: - Atlantic Ocean
+- **Period**: - January 2009- December 2018
+- **Frequency**: - Per day
+- **Variables**: - U, V
+- **Vertical levels**: - 50 
+- **Grid**: - 1/16°
 - **Source**: -
 - **Documentation**: -
-- **Used by**: Darshika Manral?
+- **Used by**: Darshika Manral
