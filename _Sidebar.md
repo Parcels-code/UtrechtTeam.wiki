@@ -14,5 +14,5 @@
   <ul>
     <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/HYCOM>HYCOM</a></li>
     <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/SMOC>SMOC</a></li>
-
+    <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.083-ocean>NEMO 1/12</a></li>
 </ul>
