@@ -21,8 +21,8 @@
  - **Data source** : Aurelie Albert (Ocean-Next, Grenoble, France)
  - Contact person to inform of data use : Julien Le Sommer (julien.lesommer@univ-grenoble-alpes.fr) and Aurelier Albert (aurelie.albert@univ-grenoble-alpes.fr)
  - Documentation :
-        - https://github.com/ocean-next/eNATL60
-        - https://lesommer.github.io/2019/05/12/eNATL60-runs-completed/ 
+    - https://github.com/ocean-next/eNATL60
+    - https://lesommer.github.io/2019/05/12/eNATL60-runs-completed/ 
  - References :
-        - https://www.sciencedirect.com/science/article/pii/S027311772030048X?casa_token=gxbkjVl2Ep4AAAAA:5qyD67EcnmAwWG4Kw_kSYhnmjPrthdL7jfL-0CzLpEGQoc9RaufiTVQU4Y3253MnKEWAA0DY
-        - 
+    - https://www.sciencedirect.com/science/article/pii/S027311772030048X?casa_token=gxbkjVl2Ep4AAAAA:5qyD67EcnmAwWG4Kw_kSYhnmjPrthdL7jfL-0CzLpEGQoc9RaufiTVQU4Y3253MnKEWAA0DY
+    -  
