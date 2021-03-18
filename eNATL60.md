@@ -1,8 +1,9 @@
-# eNATL60 surface velocities Azores
+# eNATL60 surface velocities Azores extraction
 
+ - **Location on GEMINI** : 
  - **Simulations** :
-        - Without tidal forcing : BLB002
-        - With tidal forcing : BLBT02
+    - Without tidal forcing : BLB002
+    - With tidal forcing : BLBT02
  - **Region** : Azores
  - **Period** : 01/07/2009-30/06/2010
  - **Frequency** : 1h
@@ -18,7 +19,10 @@
         - Laura Gomez Navarro
  - Copied to GEMINI by : Laura Gomez Navarro
  - **Data source** : Aurelie Albert (Ocean-Next, Grenoble, France)
- - Contact person to inform of data use : Julien Le Sommer (email) and Aurelier Albert (email)
+ - Contact person to inform of data use : Julien Le Sommer (julien.lesommer@univ-grenoble-alpes.fr) and Aurelier Albert (aurelie.albert@univ-grenoble-alpes.fr)
+ - Documentation :
+        - https://github.com/ocean-next/eNATL60
+        - https://lesommer.github.io/2019/05/12/eNATL60-runs-completed/ 
  - References :
-        - xx
-        - xxx
+        - https://www.sciencedirect.com/science/article/pii/S027311772030048X?casa_token=gxbkjVl2Ep4AAAAA:5qyD67EcnmAwWG4Kw_kSYhnmjPrthdL7jfL-0CzLpEGQoc9RaufiTVQU4Y3253MnKEWAA0DY
+        - 
