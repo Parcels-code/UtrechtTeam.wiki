@@ -1,4 +1,6 @@
 # Gemini
+[Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
+
 ## How to connect to gemini?
 * Type ssh yoursolisid@gemini.science.uu.nl and enter your solis-password
 * If you don't want to do this again every time, create a config-file in ~/.ssh/
