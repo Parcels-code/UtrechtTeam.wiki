@@ -19,7 +19,7 @@ Within the OceanParcels group we have made some datasets available on GEMINI to 
 ### TODO
   - [CESM](https://github.com/OceanParcels/UtrechtTeam/wiki/CESM) Arctic? 
   - **CMEMS**
-    - [CERSAT-GLO-BLENDED_WIND]()
+    - [CERSAT-GLO-BLENDED_WIND]() Steffie
     - [CERSAT-GLO-BLENDED_WIND REP]()
     - [CMEMS-GLORYS12V1-Arctic]()
     - [Eddy accumulation data]()
@@ -34,7 +34,7 @@ Within the OceanParcels group we have made some datasets available on GEMINI to 
   - [Globcurrent PlasticTides](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-PlasticTides)
   - [FES PlasticTides](https://github.com/OceanParcels/UtrechtTeam/wiki/FES-PlasticTides)
   - [MITgcm]() Daan 
-  - [MITgcm4km](https://github.com/OceanParcels/UtrechtTeam/wiki/MITgcm4km)
+  - [MITgcm4km](https://github.com/OceanParcels/UtrechtTeam/wiki/MITgcm4km) Steffie
   - [DriftingBuoys]()
   - [ERA5 NW shelf Wind]()
   - [FES velocities + tides]()
@@ -42,7 +42,7 @@ Within the OceanParcels group we have made some datasets available on GEMINI to 
   - [Global Fishing Watch]() 01/01/2012 - 31/12/2016
   - [SKIMulator]() Global 2D velocities
   - **WaveWatch3**
-    - [CFSR]() 01/1990 - 12/2016
+    - [CFSR]() 01/1990 - 12/2016 Steffie
     - [ECMWF]() 01/2010 - 02/2019
   - [WorldOceanAtlas]()
 
