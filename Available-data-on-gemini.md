@@ -17,32 +17,32 @@ Within the OceanParcels group we have made some datasets available on GEMINI to 
 ### Other Ocean Fields
   - [NEMO-MEDUSA BioGeoChemistry 1/12](https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.083-biogeochemistry)
 ### TODO
-  - [CESM](https://github.com/OceanParcels/UtrechtTeam/wiki/CESM) Arctic? 
+  - [CESM](https://github.com/OceanParcels/UtrechtTeam/wiki/CESM) Arctic? Daan? 
   - **CMEMS**
     - [CERSAT-GLO-BLENDED_WIND]() Steffie
     - [CERSAT-GLO-BLENDED_WIND REP]()
-    - [CMEMS-GLORYS12V1-Arctic]()
-    - [Eddy accumulation data]()
-    - [GLOBAL_ANALYSIS_FORECAST_PHY_001_024]()
-    - [GLOBAL_ANALYSIS_FORECAST_PHY_001_024_OLD]()
-    - [GLOBAL_ANALYSIS_FORECAST_WAV_001_027]()
-    - [GLOBAL_REANALYSIS_PHY_001_030]()
-    - [GLOBAL_REANALYSIS_PHY_001_030_monthly]()
-    - [GLOBAL_REANALYSIS_WAV_001_032_NWSHELF_Stokes]()
-    - [GLOBAL_REANALYSIS_WAV_001_032_NWSHELF_VHMO]()
-    - [NWSHELF_MULTIYEAR_PHY_004_009]()
-  - [Globcurrent PlasticTides](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-PlasticTides)
-  - [FES PlasticTides](https://github.com/OceanParcels/UtrechtTeam/wiki/FES-PlasticTides)
+    - [CMEMS-GLORYS12V1-Arctic]() Daan?
+    - [Eddy accumulation data]()  Mariana?
+    - [GLOBAL_ANALYSIS_FORECAST_PHY_001_024]() Erik?
+    - [GLOBAL_ANALYSIS_FORECAST_PHY_001_024_OLD]() Erik?
+    - [GLOBAL_ANALYSIS_FORECAST_WAV_001_027]() Erik?
+    - [GLOBAL_REANALYSIS_PHY_001_030]() Erik?
+    - [GLOBAL_REANALYSIS_PHY_001_030_monthly]() Erik?
+    - [GLOBAL_REANALYSIS_WAV_001_032_NWSHELF_Stokes]() Mikael?
+    - [GLOBAL_REANALYSIS_WAV_001_032_NWSHELF_VHMO]() Mikael?
+    - [NWSHELF_MULTIYEAR_PHY_004_009]() Mikael?
+  - [Globcurrent PlasticTides](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-PlasticTides) Miriam?
+  - [FES PlasticTides](https://github.com/OceanParcels/UtrechtTeam/wiki/FES-PlasticTides) Miriam?
   - [MITgcm]() Daan 
   - [MITgcm4km](https://github.com/OceanParcels/UtrechtTeam/wiki/MITgcm4km) Steffie
-  - [DriftingBuoys]()
-  - [ERA5 NW shelf Wind]()
-  - [FES velocities + tides]()
+  - [DriftingBuoys]() Erik
+  - [ERA5 NW shelf Wind]() Mikael?
+  - [FES velocities + tides]() Mikael? Miriam?
   - [NEMO-MEDUSA 1/4](https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.25-ocean) Global 3D Ocean model 01/04/2013 - 31/12/2015
-  - [Global Fishing Watch]() 01/01/2012 - 31/12/2016
-  - [SKIMulator]() Global 2D velocities
+  - [Global Fishing Watch]() 01/01/2012 - 31/12/2016 Mikael?
+  - [SKIMulator]() Global 2D velocities Erik
   - **WaveWatch3**
     - [CFSR]() 01/1990 - 12/2016 Steffie
-    - [ECMWF]() 01/2010 - 02/2019
-  - [WorldOceanAtlas]()
+    - [ECMWF]() 01/2010 - 02/2019 
+  - [WorldOceanAtlas]() Erik
 
