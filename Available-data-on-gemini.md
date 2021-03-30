@@ -10,3 +10,4 @@ Within the OceanParcels group we have made some datasets available on GEMINI to 
   - [NEMO-MEDUSA 1/4](https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.25-ocean) Global 3D Ocean model 01/04/2013 - 31/12/2015
   - [PSY4QV3R1](https://github.com/OceanParcels/UtrechtTeam/wiki/PSY4QV3R1) Global Surface Velocities (analysis) 07/2019
   - [LLC4320_Galapagos](https://github.com/OceanParcels/UtrechtTeam/wiki/LLC4320) Eastern Pacific
+  - [HYCOM GOFS 3.1](https://github.com/OceanParcels/UtrechtTeam/wiki/HYCOM) Global Surface Velocities (analysis) 01/01/2004 - 05/04/2013
