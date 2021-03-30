@@ -5,7 +5,7 @@ Within the OceanParcels group we have made some datasets available on GEMINI to 
   - [GlobCurrent v2p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v2p0)
   - [GlobCurrent v3p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v3p0)
   - [eNATL60](https://github.com/OceanParcels/UtrechtTeam/wiki/eNATL60)
-#### CMEMS
+  - **CMEMS**
   - [SMOC](https://github.com/OceanParcels/UtrechtTeam/wiki/SMOC) Global Surface Currents (analysis), Tides (model) and Stokes drift (analysis) 01/04/2016 - 31/08/2020
   - [PSY4QV3R1](https://github.com/OceanParcels/UtrechtTeam/wiki/PSY4QV3R1) Global Surface Velocities (analysis) 07/2019
   - [NEMO-MEDUSA 1/12](https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.083-ocean) Global 3D Ocean model 01/05/2000 - 31/12/2010
