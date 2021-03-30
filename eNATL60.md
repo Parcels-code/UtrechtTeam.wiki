@@ -1,6 +1,6 @@
 # eNATL60 surface velocities Azores extraction
 
- - **Location on GEMINI** : '/eNATL60/'
+ - **Location on GEMINI** : /eNATL60/
  - **Simulations** :
     - Without tidal forcing : BLB002
     - With tidal forcing : BLBT02
