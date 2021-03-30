@@ -1,12 +1,12 @@
 - **Location on gemini**: /NEMO-MEDUSA/ORCA0083-N006/
 - **Simulation**: -
-- **Region**: - Global
-- **Period**: - 01/04/2013 - 31/12/2015
-- **Frequency**: - Every 5 days
-- **Variables**: - uo, vo, wo
-- **Horizontal resolution**: - 1/12°
-- **Vertical levels**: -
-- **Grid**: - C- Grid
+- **Region**: Global
+- **Period**: 01/04/2013 - 31/12/2015
+- **Frequency**: Every 5 days
+- **Variables**: U: uo, tauuo; V: vo, tauvo; W: wo, difvho; T: T grid variables; I: ice variables 
+- **Horizontal resolution**: 1/12°
+- **Vertical levels**: 75
+- **Grid**: C Grid NEMO convention
 - **Source**: -
 - **Documentation**: - 
 - **Used by**: Reint Fischer, Darshika Manral
