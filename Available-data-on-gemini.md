@@ -41,7 +41,8 @@ Within the OceanParcels group we have made some datasets available on GEMINI to 
   - [NEMO-MEDUSA 1/4](https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.25-ocean) Global 3D Ocean model 01/04/2013 - 31/12/2015
   - [Global Fishing Watch]() 01/01/2012 - 31/12/2016
   - [SKIMulator]() Global 2D velocities
-  - [WaveWatch3 - CFSR]() 01/1990 - 12/2016
-  - [WaveWatch3 - ECMWF]() 01/2010 - 02/2019
+  - **WaveWatch3**
+    - [CFSR]() 01/1990 - 12/2016
+    - [ECMWF]() 01/2010 - 02/2019
   - [WorldOceanAtlas]()
 
