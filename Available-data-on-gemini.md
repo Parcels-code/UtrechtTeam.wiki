@@ -2,8 +2,9 @@
 
 Within the OceanParcels group we have made some datasets available on GEMINI to use as input for Parcels simulations. Here they are listed with a brief description. For more detailed metadata, follow the links to the respective .md files
 ### Velocity data
-  - [GlobCurrent v2p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v2p0)
-  - [GlobCurrent v3p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v3p0)
+  - **GlobCurrent**
+    - [GlobCurrent v2p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v2p0)
+    - [GlobCurrent v3p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v3p0)
   - [eNATL60](https://github.com/OceanParcels/UtrechtTeam/wiki/eNATL60)
   - **CMEMS**
     - [SMOC](https://github.com/OceanParcels/UtrechtTeam/wiki/SMOC) Global Surface Currents (analysis), Tides (model) and Stokes drift (analysis) 01/04/2016 - 31/08/2020
@@ -17,20 +18,19 @@ Within the OceanParcels group we have made some datasets available on GEMINI to 
   - [NEMO-MEDUSA BioGeoChemistry 1/12](https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.083-biogeochemistry)
 ### TODO
   - [CESM](https://github.com/OceanParcels/UtrechtTeam/wiki/CESM) Arctic? 
-#### CMEMS
-  - [CERSAT-GLO-BLENDED_WIND]
-  - [CERSAT-GLO-BLENDED_WIND REP]
-  - [CMEMS-GLORYS12V1-Arctic]
-  - [Eddy accumulation data]
-  - [GLOBAL_ANALYSIS_FORECAST_PHY_001_024]
-  - [GLOBAL_ANALYSIS_FORECAST_PHY_001_024_OLD]
-  - [GLOBAL_ANALYSIS_FORECAST_WAV_001_027]
-  - [GLOBAL_REANALYSIS_PHY_001_030]
-  - [GLOBAL_REANALYSIS_PHY_001_030_monthly]
-  - [GLOBAL_REANALYSIS_WAV_001_032_NWSHELF_Stokes]
-  - [GLOBAL_REANALYSIS_WAV_001_032_NWSHELF_VHMO]
-  - [NWSHELF_MULTIYEAR_PHY_004_009]
-
+  - **CMEMS**
+    - [CERSAT-GLO-BLENDED_WIND]()
+    - [CERSAT-GLO-BLENDED_WIND REP]()
+    - [CMEMS-GLORYS12V1-Arctic]()
+    - [Eddy accumulation data]()
+    - [GLOBAL_ANALYSIS_FORECAST_PHY_001_024]()
+    - [GLOBAL_ANALYSIS_FORECAST_PHY_001_024_OLD]()
+    - [GLOBAL_ANALYSIS_FORECAST_WAV_001_027]()
+    - [GLOBAL_REANALYSIS_PHY_001_030]()
+    - [GLOBAL_REANALYSIS_PHY_001_030_monthly]()
+    - [GLOBAL_REANALYSIS_WAV_001_032_NWSHELF_Stokes]()
+    - [GLOBAL_REANALYSIS_WAV_001_032_NWSHELF_VHMO]()
+    - [NWSHELF_MULTIYEAR_PHY_004_009]()
   - [Globcurrent PlasticTides](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-PlasticTides)
   - [FES PlasticTides](https://github.com/OceanParcels/UtrechtTeam/wiki/FES-PlasticTides)
   - [MITgcm]() Daan 
