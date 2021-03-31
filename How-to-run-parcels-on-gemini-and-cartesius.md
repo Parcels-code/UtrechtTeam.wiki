@@ -15,7 +15,7 @@ module load devtoolset/8.3.1
 ```
 
 If you want an even newer version of parcels, or one that you can change yourself, follow these steps in this order:
-* Load miniconda by typing `module load miniconda/2`. Put this line into your ~/.bashrc such that it is executed automatically every time on startup. Make sure that your ~/.bash_profile says `source $HOME/.bashrc`
+* Load miniconda by typing `module load miniconda/3`. Put this line into your ~/.bashrc such that it is executed automatically every time on startup. Make sure that your ~/.bash_profile says `source $HOME/.bashrc`
 *  git clone parcels into your home directory, i.e. go to your home directory and type `git clone https://github.com/OceanParcels/parcels.git`. You can also put it somewhere else of course, then you need to choose that path by setting the PYTHONPATH variable later
 * Go into the newly created parcels folder with `cd parcels`.
 * Install the needed environment (if it does not exist yet from previous parcels versions) by typing `conda env create -f environment_py3p6_linux.yml`. Note that you have very limited space on gemini, so you cannot have many environments. If you want to delete an old one, check out this [page](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).
