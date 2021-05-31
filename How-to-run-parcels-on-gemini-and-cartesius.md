@@ -2,7 +2,7 @@
 [Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
 
 ## How to connect to gemini?
-* Type ssh yoursolisid@gemini.science.uu.nl and enter your solis-password
+* In your terminal/command prompt, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password
 * If you don't want to do this again every time, create a config-file in ~/.ssh/
 * To disconnect, type `exit`
 
@@ -77,7 +77,7 @@ This should not cause any problems for your python script however, so you can si
 Our data is stored in `/data/oceanparcels/input_data`. If you encounter an error due to not having permission to access the data, contact e.vansebille@uu.nl
 
 ## Space and scratch directories
-You have only very limited space in your home directory on gemini. If you write large files, write them to your scratch directory: `/scratch/yourname`. If this directory does not exist, create it with `mkdir /scratch/yourname`.
+You have a maximum of 15 GB of space in your home directory on gemini. If you write large files, write them to your scratch directory: `/scratch/yourname`. If this directory does not exist, create it with `mkdir /scratch/yourname`. The files in your scratch folder may be removed after a few weeks of inactivity. For long term storage of output files use `/data/oceanparcels/output_data/data_<YOUR_NAME>/`.
 
 ## Copying files between your local computer and gemini
 Use `scp` or `rsync`. E.g. type on your local computer `scp wichm003@gemini.science.uu.nl:/home/staff/wichm003/file ./` to copy the file `file` to your computer.
