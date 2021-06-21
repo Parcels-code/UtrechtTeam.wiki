@@ -77,7 +77,7 @@ This should not cause any problems for your python script however, so you can si
 Our data is stored in `/data/oceanparcels/input_data`. If you encounter an error due to not having permission to access the data, contact e.vansebille@uu.nl
 
 ## Space and scratch directories
-You have a maximum of 15 GB of space in your home directory on gemini. If you write large files, write them to your scratch directory: `/scratch/yourname`. If this directory does not exist, create it with `mkdir /scratch/yourname`. The files in your scratch folder may be removed after a few weeks of inactivity. For long term storage of output files use `/data/oceanparcels/output_data/data_<YOUR_NAME>/`.
+You have a maximum of 15 GB of space in your home directory on gemini. To check how much storage you have used, you can type `du -s` in your home directory. If you write large files, write them to your scratch directory: `/scratch/yourname`. If this directory does not exist, create it with `mkdir /scratch/yourname`. The files in your scratch folder may be removed after a few weeks of inactivity. For long term storage of output files use `/data/oceanparcels/output_data/data_<YOUR_NAME>/`.
 
 ## Copying files between your local computer and gemini
 Use `scp` or `rsync`. E.g. type on your local computer `scp wichm003@gemini.science.uu.nl:/home/staff/wichm003/file ./` to copy the file `file` to your computer.
