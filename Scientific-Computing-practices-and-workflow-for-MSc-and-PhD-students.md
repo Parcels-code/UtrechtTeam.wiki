@@ -10,6 +10,16 @@ All [OceanParcels](https://oceanparcels.org/) and [TOPIOS](https://topios.org/) 
 
 If you want to access your repository from the command line, the starting point is to git clone the repository onto your system, e.g. `git clone https://github.com/OceanParcels/parcels.git`. Then you want to become familiar with the [basic git commands](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html) or work through a [guide](http://swcarpentry.github.io/git-novice/).
 
+Github nowadays requires a 'Personal Access Token' or an ssh-key if you want to make changes to a repository you are working on. SSH-keys are convenient, as you don't have to type in your password each time you try to access for example github or a remote server such as gemini. A step-by-step guide how to make an SSH-key for github can be found here:
+https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh
+
+You can make separate SSH-keys for your laptop and gemini (and adding them both to your github account), or copy keys, see e.g. https://gist.github.com/stormpython/9517102#copy-the-public-key
+
+If you cloned the github repository using https, you might need to change the .git/config file inside the repository, see e.g. https://stackoverflow.com/questions/7773181/git-keeps-prompting-me-for-a-password
+Under the '[remote "origin"] section' you have to change 'https://github.com/username/repo.git' to 'ssh://git@github.com/username/repo.git'
+If you cloned the repository using 'git@github.com/username/repository.git' after making the ssh key this shouldn't be necessary to adjust. 
+
+
 ### Structure your programming workflow
 #### Repositories, data flow
 #### Parcels General Structure
