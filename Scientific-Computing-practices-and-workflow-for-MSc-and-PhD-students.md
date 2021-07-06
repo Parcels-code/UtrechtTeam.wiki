@@ -16,7 +16,8 @@ https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-
 You can make separate SSH-keys for your laptop and gemini (and adding them both to your github account), or copy keys, see e.g. https://gist.github.com/stormpython/9517102#copy-the-public-key
 
 If you cloned the github repository using https, you might need to change the .git/config file inside the repository, see e.g. https://stackoverflow.com/questions/7773181/git-keeps-prompting-me-for-a-password
-Under the '[remote "origin"] section' you have to change 'https://github.com/username/repo.git' to 'ssh://git@github.com/username/repo.git'
+
+Under the '[remote "origin"] section' you have to change 'https://github.com/username/repo.git' to 'ssh://git@github.com/username/repo.git'.
 If you cloned the repository using 'git@github.com/username/repository.git' after making the ssh key this shouldn't be necessary to adjust. 
 
 
