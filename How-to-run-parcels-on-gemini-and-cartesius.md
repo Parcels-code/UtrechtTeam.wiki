@@ -58,7 +58,7 @@ cd ${HOME}/parcels/parcels/examples
 python3 example_stommel.py
 echo 'Finished computation.'
 ```
-You can put this directly into a shell script, e.g. `experiment.sh`, replace `python example_stommel.py` with your own experiment and the placeholders with your own information, and then run it via `qsub -v experiment.sh`.
+You can put this directly into a shell script, e.g. `experiment.sh`, replace `python example_stommel.py` with your own experiment and the placeholders with your own information, and then run it via `qsub -V experiment.sh`.
 
 Warning for windows users: If you create a shell script on your own windows device, the job subscription might return an error starting with "failed searching requested shell because:". If so, make sure the line endings in your shell script do not include the "^M" character. To check this you can use vim as described [here](https://stackoverflow.com/questions/3860519/see-line-breaks-and-carriage-returns-in-editor/3860538) and solve the problem with the answers [here](https://stackoverflow.com/questions/82726/convert-dos-line-endings-to-linux-line-endings-in-vim)
 
