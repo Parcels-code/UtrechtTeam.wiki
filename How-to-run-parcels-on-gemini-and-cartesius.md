@@ -15,6 +15,7 @@ module load devtoolset/8.3.1
 ```
 
 If you want an even newer version of parcels, or one that you can change yourself, follow these steps in this order:
+* Make sure you _don't_ load the `parcels` module (this could be in your ~/.bashrc file; if so remove it, log out and log in again)
 * Load miniconda by typing `module load miniconda/3`. Put this line into your ~/.bashrc such that it is executed automatically every time on startup. Make sure that your ~/.bash_profile says `source $HOME/.bashrc`
 *  git clone parcels into your home directory, i.e. go to your home directory and type `git clone https://github.com/OceanParcels/parcels.git`. You can also put it somewhere else of course, then you need to choose that path by setting the PYTHONPATH variable later
 * Go into the newly created parcels folder with `cd parcels`.
