@@ -6,7 +6,7 @@
 * If you don't want to do this again every time, create a config-file in ~/.ssh/
 * To disconnect, type `exit`
 
-## Setting up parcels on gemini
+## Setting up parcels on gemini (simple)
 The easiest way to run the latest official release of parcels on gemini is to use the `module` command:
 ```
 module load python/3.6
@@ -14,6 +14,7 @@ module load parcels
 module load devtoolset/8.3.1
 ```
 
+## Setting up parcels on gemini (advanced)
 If you want an even newer version of parcels, or one that you can change yourself, follow these steps in this order:
 * Make sure you _don't_ load the `parcels` module (this could be in your ~/.bashrc file; if so remove it, log out and log in again)
 * Load miniconda by typing `module load miniconda/3`. Put this line into your ~/.bashrc such that it is executed automatically every time on startup. Make sure that your ~/.bash_profile says `source $HOME/.bashrc`
