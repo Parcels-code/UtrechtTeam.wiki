@@ -4,7 +4,8 @@
 ## How to connect to lorenz?
 1. If you work from home, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password. If you work from the office, go directly to step 2.
 2. In your terminal/command prompt, type `ssh yoursolisid@lorenz.science.uu.nl` and enter your solis-password
-* If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz
+
+If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz
 * To disconnect, type `exit`
 
 ## Setting up parcels on lorenz
