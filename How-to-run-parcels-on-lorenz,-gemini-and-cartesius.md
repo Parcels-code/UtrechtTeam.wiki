@@ -1,3 +1,25 @@
+# Lorenz
+[Lorenz](https://github.com/IMAU-oceans/Lorenz) is the name of the server for the oceanography group at IMAU, and is especially suitable for running Parcels simulations
+
+## How to connect to lorenz?
+1. If you work from home, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password. If you work from the office, go directly to step 2.
+2. In your terminal/command prompt, type `ssh yoursolisid@lorenz.science.uu.nl` and enter your solis-password
+* If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz
+* To disconnect, type `exit`
+
+## Setting up parcels on lorenz
+The most flexible way to use parcels on lorenz is to `git clone` parcels itself, and use all the dependencies from the `parcels-dev` module. Only two steps:
+1. In your home directory, type: `git clone https://github.com/OceanParcels/parcels.git`
+2. Then, load the dependencies with `module load parcels-dev`
+
+Next time you log in, you _only_ need to perform step 2. This will give you access to the latest `master` branch of parcels, and you can also pull, push and change branches with git commands in your `parcels` directory
+
+## Hydrodynamic data on lorenz
+The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik now.
+
+## Running jobs on lorenz
+For information on running jobs on lorenz, see the https://github.com/IMAU-oceans/Lorenz page
+
 # Gemini
 [Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
 
