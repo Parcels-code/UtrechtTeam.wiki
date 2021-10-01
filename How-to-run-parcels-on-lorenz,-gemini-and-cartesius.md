@@ -11,7 +11,7 @@ If you don't want to enter your password every time, add your public ssh key to 
 ## Setting up parcels on lorenz
 The most flexible way to use parcels on lorenz is to `git clone` parcels itself, and use all the dependencies from the `parcels-dev` module. Only two steps:
 1. In your home directory, type: `git clone https://github.com/OceanParcels/parcels.git`.
-2. Type `cd parcels/` and then `python setup.py install`. Note that you may see an error; this is not a problem
+2. Type `cd parcels/` and then `python setup.py install --prefix='.'`
 3. Then, load the dependencies with `module load parcels-dev`.
 
 Next time you log in, you _only_ need to perform step 2. You could also add the line `module load parcels-dev` in your `~/.bashrc` file so that it is automatically executed when you log in. 
