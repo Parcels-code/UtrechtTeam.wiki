@@ -8,7 +8,7 @@
 
 <p><strong>GEMINI and Cartesius</strong></p>
 <ul>
-  <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-parcels-on-gemini-and-cartesius>Running parcels on gemini and cartesius</a></li>
+  <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-parcels-on-lorenz,-gemini-and-cartesius>Running parcels on lorenz, gemini and cartesius</a></li>
   <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-long-simulations-(-24-hours)-with-qsub-on-gemini>Running long simulations on gemini</a></li>
   <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/Available-data-on-gemini>Available data</a></li>
   <ul>
