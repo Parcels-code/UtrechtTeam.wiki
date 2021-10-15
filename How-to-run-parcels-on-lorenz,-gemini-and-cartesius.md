@@ -34,7 +34,7 @@ Since lorenz is behind the UU-firewall, access from home is slightly more involv
 5. Type `ssh -A -L YYYY:localhost:XXXX yoursolisid@lorenz.science.uu.nl`, where XXXX is the jupyter portnumber and YYYY is your chosen portnumber.
 6. On your local computer, open a webbrowser and go to `localhost:YYYY`, where YYYY is your chosen portnumber. 
 
-Note that, if you are at the office, you can skip step 5.
+Note that, if you are at the office, you can skip step 4.
 
 # Gemini
 [Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
