@@ -29,11 +29,10 @@ Since lorenz is behind the UU-firewall, access from home is slightly more involv
 
 1. Connect to lorenz via ssh (see [above](https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-parcels-on-lorenz%2C-gemini-and-cartesius#how-to-connect-to-lorenz)).
 2. Start jupyter with `jupyter lab --no-browser --ip=0.0.0.0`. Take note of the _jupyter portnumber_ that has been assigned (the four digits in the X's in `http://127.0.0.1:XXXX`).
-3. Choose another port number YYYY (7999 < YYYY < 9000).
-4. Open a new terminal on your local computer.
-5. Type `ssh -A -L YYYY:localhost:YYYY yoursolisid@gemini.science.uu.nl`, where YYYY is your chosen portnumber. 
-6. Type `ssh -A -L YYYY:localhost:XXXX yoursolisid@lorenz.science.uu.nl`, where XXXX is the jupyter portnumber and YYYY is your chosen portnumber.
-7. On your local computer, open a webbrowser and go to `localhost:YYYY`, where YYYY is your chosen portnumber. 
+3. Open a new terminal on your local computer.
+4. Type `ssh -A -L YYYY:localhost:YYYY yoursolisid@gemini.science.uu.nl`, where YYYY is another portnumber YYYY (7999 < YYYY < 9000) you choose. 
+5. Type `ssh -A -L YYYY:localhost:XXXX yoursolisid@lorenz.science.uu.nl`, where XXXX is the jupyter portnumber and YYYY is your chosen portnumber.
+6. On your local computer, open a webbrowser and go to `localhost:YYYY`, where YYYY is your chosen portnumber. 
 
 Note that, if you are at the office, you can skip step 5.
 
