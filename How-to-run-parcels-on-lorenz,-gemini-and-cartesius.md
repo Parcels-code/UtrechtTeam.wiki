@@ -22,7 +22,7 @@ This setup will give you access to the latest `master` branch of parcels, and yo
 The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik now.
 
 ## Running jobs on lorenz
-For information on running jobs on lorenz, see the https://github.com/IMAU-oceans/Lorenz page
+For information on running jobs on lorenz, see the https://github.com/IMAU-oceans/Lorenz page. Note that most Parcels jobs use only one core, so setting `#SBATCH -n 1` allows multiple jobs on the same node and thus decreases queue-length for everyone. 
 
 ## Remote access to lorenz using Jupyter lab from home
 Since lorenz is behind the UU-firewall, access from home is slightly more involved than from the office and requires connecting via gemini.
