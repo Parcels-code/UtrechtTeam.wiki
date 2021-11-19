@@ -24,7 +24,7 @@ GitHub facilitates basic interaction with repositories (pull/push) over two diff
 1. generate a Personal Access Token (PAS) on [this page](https://github.com/settings/tokens). Name it 'lorenz'. Regarding options, select  "repo", “read:org” and “workflow". Copy the resulting token to your clipboard. 
 2. on Lorenz, load parcels-dev if you haven't already (`module load parcels-dev`). You'll need this for the `gh` command in step 3.
 3. login using your new PAS using `gh auth login`. Choose the options Github.com, HTTPS, Github Credentials, Authentication Token. In the last step, paste the token from step 1. 
-4. Now checkout your repository using HTTPS, for example `git clone https://github.com/lvankampenhout/parcels.git` , or use an existing HTTPS checkout (note: SSH checkouts won't work. To check which type a local repo is, type `git remote get-url origin`)
+4. Now checkout any repository using HTTPS, for example a Parcels fork `git clone https://github.com/<username>/parcels.git` , or use an existing HTTPS checkout (note: SSH checkouts won't work. To check which type a local repo is, type `git remote get-url origin`)
 
 
 
