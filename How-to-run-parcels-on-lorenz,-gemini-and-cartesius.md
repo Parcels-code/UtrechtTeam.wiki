@@ -24,9 +24,9 @@ Windows users may want to use [PuttyGen](https://www.puttygen.com/).
 
 <u><summary>Workflow improvement 2: store SSH hostnames</summary></u>
 
-The login commands are quite long. Luckily it's possible to store them to save keystrokes (and human memory use).  
+The login commands are quite long. Luckily it's possible to store them to save keystrokes and human memory use. 
 
-1. (your laptop) edit the file `~/.ssh/config` (create if it doesn't exist)
+1. (your laptop) edit the file `~/.ssh/config`, create if it doesn't exist.
 2. (your laptop) add these lines:
 ```
 Host gemini
@@ -35,7 +35,7 @@ Host gemini
 ```
 3. (your laptop) save and exit. 
 4. connect to gemini using `ssh gemini`
-5. (gemini) edit the file `~/.ssh/config` (create if it doesn't exist)
+5. (gemini) edit the file `~/.ssh/config`, create if it doesn't exist.
 6. (gemini) add these lines: 
 ```
 Host lorenz
@@ -63,7 +63,7 @@ The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If 
 ## Automatic GitHub authentication
 GitHub facilitates basic interaction with repositories (pull/push) over two different protocols: SSH and HTTPS. The following instructions set you up for automatic authentication for HTTPS repo's, for SSH (using ssh keys) see [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent). 
 
-1. generate a Personal Access Token (PAS) on [this page](https://github.com/settings/tokens). Name it 'lorenz'. Regarding options, select  "repo", “read:org” and “workflow". Copy the resulting token to your clipboard. 
+1. generate a Personal Access Token (PAS) on [this page](https://github.com/settings/tokens). Name it "lorenz". Regarding options, select  "repo", “read:org” and “workflow". Copy the resulting token to your clipboard. 
 2. on Lorenz, load parcels-dev if you haven't already (`module load parcels-dev`). You'll need this for the `gh` command in step 3.
 3. login using your new PAS using `gh auth login`. Choose the options Github.com, HTTPS, Github Credentials, Authentication Token. In the last step, paste the token from step 1. 
 4. From now on, authentication should be automatic (read: no passwords required) when interacting with Github HTTPS repositories, for instance the Parcels clone that you made in the preceding section. 
@@ -80,13 +80,13 @@ The [Lorenz](https://github.com/IMAU-oceans/Lorenz) cluster is composed of one m
 
 ```srun -n 1 -t 2:00:00 --pty bash -il```
 
-This will request a single CPU core (`-n 1`) for 2 hours ('-t'). When you're done working, please release your allocation by typing 
+This will request a single CPU core (`-n 1`) for 2 hours (`-t`). When you're done working, please release your allocation by typing 
 
 ```exit```
 
 
 ## Jupyter Lab on a compute node
-Running a interactive Jupyter notebook is a great way to work, but is slightly involved to set up (we use SSH tunneling). In particular when working at home, since the UU firewall requires connecting via the gemini server. When working at the office, the steps involving gemini can be skipped.
+Running a interactive Jupyter notebook is a great way to work, but is slightly involved to set up. Here, we use SSH tunneling. This method is particular cumbersome when working at home, since the UU firewall requires all connections to go through the gemini server. Obviously, the steps with gemini can be skipped when working at the office. 
 
 ### Instructions (once)
 <details>
@@ -118,15 +118,14 @@ Take note of the _jupyter portnumber_ that has been assigned (the four digits in
 
 #### Terminal 2.
 
-In this terminal we set up several consecutive SSH tunnels. 
+Open a new terminal window or tab on your local computer. In this terminal we set up several consecutive SSH tunnels. 
 
-1. Open a new terminal on your local computer.
-2. Pick a random number YYYY between 8000 and 9000. This will be our SSH port number for the tunnel. Try another number if something fails. 
-3. (your laptop) `ssh -A -L YYYY:localhost:YYYY yoursolisid@gemini.science.uu.nl`
-4. (gemini) `ssh -A -L YYYY:localhost:XXXX yoursolisid@lorenz.science.uu.nl`
-5. (lorenz) `ssh -A -L YYYY:localhost:XXXX yoursolisid@hostname.science.uu.nl`
-, where `hostname` is the compute node hostname, XXXX is the Jupyter portnumber. 
-6. Open a webbrowser on your local computer and go to `localhost:YYYY`, where YYYY is your chosen portnumber. When asked for a password/token, use the one that you noted in step 2.
+1. Pick a random number YYYY between 8000 and 9000. This will be our SSH port number for the tunnel. Try another number if something fails. 
+2. (your laptop) `ssh -A -L YYYY:localhost:YYYY yoursolisid@gemini.science.uu.nl`
+3. (gemini) `ssh -A -L YYYY:localhost:YYYY yoursolisid@lorenz.science.uu.nl`
+4. (lorenz) `ssh -A -L YYYY:localhost:XXXX yoursolisid@hostname.science.uu.nl`
+, where `hostname` is the compute node hostname, XXXX is the Jupyter portnumber from Terminal 1.
+5. Open a webbrowser on your local computer and go to `localhost:YYYY`, where YYYY is your chosen portnumber. When asked for a password/token, use the one that you noted in step 2.
 
 **Pro Tip:** Use the workflow improvements at the beginning of this page to save typing.
 
