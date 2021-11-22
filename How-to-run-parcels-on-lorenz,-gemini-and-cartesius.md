@@ -250,6 +250,13 @@ _* Note that there seems to be a problem with the installation of `cartopy` on g
 If you have problems, ask the other people in the group. If they don't know, ask Carel van der Werf.
 
 # Cartesius
+
+The Cartesius cluster no longer exists, the instructions are kept for reference only. 
+
+<details>
+
+<u><summary>Toggle instructions</summary></u>
+
 ## How to connect to cartesius?
 * You need an account. Ask the PI of your project to ask for one with an E-Mail to helpdesk@surfsara.nl.
 * Connect via `ssh yourcartesiusname@cartesius.surfsara.nl`
@@ -281,3 +288,4 @@ Our data is stored at `/projects/0/topios`.
 
 ## In case of problems
 Surfsara has a very good helpdesk where you receive an answer usually within a few hours: helpdesk@surfsara.nl.
+</details>
