@@ -2,11 +2,50 @@
 [Lorenz](https://github.com/IMAU-oceans/Lorenz) is the name of the server for the oceanography group at IMAU, and is especially suitable for running Parcels simulations.
 
 ## How to connect to lorenz?
-1. If you work from home, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password. If you work from the office, go directly to step 2.
+1. When working at _home_, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password. When working at the _office_, go directly to step 2.
 2. In your terminal/command prompt, type `ssh yoursolisid@lorenz.science.uu.nl` and enter your solis-password.
+3. To disconnect, type `exit` once (at the office) or twice (at home). 
 
-If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz.
-* To disconnect, type `exit`.
+<details>
+
+<u><summary>Workflow improvement 1: automated SSH authentication</summary></u>
+
+If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz, or follow these instructions (Linux/OSX): 
+
+1. (your laptop) `ssh-keygen` (default filename `id_rsa` is OK, passphrase is optional)
+2. (your laptop) `ssh-copy-id <yoursolisid>@gemini.science.uu.nl`
+3. (gemini) `ssh-keygen`
+4. (gemini) `ssh-copy-id <yoursolisid>@lorenz.science.uu.nl`
+
+Windows users may want to use [PuttyGen](https://www.puttygen.com/).
+</details>
+
+<details>
+
+<u><summary>Workflow improvement 2: store SSH hostnames</summary></u>
+
+The login commands are quite long. Luckily it's possible to store them to save keystrokes (and human memory use).  
+
+1. (your laptop) edit the file `~/.ssh/config` (create if it doesn't exist)
+2. (your laptop) add these lines:
+```
+Host gemini
+   hostname gemini.science.uu.nl
+   user <yoursolisid>
+```
+3. (your laptop) save and exit. 
+4. connect to gemini using `ssh gemini`
+5. (gemini) edit the file `~/.ssh/config` (create if it doesn't exist)
+6. (gemini) add these lines: 
+```
+Host lorenz
+   hostname lorenz.science.uu.nl
+   user <yoursolisid>
+```
+7. (gemini) connect to lorenz using `ssh lorenz`
+
+From now on, you only need to remember these two abbreviations (`ssh gemini` & `ssh lorenz`). 
+</details>
 
 ## Setting up parcels on lorenz
 The most flexible way to use parcels on lorenz is to `git clone` parcels itself, and use all the dependencies from the `parcels-dev` module. Only two steps:
