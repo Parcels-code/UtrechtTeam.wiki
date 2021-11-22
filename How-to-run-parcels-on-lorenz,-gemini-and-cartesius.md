@@ -25,7 +25,12 @@ GitHub facilitates basic interaction with repositories (pull/push) over two diff
 2. on Lorenz, load parcels-dev if you haven't already (`module load parcels-dev`). You'll need this for the `gh` command in step 3.
 3. login using your new PAS using `gh auth login`. Choose the options Github.com, HTTPS, Github Credentials, Authentication Token. In the last step, paste the token from step 1. 
 4. From now on, authentication should be automatic (read: no passwords required) when interacting with Github HTTPS repositories, for instance the Parcels clone that you made in the preceding section. 
+5. In case it still doesn't work, you may need to add the following lines to the file `~/.gitconfig`:
 
+```
+[credential "https://github.com"]
+        helper = !gh auth git-credential
+```
 
 ## Hydrodynamic data on lorenz
 The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik now.
