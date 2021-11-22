@@ -123,7 +123,7 @@ Open a new terminal window or tab on your local computer. In this terminal we se
 1. Pick a random number YYYY between 8000 and 9000. This will be our SSH port number for the tunnel. Try another number if something fails. 
 2. (your laptop) `ssh -A -L YYYY:localhost:YYYY yoursolisid@gemini.science.uu.nl`
 3. (gemini) `ssh -A -L YYYY:localhost:YYYY yoursolisid@lorenz.science.uu.nl`
-4. (lorenz) `ssh -A -L YYYY:localhost:XXXX yoursolisid@hostname.science.uu.nl`
+4. (lorenz) `ssh -A -L YYYY:localhost:XXXX yoursolisid@hostname`
 , where `hostname` is the compute node hostname, XXXX is the Jupyter portnumber from Terminal 1.
 5. Open a webbrowser on your local computer and go to `localhost:YYYY`, where YYYY is your chosen portnumber. When asked for a password/token, use the one that you noted in step 2.
 
