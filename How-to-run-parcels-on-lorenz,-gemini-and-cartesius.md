@@ -1,7 +1,7 @@
 # Lorenz
-[Lorenz](https://github.com/IMAU-oceans/Lorenz) is the name of the server for the oceanography group at IMAU, and is especially suitable for running Parcels simulations.
+[Lorenz](https://github.com/IMAU-oceans/Lorenz) is the IMAU oceanography group's server and the preferred machine for running Parcels simulations. 
 
-## How to connect to lorenz?
+## Connecting
 1. When working at _home_, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password. When working at the _office_, go directly to step 2.
 2. In your terminal/command prompt, type `ssh yoursolisid@lorenz.science.uu.nl` and enter your solis-password.
 3. To disconnect, type `exit` once (at the office) or twice (at home). 
@@ -47,7 +47,7 @@ Host lorenz
 From now on, you only need to remember these two abbreviations (`ssh gemini` & `ssh lorenz`). 
 </details>
 
-## Setting up parcels on lorenz
+## Setting up parcels
 The most flexible way to use parcels on lorenz is to `git clone` parcels itself, and use all the dependencies from the `parcels-dev` module. Only two steps:
 1. In your home directory, type: `git clone https://github.com/OceanParcels/parcels.git`
 2. Type `cd parcels/` and then `python setup.py install --prefix='.'`
@@ -57,8 +57,11 @@ Next time you log in, you _only_ need to perform step 2. You could also add the 
 
 This setup will give you access to the latest `master` branch of parcels, and you can also pull, push and change branches with git commands in your `parcels` directory.
 
-## Interact with GitHub on lorenz
-GitHub facilitates basic interaction with repositories (pull/push) over two different protocols: SSH and HTTPS. The following instructions are for HTTPS interaction, for SSH interaction (using ssh keys), see [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent). 
+## Hydrodynamic data
+The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik now.
+
+## Automatic GitHub authentication
+GitHub facilitates basic interaction with repositories (pull/push) over two different protocols: SSH and HTTPS. The following instructions set you up for automatic authentication for HTTPS repo's, for SSH (using ssh keys) see [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent). 
 
 1. generate a Personal Access Token (PAS) on [this page](https://github.com/settings/tokens). Name it 'lorenz'. Regarding options, select  "repo", “read:org” and “workflow". Copy the resulting token to your clipboard. 
 2. on Lorenz, load parcels-dev if you haven't already (`module load parcels-dev`). You'll need this for the `gh` command in step 3.
@@ -71,23 +74,68 @@ GitHub facilitates basic interaction with repositories (pull/push) over two diff
         helper = !gh auth git-credential
 ```
 
-## Hydrodynamic data on lorenz
-The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik now.
 
-## Running jobs on lorenz
-For information on running jobs on lorenz, see the https://github.com/IMAU-oceans/Lorenz page. Note that most Parcels jobs use only one core, so setting `#SBATCH -n 1` allows multiple jobs on the same node and thus decreases queue-length for everyone. 
+## Running interactive jobs
+The [Lorenz](https://github.com/IMAU-oceans/Lorenz) cluster is composed of one main node (where you login) and several compute nodes. It is preferred to run any compute-intensive or data-intensive jobs on a compute node. You request an interactive compute-node allocation as follows: 
 
-## Remote access to lorenz using Jupyter lab from home
-Since lorenz is behind the UU-firewall, access from home is slightly more involved than from the office and requires connecting via gemini.
+```srun -n 1 -t 2:00:00 --pty bash -il```
 
-1. Connect to lorenz via ssh (see [above](https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-parcels-on-lorenz%2C-gemini-and-cartesius#how-to-connect-to-lorenz)).
-2. Start jupyter with `jupyter lab --no-browser --ip=0.0.0.0`. Take note of the _jupyter portnumber_ that has been assigned (the four digits in the X's in `http://127.0.0.1:XXXX`) and the _token_ (the long string after `token=`).
-3. Open a new terminal on your local computer.
-4. Type `ssh -A -L YYYY:localhost:YYYY yoursolisid@gemini.science.uu.nl`, where YYYY is another portnumber you choose (7999 < YYYY < 9000). 
-5. Type `ssh -A -L YYYY:localhost:XXXX yoursolisid@lorenz.science.uu.nl`, where XXXX is the jupyter portnumber and YYYY is your chosen portnumber.
-6. On your local computer, open a webbrowser and go to `localhost:YYYY`, where YYYY is your chosen portnumber. When asked for a password/token, use the one that you noted in step 2.
+This will request a single CPU core (`-n 1`) for 2 hours ('-t'). When you're done working, please release your allocation by typing 
 
-Note that, if you are at the office, you can skip step 4.
+```exit```
+
+
+## Jupyter Lab on a compute node
+Running a interactive Jupyter notebook is a great way to work, but is slightly involved to set up (we use SSH tunneling). In particular when working at home, since the UU firewall requires connecting via the gemini server. When working at the office, the steps involving gemini can be skipped.
+
+### Instructions (once)
+<details>
+
+<u><summary>Toggle instructions</summary></u>
+
+1. (lorenz) `ssh-keygen`
+2. (lorenz) `ssh-copy-id localhost`
+
+These instructions enable automatic SSH authentication with the compute nodes.
+</details>
+
+### Instructions (always)
+
+#### Terminal 1.
+
+1. Request a compute node for a long enough time e.g.
+
+```srun -n 1 -t 8:00:00 --pty bash -il```
+
+Take note of the _compute node hostname_, probably something like `node02`. When unsure, type `hostname`. 
+
+2. Start the Jupyter server with 
+
+```jupyter lab --no-browser```. 
+
+Take note of the _jupyter portnumber_ that has been assigned (the four digits in the X's in `http://127.0.0.1:XXXX`) and the _token_ (the long string after `token=`).
+
+
+#### Terminal 2.
+
+In this terminal we set up several consecutive SSH tunnels. 
+
+1. Open a new terminal on your local computer.
+2. Pick a random number YYYY between 8000 and 9000. This will be our SSH port number for the tunnel. Try another number if something fails. 
+3. (your laptop) `ssh -A -L YYYY:localhost:YYYY yoursolisid@gemini.science.uu.nl`
+4. (gemini) `ssh -A -L YYYY:localhost:XXXX yoursolisid@lorenz.science.uu.nl`
+5. (lorenz) `ssh -A -L YYYY:localhost:XXXX yoursolisid@hostname.science.uu.nl`
+, where `hostname` is the compute node hostname, XXXX is the Jupyter portnumber. 
+6. Open a webbrowser on your local computer and go to `localhost:YYYY`, where YYYY is your chosen portnumber. When asked for a password/token, use the one that you noted in step 2.
+
+**Pro Tip:** Use the workflow improvements at the beginning of this page to save typing.
+
+## Running batch jobs 
+See https://github.com/IMAU-oceans/Lorenz
+
+_Note that most Parcels jobs use only one core, so set `#SBATCH -n 1`_
+
+
 
 # Gemini
 [Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
