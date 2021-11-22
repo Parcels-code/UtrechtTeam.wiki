@@ -6,7 +6,7 @@
   <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/Scientific-Computing-practices-and-workflow-for-MSc-and-PhD-students>Scientific Computing practices</a></li>
 </ul>
 
-<p><strong>GEMINI and Cartesius</strong></p>
+<p><strong>Working on the cluster</strong></p>
 <ul>
   <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-parcels-on-lorenz,-gemini-and-cartesius>Running parcels on lorenz, gemini and cartesius</a></li>
   <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-long-simulations-(-24-hours)-with-qsub-on-gemini>Running long simulations on gemini</a></li>
