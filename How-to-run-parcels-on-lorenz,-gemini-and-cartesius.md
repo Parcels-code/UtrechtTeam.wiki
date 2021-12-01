@@ -28,7 +28,7 @@ Host lorenz
 ```
 3. (your laptop) save and exit. 
 
-From now on, you may connect with just `ssh lorenz`. The connection will be routed through gemini automatically (`ProxyJump`).
+From now on, you may connect with just `ssh lorenz`. The connection will be routed through gemini automatically (thanks to [ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump)).
 
 </details>
 
