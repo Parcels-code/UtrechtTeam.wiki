@@ -2,49 +2,48 @@
 [Lorenz](https://github.com/IMAU-oceans/Lorenz) is the IMAU oceanography group's server and the preferred machine for running Parcels simulations. 
 
 ## Connecting
-1. When working at _home_, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password. When working at the _office_, go directly to step 2.
-2. In your terminal/command prompt, type `ssh yoursolisid@lorenz.science.uu.nl` and enter your solis-password.
+When working at the university, go directly to step 2.
+
+1. In a terminal, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password. 
+2. On gemini, type `ssh yoursolisid@lorenz.science.uu.nl` and enter your solis-password.
 3. To disconnect, type `exit` once (at the office) or twice (at home). 
 
-<details>
-
-<u><summary>Workflow improvement 1: automated SSH authentication</summary></u>
-
-If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz, or follow these instructions (Linux/OSX): 
-
-1. (your laptop) `ssh-keygen` (default filename `id_rsa` is OK, passphrase is optional)
-2. (your laptop) `ssh-copy-id <yoursolisid>@gemini.science.uu.nl`
-3. (gemini) `ssh-keygen`
-4. (gemini) `ssh-copy-id <yoursolisid>@lorenz.science.uu.nl`
-
-Windows users may want to use [PuttyGen](https://www.puttygen.com/).
-</details>
+Unfortunately, this login procedure is rather cumbersome, especially from home. Luckily it's possible to store most details, saving keystrokes and human memory use. Read more on these workflow improvements below.
 
 <details>
 
-<u><summary>Workflow improvement 2: store SSH hostnames</summary></u>
+<u><summary>Workflow improvement 1: store SSH hostnames</summary></u>
 
-The login commands are quite long. Luckily it's possible to store them to save keystrokes and human memory use. 
-
-1. (your laptop) edit the file `~/.ssh/config`, create if it doesn't exist.
-2. (your laptop) add these lines:
+1. On your local machine, edit the file `~/.ssh/config`, create if it doesn't exist.
+2. Add the following lines:
 ```
 Host gemini
    hostname gemini.science.uu.nl
    user <yoursolisid>
-```
-3. (your laptop) save and exit. 
-4. connect to gemini using `ssh gemini`
-5. (gemini) edit the file `~/.ssh/config`, create if it doesn't exist.
-6. (gemini) add these lines: 
-```
+
 Host lorenz
    hostname lorenz.science.uu.nl
    user <yoursolisid>
+   ProxyJump gemini
 ```
-7. (gemini) connect to lorenz using `ssh lorenz`
+3. (your laptop) save and exit. 
 
-From now on, you only need to remember these two abbreviations (`ssh gemini` & `ssh lorenz`). 
+From now on, you may connect with just `ssh lorenz`. The connection will be routed through gemini automatically (`ProxyJump`).
+
+</details>
+
+
+<details>
+
+<u><summary>Workflow improvement 2: automated SSH authentication</summary></u>
+
+If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz, or follow these instructions (Linux/OSX): 
+
+1. On your local machine, type `ssh-keygen` (default filename `id_rsa` is OK, passphrase is optional)
+2. Type `ssh-copy-id gemini`, enter your solis-password when asked.
+3. Type `ssh-copy-id lorenz`, enter your solis-password when asked.
+
+Windows users may want to use [PuttyGen](https://www.puttygen.com/).
 </details>
 
 ## Setting up parcels
@@ -121,13 +120,12 @@ Take note of the _jupyter portnumber_ that has been assigned (the four digits in
 Open a new terminal window or tab on your local computer. In this terminal we set up several consecutive SSH tunnels. 
 
 1. Pick a random number YYYY between 8000 and 9000. This will be our SSH port number for the tunnel. Try another number if something fails. 
-2. (your laptop) `ssh -A -L YYYY:localhost:YYYY yoursolisid@gemini.science.uu.nl`
-3. (gemini) `ssh -A -L YYYY:localhost:YYYY yoursolisid@lorenz.science.uu.nl`
-4. (lorenz) `ssh -A -L YYYY:localhost:XXXX yoursolisid@hostname`
-, where `hostname` is the compute node hostname, XXXX is the Jupyter portnumber from Terminal 1.
+2. (your laptop) `ssh -A -L YYYY:localhost:YYYY lorenz`
+4. (lorenz) `ssh -A -L YYYY:localhost:XXXX $hostname`
+, where `$hostname` is the compute node hostname, XXXX is the Jupyter portnumber from Terminal 1.
 5. Open a webbrowser on your local computer and go to `localhost:YYYY`, where YYYY is your chosen portnumber. When asked for a password/token, use the one that you noted in step 2.
 
-**Pro Tip:** Use the workflow improvements at the beginning of this page to save typing.
+_NOTE: Step 2 assumes that you performed the workflow improvements under 'Connecting', at the top of this page._
 
 ## Running batch jobs 
 See https://github.com/IMAU-oceans/Lorenz
