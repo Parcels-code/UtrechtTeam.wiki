@@ -26,9 +26,9 @@ Host lorenz
    user <yoursolisid>
    ProxyJump gemini
 ```
-3. (your laptop) save and exit. 
+3. Save file and exit. 
 
-From now on, you may connect with just `ssh lorenz`. The connection will be routed through gemini automatically (thanks to [ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump)).
+From now on, you can connect with just `ssh lorenz`. The connection will be routed through gemini automatically, thanks to [ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump).
 
 </details>
 
@@ -120,7 +120,7 @@ Take note of the _jupyter portnumber_ that has been assigned (the four digits in
 Open a new terminal window or tab on your local computer. In this terminal we set up several consecutive SSH tunnels. 
 
 1. Pick a random number YYYY between 8000 and 9000. This will be our SSH port number for the tunnel. Try another number if something fails. 
-2. (your laptop) `ssh -A -L YYYY:localhost:YYYY lorenz`
+2. (local machine) `ssh -A -L YYYY:localhost:YYYY lorenz`
 4. (lorenz) `ssh -A -L YYYY:localhost:XXXX $hostname`
 , where `$hostname` is the compute node hostname, XXXX is the Jupyter portnumber from Terminal 1.
 5. Open a webbrowser on your local computer and go to `localhost:YYYY`, where YYYY is your chosen portnumber. When asked for a password/token, use the one that you noted in step 2.
