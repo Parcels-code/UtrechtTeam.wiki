@@ -57,7 +57,7 @@ Next time you log in, you _only_ need to perform step 2. You could also add the 
 This setup will give you access to the latest `master` branch of parcels, and you can also pull, push and change branches with git commands in your `parcels` directory.
 
 ## Hydrodynamic data
-The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik now.
+The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik now. See [here](https://github.com/OceanParcels/UtrechtTeam/wiki/MOi-hydrodynamics-(psy4v3r1-daily)) for information how to use the MOi data, including some example code for creating a `FieldSet`.
 
 ## Automatic GitHub authentication
 GitHub facilitates basic interaction with repositories (pull/push) over two different protocols: SSH and HTTPS. The following instructions set you up for automatic authentication for HTTPS repo's, for SSH (using ssh keys) see [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent). 
@@ -131,7 +131,6 @@ _NOTE: Step 2 assumes that you performed the workflow improvements under 'Connec
 See https://github.com/IMAU-oceans/Lorenz
 
 _Note that most Parcels jobs use only one core, so set `#SBATCH -n 1`_
-
 
 
 # Gemini
