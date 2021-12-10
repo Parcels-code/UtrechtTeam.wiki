@@ -12,6 +12,7 @@
   <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/How-to-run-long-simulations-(-24-hours)-with-qsub-on-gemini>Running long simulations on gemini</a></li>
   <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/Available-data-on-gemini>Available data</a></li>
   <ul>
+    <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/MOi-hydrodynamics-(psy4v3r1-daily)>MOi hydrodynamics (psy4v3r1-daily)</a></li>
     <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/HYCOM>HYCOM</a></li>
     <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/SMOC>SMOC</a></li>
     <li><a href=https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.083-ocean>NEMO 1/12</a></li>
