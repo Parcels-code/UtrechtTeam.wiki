@@ -1,6 +1,6 @@
 - **Location of data on lorenz**: `/storage/shared/oceanparcels/input_data/MOi/biomer4v2r1`
 - **location of _coordinates_ on lorenz**: `/storage/shared/oceanparcels/input_data/MOi/domain_ORCA025-N006`
-- **Simulation**: [PISCES-NEMO3.6 Global 1/4° Reanalysis biomer4v2r1-weekly](https://www.mercator-ocean.fr/en/solutions-expertise/accessing-digital-data/product-details/?offer=8d0c01f3-81c7-0a59-0d06-602fdf63c5b6&system=dc40b324-7de7-0732-880b-5d9dcf7d344a)
+- **Simulation**: [PISCES-NEMO3.6 Global 1/4° Analysis & Forecast biomer4v2r1-weekly (BIO4)](https://www.mercator-ocean.fr/en/solutions-expertise/accessing-digital-data/product-details/?offer=8d0c01f3-81c7-0a59-0d06-602fdf63c5b6&system=dc40b324-7de7-0732-880b-5d9dcf7d344a)
 - **Region**: Global
 - **Period**: 2009/01/01 - 2020/01/30
 - **Frequency**: weekly
