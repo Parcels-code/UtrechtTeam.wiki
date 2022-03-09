@@ -1,0 +1,25 @@
+# ERA5 NW shelf Wind
+
+ - **Location on GEMINI** : /eNATL60/
+ - **Region** : NorthWest shelf
+ - **Period** : 01/07/2009-30/06/2010
+ - **Frequency** : 1h
+ - **Resolution** :
+    - time : 1h
+    - space : 1/60 degree
+ - **Coverage** :
+    - time : 01/07/2009 -
+    - space : [-35, -18, 30, 40] (minlon, maxlon, minlat, maxlat)
+ - **Variables** : somecrty, sozocrtx (meridional, zonal velocity)
+ - **Vertical levels** : surface
+ - **Parcels users** :
+        - Mikael Kaandorp
+ - Copied to GEMINI by :  Mikael Kaandorp
+ - **Data source** : Aurelie Albert (Ocean-Next, Grenoble, France)
+ - Contact person to inform of data use : Julien Le Sommer (julien.lesommer@univ-grenoble-alpes.fr) and Aurelier Albert (aurelie.albert@univ-grenoble-alpes.fr)
+ - Documentation :
+    - https://github.com/ocean-next/eNATL60
+    - https://lesommer.github.io/2019/05/12/eNATL60-runs-completed/ 
+ - References :
+    - https://www.sciencedirect.com/science/article/pii/S027311772030048X?casa_token=gxbkjVl2Ep4AAAAA:5qyD67EcnmAwWG4Kw_kSYhnmjPrthdL7jfL-0CzLpEGQoc9RaufiTVQU4Y3253MnKEWAA0DY
+    -  
