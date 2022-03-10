@@ -25,7 +25,8 @@ variables = {'U': 'vozocrtx', 'V': 'vomecrty'}
 dimensions = {'U': {'lon': 'glamf', 'lat': 'gphif', 'depth': 'depthw', 'time': 'time_counter'},
               'V': {'lon': 'glamf', 'lat': 'gphif', 'depth': 'depthw', 'time': 'time_counter'}}
 indices = {'depth': range(0, 2)}  # Note at least two depth layers need to be loaded
-fieldset = FieldSet.from_nemo(filenames, variables, dimensions, indices=indices)```
+fieldset = FieldSet.from_nemo(filenames, variables, dimensions, indices=indices)
+```
 
 Parcels code to load **3D** fields
 ```python
