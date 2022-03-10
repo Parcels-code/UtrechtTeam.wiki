@@ -16,16 +16,16 @@ Parcels code to load **2D** fields
 data_path = '/storage/shared/oceanparcels/input_data/MOi/'
 ufiles = sorted(glob(data_path+'psy4v3r1/psy4v3r1-daily_U_*.nc'))
 vfiles = [f.replace('_U_', '_V_') for f in ufiles]
+wfiles = [f.replace('_U_', '_W_') for f in ufiles]
 mesh_mask = data_path + 'domain_ORCA0083-N006/coordinates.nc'
 
-filenames = {'U': {'lon': mesh_mask, 'lat': mesh_mask, 'data': ufiles},
-             'V': {'lon': mesh_mask, 'lat': mesh_mask, 'data': vfiles}}
+filenames = {'U': {'lon': mesh_mask, 'lat': mesh_mask, 'depth': wfiles[0], 'data': ufiles},
+             'V': {'lon': mesh_mask, 'lat': mesh_mask, 'depth': wfiles[0], 'data': vfiles}}
 variables = {'U': 'vozocrtx', 'V': 'vomecrty'}
-dimensions = {'U': {'lon': 'glamf', 'lat': 'gphif', 'time': 'time_counter'},
-              'V': {'lon': 'glamf', 'lat': 'gphif', 'time': 'time_counter'}}
-
-fieldset = FieldSet.from_nemo(filenames, variables, dimensions)
-```
+dimensions = {'U': {'lon': 'glamf', 'lat': 'gphif', 'depth': 'depthw', 'time': 'time_counter'},
+              'V': {'lon': 'glamf', 'lat': 'gphif', 'depth': 'depthw', 'time': 'time_counter'}}
+indices = {'depth': range(0, 2)}  # Note at least two depth layers need to be loaded
+fieldset = FieldSet.from_nemo(filenames, variables, dimensions, indices=indices)```
 
 Parcels code to load **3D** fields
 ```python
