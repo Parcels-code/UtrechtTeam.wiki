@@ -8,4 +8,6 @@
 - **Grid**: 0.25 degree
 - **Source**: 'http://www.ifremer.fr/opendap/cerdap1/globcurrent/v2.0/global_025_deg/total_hs'
 - **Documentation**: http://www.globcurrent.org/, https://doi.org/10.1002/2014GL061773
-- **Used by**: Victor Onink
+- **Used by**: Victor Onink, Laura Gomez Navarro
+- **Links**: 
+    - http://globcurrent.ifremer.fr/products-data/products-overview
