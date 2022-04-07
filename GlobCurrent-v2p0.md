@@ -1,7 +1,7 @@
 - **Location on gemini**: /GlobCurrent/v2p0/
 - **Simulation**: -
 - **Region**: Global
-- **Period**: -
+- **Period**: 2002 - 2014
 - **Frequency**: 3 hours
 - **Variables**: 'eastward_eulerian_current_velocity', 'northward_eulerian_current_velocity'
 - **Vertical levels**: Surface
