@@ -3,11 +3,11 @@
 - **Region**: - Atlantic Ocean
 - **Period**: - 01/01/2009 - 31/12/2018
 - **Frequency**: - Per day at 12:00:00
-- **Variables**: - uo, vo
+- **Variables**: - uo, vo, wo, thetao, so
 - **Horizontal resolution**: - 1/16° (0.0625)
 - **Vertical levels**: - 50 
 - **Grid**: - C - Grid
 - **Mask file**: - GLOB16L98_mesh_mask_atlantic.nc
-- **Source**: -
-- **Documentation**: - 
+- **Source**: - 
+- **Documentation**: - [https://gmd.copernicus.org/articles/9/2665/2016/](https://gmd.copernicus.org/articles/9/2665/2016/) 
 - **Used by**: Darshika Manral
