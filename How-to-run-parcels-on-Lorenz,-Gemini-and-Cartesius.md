@@ -95,7 +95,7 @@ You can save the following script as `request_interactive_node.sh` or something 
 # Default partition is "normal"
 partition="normal"
 # Default node name is unset
-node_name="node01"
+node_name=""
 # Default runtime is 8 hours for "normal" partition
 runtime="08:00:00"
 
