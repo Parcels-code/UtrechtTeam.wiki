@@ -84,6 +84,59 @@ This will request a single CPU core (`-n 1`) for 2 hours (`-t`). When you're don
 ```exit```
 
 
+<details>
+
+<u><summary>A more advanced script for requesting interactive nodes.</summary></u>
+
+You can save the following script as `request_interactive_node.sh` or something similar, so that you do not need to remember the above line anymore. Running `bash request_interactive_node.sh` will automatically log you into a compute node. You can still request a specific partition, node or deviating runtime using the options `[-p partition] [-n node_name] [-t runtime]`.
+```bash
+#!/bin/bash
+
+# Default partition is "normal"
+partition="normal"
+# Default node name is unset
+node_name="node01"
+# Default runtime is 8 hours for "normal" partition
+runtime="08:00:00"
+
+# Parse command line arguments
+while getopts "p:n:t:" opt; do
+  case ${opt} in
+    p ) partition="$OPTARG"
+      ;;
+    n ) node_name="$OPTARG"
+      if [ "$node_name" == "node09" ]; then
+        partition="short"
+        runtime="03:00:00"
+      fi
+      ;;
+    t ) runtime="$OPTARG"
+      ;;
+    \? ) echo "Usage: request_interactive.sh [-p partition] [-n node_name] [-t runtime]"
+      exit 1
+      ;;
+  esac
+done
+
+if [ "$partition" == "short" ]; then
+  echo "Requesting interactive node on short partition"
+  runtime="03:00:00"
+  node_name="node09"
+else
+  echo "Requesting interactive node on normal partition"
+fi
+
+# Request an interactive session
+if [ -z "$node_name" ]; then
+  srun --partition="$partition" --time="$runtime" --pty bash -il
+else
+  srun --partition="$partition" --nodelist="$node_name" --time="$runtime" --pty bash -il
+fi
+```
+
+</details>
+
+
 ## Jupyter Lab on a compute node
 Running a interactive Jupyter notebook is a great way to work, but is slightly involved to set up. Here, we use SSH tunneling. This method is particular cumbersome when working at home, since the UU firewall requires all connections to go through the gemini server. Obviously, the steps with gemini can be skipped when working at the office. 
 
@@ -131,6 +184,34 @@ _NOTE: Step 2 assumes that you performed the workflow improvements under 'Connec
 See https://github.com/IMAU-oceans/Lorenz
 
 _Note that most Parcels jobs use only one core, so set `#SBATCH -n 1`_
+
+
+## Using VS Code on a compute node
+Another way to develop, debug and analyze your work on Lorenz is through [VS Code](https://code.visualstudio.com). VS Code supports interactive Spyder-like development, debugging, Git, and Jupyter notebooks. It also has a built-in file browser. Lastly, VS Code supports many plug-ins, amongst which [Github Copilot](https://github.com/features/copilot/): an AI that can give code suggestions (similar to ChatGPT). GitHub Codepilot is free for [students](https://education.github.com/pack) and [open source developers](https://docs.github.com/en/copilot/quickstart). 
+
+To use VS Code on Lorenz: 
+ 1. Install VS Code on your own computer.
+ 2. Set-up SSH authentication properly. See instructions for at the top of this page (`Workflow improvement 1: store SSH hostnames`).
+ 3. In VS Code, install the [Remote - SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh). 
+ 4. On the bottom-left, there is now a green `remote connection` button. If you click on it, a menu pops up, where you can click `Connect to Host`. If you set up SSH correctly, Lorenz should be available as a host. 
+ 5. For Python development, install the `Python`, `Pylance`, and `Jupyter` extensions. Optionally install the `GitHub Copilot` AI extension.
+
+For running computationally intensive jobs, you can also use VS Code on a compute node.
+ 1. Open a terminal and SSH into Lorenz
+ 2. Open a screen session: `screen`.
+ 3. Request an interactive node using the above instructions. The node you're connected to is shown at each line after the `@` symbol (i.e. `[1234567@node01 ~]$` means you're connected to node01.
+ 4. You need to add the interactive node as an available host to your SSH Config. In VS Code, open the command palette (`CMD/CTRL + SHIFT + P`) and type `ssh config`. Choose your configuration file (usually the first)
+    - Add the node to your `config` file:
+```
+Host lorenznode01
+    HostName node01
+    ProxyJump lorenz
+    User 1234567
+    ServerAliveInterval 240
+```
+ 5. Now you can choose the interactive node as an available host in Lorenz.
+
+It is fine to close the terminal on which you requested the interactive node, since the process will keep running in a screen session. If you want to close the connection to the node, you can reconnect to this screen session by SSH-ing into Lorenz and typing `screen -R`. Type `exit` to close the interactive connection.
 
 
 # Gemini
