@@ -197,21 +197,26 @@ To use VS Code on Lorenz:
  5. For Python development, install the `Python`, `Pylance`, and `Jupyter` extensions. Optionally install the `GitHub Copilot` AI extension.
 
 For running computationally intensive jobs, you can also use VS Code on a compute node.
- 1. Open a terminal and SSH into Lorenz
- 2. Open a screen session: `screen`.
- 3. Request an interactive node using the above instructions. The node you're connected to is shown at each line after the `@` symbol (i.e. `[1234567@node01 ~]$` means you're connected to node01.
- 4. You need to add the interactive node as an available host to your SSH Config. In VS Code, open the command palette (`CMD/CTRL + SHIFT + P`) and type `ssh config`. Choose your configuration file (usually the first)
-    - Add the node to your `config` file:
-```
-Host lorenznode01
-    HostName node01
-    ProxyJump lorenz
-    User 1234567
-    ServerAliveInterval 240
-```
- 5. Now you can choose the interactive node as an available host in Lorenz.
 
-It is fine to close the terminal on which you requested the interactive node, since the process will keep running in a screen session. If you want to close the connection to the node, you can reconnect to this screen session by SSH-ing into Lorenz and typing `screen -R`. Type `exit` to close the interactive connection.
+You need to add the interactive nodes as an available host to your SSH Config. 
+1. In VS Code, open the command palette (`CMD/CTRL + SHIFT + P`) and type `ssh config`. 
+2. Choose your configuration file (usually the first). 
+3. Add the nodes to your `config` file:
+```
+Host lorenz-compute
+	ForwardAgent yes
+	StrictHostKeyChecking no
+	UserKnownHostsFile=/dev/null
+	ProxyCommand ssh lorenz "salloc --nodes=1 --partition=normal --time=8:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
+	User 1234567
+Host lorenz-short
+	ForwardAgent yes
+	StrictHostKeyChecking no
+	UserKnownHostsFile=/dev/null
+	ProxyCommand ssh lorenz "salloc --nodes=1 --partition=short --time=3:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
+	User 1234567
+```
+Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz.
 
 Sometimes VS Code doesn't properly close running processes upon closing the connection. Do the following after closing VS Code, but before exiting the interactive session: In your terminal that you used to request the interactive node, check for running processes using `ps -ef | grep SOLISID` (replacing `SOLISID` with your Solis-ID. This should show if you still have running processes. Note that this includes other running jobs on the node! If there are still VS Code processes running, kill them using their PID (using `kill`) or kill all your running processes using `killall -u SOLISID` (warning: this would kill all your other open jobs as well).
 
