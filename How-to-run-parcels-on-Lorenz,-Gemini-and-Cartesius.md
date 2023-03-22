@@ -218,8 +218,6 @@ Host lorenz-short
 ```
 Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz.
 
-Sometimes VS Code doesn't properly close running processes upon closing the connection. Do the following after closing VS Code, but before exiting the interactive session: In your terminal that you used to request the interactive node, check for running processes using `ps -ef | grep SOLISID` (replacing `SOLISID` with your Solis-ID. This should show if you still have running processes. Note that this includes other running jobs on the node! If there are still VS Code processes running, kill them using their PID (using `kill`) or kill all your running processes using `killall -u SOLISID` (warning: this would kill all your other open jobs as well).
-
 
 # Gemini
 [Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
