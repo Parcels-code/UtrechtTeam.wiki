@@ -187,7 +187,7 @@ _Note that most Parcels jobs use only one core, so set `#SBATCH -n 1`_
 
 
 ## Using VS Code on a compute node
-Another way to develop, debug and analyze your work on Lorenz is through [VS Code](https://code.visualstudio.com). VS Code supports interactive Spyder-like development, debugging, Git, and Jupyter notebooks. It also has a built-in file browser. Lastly, VS Code supports many plug-ins, amongst which [Github Copilot](https://github.com/features/copilot/): an AI that can give code suggestions (similar to ChatGPT). GitHub Codepilot is free for [students](https://education.github.com/pack) and [open source developers](https://docs.github.com/en/copilot/quickstart). 
+Another way to develop, debug and analyze your work on Lorenz is through [VS Code](https://code.visualstudio.com). VS Code supports interactive Spyder-like development, debugging, Git, and Jupyter notebooks. It also has a built-in file browser. Lastly, VS Code supports many plug-ins, amongst which [Github Copilot](https://github.com/features/copilot/): an AI that can give code suggestions (similar to ChatGPT). GitHub Codepilot is free for [students](https://education.github.com/pack) and [open source developers](https://docs.github.com/en/copilot/quickstart). See [this page for info on authenticating yourself as a UU student/researcher](https://github.com/UtrechtUniversity). 
 
 To use VS Code on Lorenz: 
  1. Install VS Code on your own computer.
