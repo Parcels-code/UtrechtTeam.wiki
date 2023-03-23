@@ -13,6 +13,6 @@
 
 Note: When loading temperature along with currents, reassign the Temperature grid with Currents grid as follows:
 ```python 
-fieldset_all.T.grid = fieldset_all.U.grid
+fieldset.T.grid = fieldset.U.grid
 ```
 This is the avoid inaccurate temperature interpolation at certain coastal locations. For e.g., without the above code location (4.004495°E, 51.867012°N) is in an ocean grid cell according to uo, vo grid and in a land cell according to thetao grid.
