@@ -1,0 +1,12 @@
+- **Location on lorenz**: /CMEMS/NWSHELF_REANALYSIS_WAV_004_015/
+- **Simulation**: [NWSHELF_REANALYSIS_WAV_004_015](https://data.marine.copernicus.eu/product/NWSHELF_REANALYSIS_WAV_004_015/)
+- **Region**: NW European Shelf Atlantic (46°N to 62.75°N, 16°W to 13°E)
+- **Period**: 01/01/1990 - 31/12/2021
+- **Frequency**: 3 hourly
+- **Variables**: See full variables list [here](https://data.marine.copernicus.eu/product/NWSHELF_REANALYSIS_WAV_004_015/description)
+- **Horizontal resolution**: 0.017° × 0.017°
+- **Vertical levels**: surface
+- **Grid**: rectilinear A-grid
+- **Source**: https://data.marine.copernicus.eu/product/NWSHELF_REANALYSIS_WAV_004_015/
+- **Documentation**: - 
+- **Used by**: Darshika Manral
