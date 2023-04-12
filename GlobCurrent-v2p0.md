@@ -1,4 +1,5 @@
 - **Location on gemini**: /GlobCurrent/v2p0/
+- **Location on lorenz**: /storage/shared/oceanparcels/input_data/GlobCurrent/v2p0/
 - **Simulation**: -
 - **Region**: Global
 - **Period**: 2002 - 2014
