@@ -1,6 +1,6 @@
 # Index
 
-Within the OceanParcels group we have made some datasets available on GEMINI to use as input for Parcels simulations. Here they are listed with a brief description. For more detailed metadata, follow the links to the respective .md files
+Within the OceanParcels group we have made some datasets available on GEMINI and LORENZ to use as input for Parcels simulations. Here they are listed with a brief description. For more detailed metadata, follow the links to the respective .md files
 ### Velocity data
   - **GlobCurrent**
     - [GlobCurrent v2p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v2p0)
