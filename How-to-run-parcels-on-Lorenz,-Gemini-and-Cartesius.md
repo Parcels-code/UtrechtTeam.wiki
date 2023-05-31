@@ -225,8 +225,8 @@ If you are done using the remote connection, close it properly by clicking 'file
 4. This should show if you still have running processes, which will include `.vscode-server` in them. 
 5. Kill these processes using their PID (second column), i.e. `kill 12345`. It is also possible to kill all your open processes using `killall -u SOLISID`, but note that this will also kill processes that are not related to VS Code. So don't use this option if you have important computations running on this node.
 
-## Connection errors related to turned off nodes
-Lorenz has a power saving feature. Nodes that have been idle for a while will be turned off. This can mean that if all nodes are turned off, VS Code won't be able to log into an interactive session on a compute node. 
+## Connection errors related to turned off nodes (`timeout`)
+Lorenz has a power saving feature: nodes that have been idle for a while will be turned off. In principle, the SSH configuration that we've specified above should force SLURM to automatically boot up a node and redirect VS Code to it. However, VS Code is impatient and doesn't like to wait for the node to be powered on. Instead it will return a `timeout`-error. Luckily you can turn on a powered off node yourself, so that once VS Code tries to find a powered on interactive node, it can immediately reach it.
 
 You can turn on a node by requesting a 'dummy' interactive session. To do so, open a plain terminal and SSH to Lorenz. Then use the `request_interactive_node.sh` script to request an interactive session. This script can be found above under the link "A more advanced script for requesting interactive nodes.". For instance `request_interactive_node.sh -n node02` requests an interactive session on node02. If node02 has been powered off, requesting a session will boot it. Once you're into the node, type `exit` again to leave the interactive session and release the associated resources. Now that at least one node, node02, is powered on, you should be able to request an interactive session using VS Code again. 
 
