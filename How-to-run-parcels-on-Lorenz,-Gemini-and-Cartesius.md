@@ -191,7 +191,7 @@ Another way to develop, debug and analyze your work on Lorenz is through [VS Cod
 
 To use VS Code on Lorenz: 
  1. Install VS Code on your own computer.
- 2. Set-up SSH authentication properly. See instructions for at the top of this page (`Workflow improvement 1: store SSH hostnames`).
+ 2. Set-up SSH authentication properly. See instructions for at the top of this page (`Workflow improvement 1: store SSH hostnames` and `Workflow improvement 2: automated SSH authentication`).
  3. In VS Code, install the [Remote - SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh). 
  4. On the bottom-left, there is now a green `remote connection` button. If you click on it, a menu pops up, where you can click `Connect to Host`. If you set up SSH correctly, Lorenz should be available as a host. 
  5. For Python development, install the `Python`, `Pylance`, and `Jupyter` extensions. Optionally install the `GitHub Copilot` AI extension.
