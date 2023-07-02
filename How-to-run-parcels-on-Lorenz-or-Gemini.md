@@ -75,7 +75,7 @@ GitHub facilitates basic interaction with repositories (pull/push) over two diff
 
 
 ## Running interactive jobs
-The [Lorenz](https://github.com/IMAU-oceans/Lorenz) cluster is composed of one main node (where you login) and several compute nodes. It is preferred to run any compute-intensive or data-intensive jobs on a compute node. You request an interactive compute-node allocation as follows: 
+The [Lorenz](https://github.com/IMAU-oceans/Lorenz) cluster is composed of one main node (where you login) and several compute nodes. It is **strongly preferred** to do all compute-intensive or data-intensive work on a compute node. You request an interactive compute-node allocation as follows: 
 
 ```srun -n 1 -t 2:00:00 --pty bash -il```
 
