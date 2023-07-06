@@ -216,6 +216,8 @@ Host lorenz-short
 	ProxyCommand ssh lorenz "salloc --nodes=1 --mem=64G --cpus-per-task=1 --partition=short --time=3:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
 	User 1234567
 ```
+*NOTE: If you are on a Windows machine, remove the backslash before $SLURM_NODELIST in the above config lines.
+
 Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz. Note that in the above example, a memory restriction of 64GB is set, and you'll run on one CPU (you can change this if you need multiple CPUs).
 
 If you are done using the remote connection, close it properly by clicking 'file > close remote connection'. If you don't do this, processes can linger around on the compute node. If for some reason the connection closed unexpectedly, you'll have to clean up the remaining server processes yourself:
