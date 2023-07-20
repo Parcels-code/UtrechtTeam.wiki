@@ -220,6 +220,8 @@ Host lorenz-short
 
 Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz. Note that in the above example, a memory restriction of 64GB is set, and you'll run on one CPU (you can change this if you need multiple CPUs).
 
+⚠️  Never run VS Code on the main node. When choosing the SSH host in VS Code, choose `lorenz-compute` or `lorenz-short`. Never simply choose `lorenz`.
+
 If you are done using the remote connection, close it properly by clicking 'file > close remote connection'. If you don't do this, processes can linger around on the compute node. If for some reason the connection closed unexpectedly, you'll have to clean up the remaining server processes yourself:
 1. Open a terminal and type: `ssh lorenz`
 2. Log into the compute node that you were on: e.g. `ssh node01`
