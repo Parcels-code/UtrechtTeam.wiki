@@ -196,9 +196,9 @@ To use VS Code on Lorenz:
  4. On the bottom-left, there is now a green `remote connection` button. If you click on it, a menu pops up, where you can click `Connect to Host`. This will be used to connect to the compute nodes later.
  5. For Python development, install the `Python`, `Pylance`, and `Jupyter` extensions. Optionally install the `GitHub Copilot` AI extension.
  6. It is important to always use VS Code on a compute node, so that adequate resources are reserved for you, and you don't slow down the main login node. You need to add the interactive nodes as an available host to your SSH Config. 
- 7. In VS Code, open the command palette (`CMD/CTRL + SHIFT + P`) and type `ssh config`. 
- 8. Choose your configuration file (usually the first). 
- 9. Add the nodes to your `config` file:
+    In VS Code, open the command palette (`CMD/CTRL + SHIFT + P`) and type `ssh config`. 
+ 7. Choose your configuration file (usually the first). 
+ 8. Add the (short) compute nodes to your `config` file:
 ```
 Host lorenz-compute
 	ForwardAgent yes
@@ -217,7 +217,7 @@ Host lorenz-short
 
 Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz. Note that in the above example, a memory restriction of 64GB is set, and you'll run on one CPU (you can change this if you need multiple CPUs).
 
-⚠️  Never run VS Code on the main node. When choosing the SSH host in VS Code, choose `lorenz-compute` or `lorenz-short`. Never simply choose `lorenz`.
+⚠️  Never run VS Code on the main node. When choosing the SSH host in VS Code, always choose `lorenz-compute` or `lorenz-short`. Never simply choose `lorenz`.
 
 If you are done using the remote connection, close it properly by clicking 'file > close remote connection'. If you don't do this, processes can linger around on the compute node. If for some reason the connection closed unexpectedly, you'll have to clean up the remaining server processes yourself:
 1. Open a terminal and type: `ssh lorenz`
