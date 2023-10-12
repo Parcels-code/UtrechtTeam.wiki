@@ -213,6 +213,7 @@ Host lorenz-short
 	ProxyCommand ssh lorenz "/opt/slurm/bin/salloc --nodes=1 --mem=64G --cpus-per-task=1 --partition=short --time=3:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
 	User 1234567
 ```
+Make sure to choose the right user name (replace 1234567).
 *NOTE: If you are on a Windows machine, remove the backslash before $SLURM_NODELIST in the above config lines.
 
 Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz. Note that in the above example, a memory restriction of 64GB is set, and you'll run on one CPU (you can change this if you need multiple CPUs).
