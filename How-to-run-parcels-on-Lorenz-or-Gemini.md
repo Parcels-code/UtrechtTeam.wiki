@@ -138,7 +138,10 @@ fi
 
 
 
+## Running batch jobs 
+See https://github.com/IMAU-oceans/Lorenz
 
+_Note that most Parcels jobs use only one core, so set `#SBATCH -n 1`_
 
 ## Using VS Code on a compute node
 Another way to develop, debug and analyze your work on Lorenz is through [VS Code](https://code.visualstudio.com). VS Code supports interactive Spyder-like development, debugging, Git, and Jupyter notebooks. It also has a built-in file browser. Lastly, VS Code supports many plug-ins, amongst which [Github Copilot](https://github.com/features/copilot/): an AI that can give code suggestions (similar to ChatGPT). GitHub Codepilot is free for [students](https://education.github.com/pack), [teachers](https://education.github.com/teachers) and [open source developers](https://docs.github.com/en/copilot/quickstart). UU students (including PhD candidates) can apply for a Student Developer pack by sending an email to info.rdm@uu.nl. Post-docs and staff can apply for Teacher Benefits via [GitHub Education](https://education.github.com/teachers). See [this page for more info about GitHub @UtrechtUniversity](https://github.com/UtrechtUniversity). 
@@ -232,10 +235,7 @@ Open a new terminal window or tab on your local computer. In this terminal we se
 
 _NOTE: Step 2 assumes that you performed the workflow improvements under 'Connecting', at the top of this page._
 
-## Running batch jobs 
-See https://github.com/IMAU-oceans/Lorenz
 
-_Note that most Parcels jobs use only one core, so set `#SBATCH -n 1`_
 
 # Gemini
 [Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
