@@ -137,6 +137,58 @@ fi
 </details>
 
 
+
+
+
+## Using VS Code on a compute node
+Another way to develop, debug and analyze your work on Lorenz is through [VS Code](https://code.visualstudio.com). VS Code supports interactive Spyder-like development, debugging, Git, and Jupyter notebooks. It also has a built-in file browser. Lastly, VS Code supports many plug-ins, amongst which [Github Copilot](https://github.com/features/copilot/): an AI that can give code suggestions (similar to ChatGPT). GitHub Codepilot is free for [students](https://education.github.com/pack), [teachers](https://education.github.com/teachers) and [open source developers](https://docs.github.com/en/copilot/quickstart). UU students (including PhD candidates) can apply for a Student Developer pack by sending an email to info.rdm@uu.nl. Post-docs and staff can apply for Teacher Benefits via [GitHub Education](https://education.github.com/teachers). See [this page for more info about GitHub @UtrechtUniversity](https://github.com/UtrechtUniversity). 
+
+To use VS Code on Lorenz: 
+ 1. Install VS Code on your own computer.
+ 2. Set-up SSH authentication properly. See instructions for at the top of this page (`Workflow improvement 1: store SSH hostnames` and `Workflow improvement 2: automated SSH authentication`).
+ 3. In VS Code, install the [Remote - SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh). 
+ 4. On the bottom-left, there is now a green `remote connection` button. If you click on it, a menu pops up, where you can click `Connect to Host`. This will be used to connect to the compute nodes later.
+ 5. For Python development, install the `Python`, `Pylance`, and `Jupyter` extensions. Optionally install the `GitHub Copilot` AI extension.
+ 6. It is important to always use VS Code on a compute node, so that adequate resources are reserved for you, and you don't slow down the main login node. You need to add the interactive nodes as an available host to your SSH Config. 
+    In VS Code, open the command palette (`CMD/CTRL + SHIFT + P`) and type `ssh config`. 
+ 7. Choose your configuration file (usually the first). 
+ 8. Add the (short) compute nodes to your `config` file:
+```
+Host lorenz-compute
+	ForwardAgent yes
+	StrictHostKeyChecking no
+	UserKnownHostsFile=/dev/null
+	ProxyCommand ssh lorenz "/opt/slurm/bin/salloc --nodes=1 --mem=64G --cpus-per-task=1 --partition=normal --time=8:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
+	User 1234567
+Host lorenz-short
+	ForwardAgent yes
+	StrictHostKeyChecking no
+	UserKnownHostsFile=/dev/null
+	ProxyCommand ssh lorenz "/opt/slurm/bin/salloc --nodes=1 --mem=64G --cpus-per-task=1 --partition=short --time=3:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
+	User 1234567
+```
+Make sure to choose the right user name (replace 1234567).
+*NOTE: If you are on a Windows machine, remove the backslash before $SLURM_NODELIST in the above config lines.
+
+Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz. Note that in the above example, a memory restriction of 64GB is set, and you'll run on one CPU (you can change this if you need multiple CPUs).
+
+⚠️  Never run VS Code on the main node. When choosing the SSH host in VS Code, always choose `lorenz-compute` or `lorenz-short`. Never simply choose `lorenz`.
+
+If you are done using the remote connection, close it properly by clicking 'file > close remote connection'. If you don't do this, processes can linger around on the compute node. If for some reason the connection closed unexpectedly, you'll have to clean up the remaining server processes yourself:
+1. Open a terminal and type: `ssh lorenz`
+2. Log into the compute node that you were on: e.g. `ssh node01`
+3. Check if there are processes running `ps -ef | grep SOLISID` (replacing `SOLISID` with your Solis-ID.
+4. This should show if you still have running processes, which will include `.vscode-server` in them. 
+5. Kill these processes using their PID (second column), i.e. `kill 12345`. It is also possible to kill all your open processes using `killall -u SOLISID`, but note that this will also kill processes that are not related to VS Code. So don't use this option if you have important computations running on this node.
+
+### Connection errors related to turned off nodes (`timeout`)
+Lorenz has a power saving feature: nodes that have been idle for a while will be turned off. In principle, the SSH configuration that we've specified above should force SLURM to automatically find a suitable node for your interactive session. If there is no powered-on node with the right resources, it will boot up a new node and redirect VS Code to it. However, VS Code is impatient and doesn't like to wait for the node to be powered on. Instead it will return a `timeout`-error. 
+
+There are 2 ways to circumvent this issue:
+1. You can change the amount of time that VS Code will wait before returning a time-out error. This can give SLURM the time to allocate resources and boot up a node. To do so, go to settings (gear icon in left bottom), search for `ssh` and change the `Remote.SSH: Connect Timeout` setting to a higher number, for instance 60 seconds. 
+2. You can also turn on a powered off node yourself, so that once VS Code tries to find a powered on interactive node, it can immediately reach it. You can turn on a node by requesting a 'dummy' interactive session. To do so, open a plain terminal and SSH to Lorenz. Check which nodes are idle or in use by using `sinfo` and/or `squeue`. Then use the `request_interactive_node.sh` script to request an interactive session on a node that needs to be powered on. This script can be found above under the link "A more advanced script for requesting interactive nodes.". For instance `request_interactive_node.sh -n node02` requests an interactive session on node02. If node02 has been powered off, requesting a session will boot it. Once you're into the node, type `exit` again to leave the interactive session and release the associated resources. Now that at least one node, node02, is powered on, you should be able to request an interactive session using VS Code again. 
+
+
 ## Jupyter Lab on a compute node
 Running a interactive Jupyter notebook is a great way to work, but is slightly involved to set up. Here, we use SSH tunneling. This method is particular cumbersome when working at home, since the UU firewall requires all connections to go through the gemini server. Obviously, the steps with gemini can be skipped when working at the office. 
 
@@ -184,55 +236,6 @@ _NOTE: Step 2 assumes that you performed the workflow improvements under 'Connec
 See https://github.com/IMAU-oceans/Lorenz
 
 _Note that most Parcels jobs use only one core, so set `#SBATCH -n 1`_
-
-
-## Using VS Code on a compute node
-Another way to develop, debug and analyze your work on Lorenz is through [VS Code](https://code.visualstudio.com). VS Code supports interactive Spyder-like development, debugging, Git, and Jupyter notebooks. It also has a built-in file browser. Lastly, VS Code supports many plug-ins, amongst which [Github Copilot](https://github.com/features/copilot/): an AI that can give code suggestions (similar to ChatGPT). GitHub Codepilot is free for [students](https://education.github.com/pack), [teachers](https://education.github.com/teachers) and [open source developers](https://docs.github.com/en/copilot/quickstart). UU students (including PhD candidates) can apply for a Student Developer pack by sending an email to info.rdm@uu.nl. Post-docs and staff can apply for Teacher Benefits via [GitHub Education](https://education.github.com/teachers). See [this page for more info about GitHub @UtrechtUniversity](https://github.com/UtrechtUniversity). 
-
-To use VS Code on Lorenz: 
- 1. Install VS Code on your own computer.
- 2. Set-up SSH authentication properly. See instructions for at the top of this page (`Workflow improvement 1: store SSH hostnames` and `Workflow improvement 2: automated SSH authentication`).
- 3. In VS Code, install the [Remote - SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh). 
- 4. On the bottom-left, there is now a green `remote connection` button. If you click on it, a menu pops up, where you can click `Connect to Host`. This will be used to connect to the compute nodes later.
- 5. For Python development, install the `Python`, `Pylance`, and `Jupyter` extensions. Optionally install the `GitHub Copilot` AI extension.
- 6. It is important to always use VS Code on a compute node, so that adequate resources are reserved for you, and you don't slow down the main login node. You need to add the interactive nodes as an available host to your SSH Config. 
-    In VS Code, open the command palette (`CMD/CTRL + SHIFT + P`) and type `ssh config`. 
- 7. Choose your configuration file (usually the first). 
- 8. Add the (short) compute nodes to your `config` file:
-```
-Host lorenz-compute
-	ForwardAgent yes
-	StrictHostKeyChecking no
-	UserKnownHostsFile=/dev/null
-	ProxyCommand ssh lorenz "/opt/slurm/bin/salloc --nodes=1 --mem=64G --cpus-per-task=1 --partition=normal --time=8:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
-	User 1234567
-Host lorenz-short
-	ForwardAgent yes
-	StrictHostKeyChecking no
-	UserKnownHostsFile=/dev/null
-	ProxyCommand ssh lorenz "/opt/slurm/bin/salloc --nodes=1 --mem=64G --cpus-per-task=1 --partition=short --time=3:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
-	User 1234567
-```
-Make sure to choose the right user name (replace 1234567).
-*NOTE: If you are on a Windows machine, remove the backslash before $SLURM_NODELIST in the above config lines.
-
-Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz. Note that in the above example, a memory restriction of 64GB is set, and you'll run on one CPU (you can change this if you need multiple CPUs).
-
-⚠️  Never run VS Code on the main node. When choosing the SSH host in VS Code, always choose `lorenz-compute` or `lorenz-short`. Never simply choose `lorenz`.
-
-If you are done using the remote connection, close it properly by clicking 'file > close remote connection'. If you don't do this, processes can linger around on the compute node. If for some reason the connection closed unexpectedly, you'll have to clean up the remaining server processes yourself:
-1. Open a terminal and type: `ssh lorenz`
-2. Log into the compute node that you were on: e.g. `ssh node01`
-3. Check if there are processes running `ps -ef | grep SOLISID` (replacing `SOLISID` with your Solis-ID.
-4. This should show if you still have running processes, which will include `.vscode-server` in them. 
-5. Kill these processes using their PID (second column), i.e. `kill 12345`. It is also possible to kill all your open processes using `killall -u SOLISID`, but note that this will also kill processes that are not related to VS Code. So don't use this option if you have important computations running on this node.
-
-## Connection errors related to turned off nodes (`timeout`)
-Lorenz has a power saving feature: nodes that have been idle for a while will be turned off. In principle, the SSH configuration that we've specified above should force SLURM to automatically find a suitable node for your interactive session. If there is no powered-on node with the right resources, it will boot up a new node and redirect VS Code to it. However, VS Code is impatient and doesn't like to wait for the node to be powered on. Instead it will return a `timeout`-error. 
-
-There are 2 ways to circumvent this issue:
-1. You can change the amount of time that VS Code will wait before returning a time-out error. This can give SLURM the time to allocate resources and boot up a node. To do so, go to settings (gear icon in left bottom), search for `ssh` and change the `Remote.SSH: Connect Timeout` setting to a higher number, for instance 60 seconds. 
-2. You can also turn on a powered off node yourself, so that once VS Code tries to find a powered on interactive node, it can immediately reach it. You can turn on a node by requesting a 'dummy' interactive session. To do so, open a plain terminal and SSH to Lorenz. Check which nodes are idle or in use by using `sinfo` and/or `squeue`. Then use the `request_interactive_node.sh` script to request an interactive session on a node that needs to be powered on. This script can be found above under the link "A more advanced script for requesting interactive nodes.". For instance `request_interactive_node.sh -n node02` requests an interactive session on node02. If node02 has been powered off, requesting a session will boot it. Once you're into the node, type `exit` again to leave the interactive session and release the associated resources. Now that at least one node, node02, is powered on, you should be able to request an interactive session using VS Code again. 
 
 # Gemini
 [Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
