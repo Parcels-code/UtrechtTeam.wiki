@@ -2,7 +2,7 @@
 - **location of _coordinates_ on lorenz**: `/storage/shared/oceanparcels/input_data/MOi/domain_ORCA0083-N006`
 - **Simulation**: [NEMO Global 1/12° Analysis & Forecast psy4v3r1-daily (GLO12)](https://www.mercator-ocean.fr/en/solutions-expertise/accessing-digital-data/product-details/?offer=4217979b-2662-329a-907c-602fdc69c3a3&system=d35404e4-40d3-59d6-3608-581c9495d86a)
 - **Region**: Global
-- **Period**: 2006/10/11 - 2021/12/31
+- **Period**: 2006/10/11 - 2023/03/15
 - **Frequency**: daily
 - **Variables**: See full list [here](https://www.mercator-ocean.fr/en/solutions-expertise/accessing-digital-data/product-details/?offer=4217979b-2662-329a-907c-602fdc69c3a3&system=d35404e4-40d3-59d6-3608-581c9495d86a)
 - **Vertical levels**: 50 depth levels
