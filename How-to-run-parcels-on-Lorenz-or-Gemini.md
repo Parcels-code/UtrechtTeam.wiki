@@ -10,9 +10,11 @@ When working at the university, go directly to step 2.
 
 Unfortunately, this login procedure is rather cumbersome, especially from home. Luckily it's possible to store most details, saving keystrokes and human memory use. Read more on these workflow improvements below.
 
-<details>
+### Automated SSH login steps
 
-<u><summary>Workflow improvement 1: store SSH hostnames</summary></u>
+You can automate the login procedure with the following two steps
+
+#### Workflow improvement 1: store SSH hostnames
 
 1. On your local machine, edit the file `~/.ssh/config`, create if it doesn't exist.
 2. Add the following lines:
@@ -30,12 +32,7 @@ Host lorenz
 
 From now on, you can connect with just `ssh lorenz`. The connection will be routed through gemini automatically, thanks to [ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump).
 
-</details>
-
-
-<details>
-
-<u><summary>Workflow improvement 2: automated SSH authentication</summary></u>
+#### Workflow improvement 2: automated SSH authentication
 
 If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz, or follow these instructions (Linux/OSX): 
 
@@ -44,7 +41,6 @@ If you don't want to enter your password every time, add your public ssh key to 
 3. Type `ssh-copy-id lorenz`, enter your solis-password when asked.
 
 Windows users may want to use [PuttyGen](https://www.puttygen.com/).
-</details>
 
 ## Setting up parcels
 The most flexible way to use parcels on lorenz is to `git clone` parcels itself, and use all the dependencies from the `parcels-dev` module. Follow these steps:
