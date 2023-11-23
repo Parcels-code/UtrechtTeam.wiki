@@ -44,7 +44,7 @@ Windows users may want to use [PuttyGen](https://www.puttygen.com/).
 
 ## Setting up parcels
 The most flexible way to use parcels on lorenz is to `git clone` parcels itself, and use all the dependencies from the `parcels-dev` module. Follow these steps:
-1. In your home directory, type: `git clone https://github.com/OceanParcels/parcels.git`
+1. In your home directory, type: `git clone https://github.com/OceanParcels/parcels.git`. Note: git is only available on the head node; not on the compute nodes.
 2. Then, load the dependencies with `module load parcels-dev`
 3. Type `cd parcels/` and then `pip install --no-build-isolation --no-deps -e .` 
 
