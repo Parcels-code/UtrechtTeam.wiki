@@ -43,14 +43,38 @@ If you don't want to enter your password every time, add your public ssh key to 
 Windows users may want to use [PuttyGen](https://www.puttygen.com/).
 
 ## Setting up parcels
-The most flexible way to use parcels on lorenz is to `git clone` parcels itself, and use all the dependencies from the `parcels-dev` module. Follow these steps:
-1. In your home directory, type: `git clone https://github.com/OceanParcels/parcels.git`. Note: git is only available on the head node; not on the compute nodes.
-2. Then, load the dependencies with `module load parcels-dev`
-3. Type `cd parcels/` and then `pip install --no-build-isolation --no-deps -e .` 
 
-Next time you log in, you _only_ need to perform step 2. You could also add the line `module load parcels-dev` in your `~/.bashrc` file so that it is automatically executed when you log in. 
+### The latest official release of parcels
+If you only want to run parcels, you can do `module load parcels` and you will get the [latest release of parcels](https://github.com/OceanParcels/parcels/releases).
+
+However, if you want to also use other python packages, you can best create your own conda environment
+To do that, follow these steps:
+1. On the head node (i.e., _not_ a compute node) first load miniconda with `module load miniconda`
+2. Then, install parcels and all its dependencies with `conda create  --prefix ~/parcels_env -c conda-forge parcels`
+3. Update your bash settings with `conda init bash`
+
+The next time you log in, the only steps to take are
+4. `module load miniconda`
+5. `conda activate ~/parcels_env`
+
+You could also add these last two commands in your `~/.bashrc` file so that they are automatically executed when you log in. 
 
 This setup will give you access to the latest `master` branch of parcels, and you can also pull, push and change branches with git commands in your `parcels` directory.
+
+### The developer version of parcels
+If you want to use the developer version of parcels (because you want/need features that are not yet in a release, or because you want to fixes yourself), you can follow these steps:
+1. On the head node (i.e., _not_ a compute node) first load miniconda with `module load miniconda`
+2. Clone the parcels git repository with `git clone https://github.com/OceanParcels/parcels.git`
+3. Go into the new parcels directory with `cd parcels`
+4. Create a conda environment in your home directory with `conda env create -f environment.yml --prefix ~/parcels_env`
+5. Activate the new environment with `conda activate ~/parcels_env`
+6. Finish the installation with `pip install --no-build-isolation --no-deps -e .`
+
+The next time you log in, the only steps to take are
+7. `module load miniconda`
+8. `conda activate ~/parcels_env`
+
+You could also add these last two commands in your `~/.bashrc` file so that they are automatically executed when you log in. 
 
 ## Hydrodynamic data
 The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik now. See [here](https://github.com/OceanParcels/UtrechtTeam/wiki/MOi-hydrodynamics-(psy4v3r1-daily)) for information how to use the MOi data, including some example code for creating a `FieldSet`.
