@@ -54,6 +54,7 @@ To do that, follow these steps:
 3. Update your bash settings with `conda init bash`
 
 The next time you log in, the only steps to take are
+
 4. `module load miniconda`
 5. `conda activate ~/parcels_env`
 
@@ -71,6 +72,7 @@ If you want to use the developer version of parcels (because you want/need featu
 6. Finish the installation with `pip install --no-build-isolation --no-deps -e .`
 
 The next time you log in, the only steps to take are
+
 7. `module load miniconda`
 8. `conda activate ~/parcels_env`
 
