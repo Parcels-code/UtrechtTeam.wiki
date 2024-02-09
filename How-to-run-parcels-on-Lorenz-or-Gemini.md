@@ -36,11 +36,17 @@ From now on, you can connect with just `ssh lorenz`. The connection will be rout
 
 If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz, or follow these instructions (Linux/OSX): 
 
-1. On your local machine, type `ssh-keygen` (default filename `id_rsa` is OK, passphrase is optional)
+1. On your local machine, type `ssh-keygen` (default filename `id_rsa` is OK, passphrase is optional).
 2. Type `ssh-copy-id gemini`, enter your solis-password when asked.
 3. Type `ssh-copy-id lorenz`, enter your solis-password when asked.
 
-Windows users may want to use [PuttyGen](https://www.puttygen.com/).
+Windows users may want to use [PuttyGen](https://www.puttygen.com/). Alternatively, if you use Windows 10, you can follow these instructions:
+
+1. On your local machine, open PowerShell (in Administrator mode) and type `ssh-keygen` (default filename `id_rsa` is OK, passphrase is optional).
+2. Type `cat ~/.ssh/id_rsa.pub` and copy the output.
+3. Type `ssh gemini`, and once connected type `nano ~/.ssh/authorized_keys` (or create the file if necessary).
+4. Paste the output from step (2).
+5. Repeat steps (3) and (4), replacing `gemini` with `lorenz`.
 
 ## Setting up parcels
 
@@ -58,7 +64,8 @@ The next time you log in, the only steps to take are
 4. `module load miniconda`
 5. `conda activate ~/parcels_env`
 
-You could also add these last two commands in your `~/.bashrc` file so that they are automatically executed when you log in. 
+You could also add these last two commands in your `~/.bashrc` file so that they are automatically executed when you log in.
+*NOTE: these two commands must be placed below the `# <<< conda initialize <<<` block of commands.
 
 This setup will give you access to the latest `master` branch of parcels, and you can also pull, push and change branches with git commands in your `parcels` directory.
 
