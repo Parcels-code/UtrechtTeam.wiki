@@ -76,12 +76,12 @@ If you want to use the developer version of parcels (because you want/need featu
 3. Go into the new parcels directory with `cd parcels`
 4. Create a conda environment in your home directory with `conda env create -f environment.yml --prefix ~/parcels_env`
 
-_NOTE: If you get an error `Unable to install package for sel(unix)`, you have to change the lines `sel(unix): mpi4py` and `sel(unix): mpich` to simply `mpi4py` and `mpich`._
+_NOTE: If you get an error `Unable to install package for sel(unix)`, you have to change the lines `sel(unix): mpi4py` and `sel(unix): mpich` in the environment.yml file to simply `mpi4py` and `mpich`._
 
 5. Activate the new environment with `conda activate ~/parcels_env`
 6. Finish the installation with `pip install --no-build-isolation --no-deps -e .`
 
-You can check whether your developer installation works, by 
+Don't worry if it seems that version 0.0.0 has been installed; that is a fluke. You can check whether your developer installation works, by 
 
 7. First checking that python points to the new environment: `which python` should return `~/parcels_env/bin/python`
 8. Go into the python command line (by simply calling `python`), then `import parcels` and then `print(parcels.__file__)`. That last command should return `/storage/home/USERNAME/parcels/parcels/__init__.py`
