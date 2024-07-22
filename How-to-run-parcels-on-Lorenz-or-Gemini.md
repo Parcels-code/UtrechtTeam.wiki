@@ -57,7 +57,7 @@ However, if you want to also use other python packages, you can best create your
 To do that, follow these steps:
 1. On the head node (i.e., _not_ a compute node) first load miniconda with `module load miniconda`
 2. Then, install parcels and all its dependencies with `conda create  --prefix ~/parcels_env -c conda-forge parcels`
-3. Update your bash settings with `conda init bash`
+3. Update your bash settings with `conda init bash`. Re-log in so that the changes to your `~/.bashrc` file take effect.
 
 The next time you log in, the only steps to take are
 
@@ -67,7 +67,6 @@ The next time you log in, the only steps to take are
 You could also add these last two commands in your `~/.bashrc` file so that they are automatically executed when you log in.
 *NOTE: these two commands must be placed below the `# <<< conda initialize <<<` block of commands.
 
-This setup will give you access to the latest `master` branch of parcels, and you can also pull, push and change branches with git commands in your `parcels` directory.
 
 ### The developer version of parcels
 If you want to use the developer version of parcels (because you want/need features that are not yet in a release, or because you want to fixes yourself), you can follow these steps:
@@ -75,9 +74,6 @@ If you want to use the developer version of parcels (because you want/need featu
 2. Clone the parcels git repository with `git clone https://github.com/OceanParcels/parcels.git`
 3. Go into the new parcels directory with `cd parcels`
 4. Create a conda environment in your home directory with `conda env create -f environment.yml --prefix ~/parcels_env`
-
-_NOTE: If you get an error `Unable to install package for sel(unix)`, you have to change the lines `sel(unix): mpi4py` and `sel(unix): mpich` in the environment.yml file to simply `mpi4py` and `mpich`._
-
 5. Activate the new environment with `conda activate ~/parcels_env`
 6. Finish the installation with `pip install --no-build-isolation --no-deps -e .`
 
@@ -91,10 +87,12 @@ The next time you log in, the only steps to take are
 9. `module load miniconda`
 10. `conda activate ~/parcels_env`
 
-You could also add these last two commands in your `~/.bashrc` file so that they are automatically executed when you log in. 
+You could also add these last two commands in your `~/.bashrc` file so that they are automatically executed when you log in.
+
+This setup will give you access to the latest `master` branch of parcels, and you can also pull, push and change branches with git commands in your `parcels` directory.
 
 ## Hydrodynamic data
-The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik now. See [here](https://github.com/OceanParcels/UtrechtTeam/wiki/MOi-hydrodynamics-(psy4v3r1-daily)) for information how to use the MOi data, including some example code for creating a `FieldSet`.
+The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik know. See [here](https://github.com/OceanParcels/UtrechtTeam/wiki/MOi-hydrodynamics-(psy4v3r1-daily)) for information how to use the MOi data, including some example code for creating a `FieldSet`.
 
 ## Automatic GitHub authentication
 GitHub facilitates basic interaction with repositories (pull/push) over two different protocols: SSH and HTTPS. The following instructions set you up for automatic authentication for HTTPS repo's, for SSH (using ssh keys) see [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent). 
@@ -183,7 +181,7 @@ _Note that most Parcels jobs use only one core, so set `#SBATCH -n 1`_
 ## Using VS Code on a compute node
 Another way to develop, debug and analyze your work on Lorenz is through [VS Code](https://code.visualstudio.com). VS Code supports interactive Spyder-like development, debugging, Git, and Jupyter notebooks. It also has a built-in file browser. Lastly, VS Code supports many plug-ins, amongst which [Github Copilot](https://github.com/features/copilot/): an AI that can give code suggestions (similar to ChatGPT). GitHub Codepilot is free for [students](https://education.github.com/pack), [teachers](https://education.github.com/teachers) and [open source developers](https://docs.github.com/en/copilot/quickstart). UU students (including PhD candidates) can apply for a Student Developer pack by sending an email to info.rdm@uu.nl. Post-docs and staff can apply for Teacher Benefits via [GitHub Education](https://education.github.com/teachers). See [this page for more info about GitHub @UtrechtUniversity](https://github.com/UtrechtUniversity). 
 
-To use VS Code on Lorenz: 
+To use VS Code on Lorenz:
  1. Install VS Code on your own computer.
  2. Set-up SSH authentication properly. See instructions for at the top of this page, under '[Connecting](#connecting)' (`Workflow improvement 1: store SSH hostnames` and `Workflow improvement 2: automated SSH authentication`).
  3. In VS Code, install the [Remote - SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh). 
@@ -226,54 +224,18 @@ Lorenz has a power saving feature: nodes that have been idle for a while will be
 
 There are 2 ways to circumvent this issue:
 1. You can change the amount of time that VS Code will wait before returning a time-out error. This can give SLURM the time to allocate resources and boot up a node. To do so, go to settings (gear icon in left bottom), search for `ssh` and change the `Remote.SSH: Connect Timeout` setting to a higher number, for instance 60 seconds. 
-2. You can also turn on a powered off node yourself, so that once VS Code tries to find a powered on interactive node, it can immediately reach it. You can turn on a node by requesting a 'dummy' interactive session. To do so, open a plain terminal and SSH to Lorenz. Check which nodes are idle or in use by using `sinfo` and/or `squeue`. Then use the `request_interactive_node.sh` script to request an interactive session on a node that needs to be powered on. This script can be found above under the link "A more advanced script for requesting interactive nodes.". For instance `request_interactive_node.sh -n node02` requests an interactive session on node02. If node02 has been powered off, requesting a session will boot it. Once you're into the node, type `exit` again to leave the interactive session and release the associated resources. Now that at least one node, node02, is powered on, you should be able to request an interactive session using VS Code again. 
+2. You can also turn on a powered off node yourself, so that once VS Code tries to find a powered on interactive node, it can immediately reach it. You can turn on a node by requesting a 'dummy' interactive session. To do so, open a plain terminal and SSH to Lorenz. Check which nodes are idle or in use by using `sinfo` and/or `squeue`. Then use the `request_interactive_node.sh` script (mentioned above) to request an interactive session on a node that needs to be powered on. This script can be found above under the link "A more advanced script for requesting interactive nodes.". For instance `request_interactive_node.sh -n node02` requests an interactive session on node02. If node02 has been powered off, requesting a session will boot it. Once you're into the node, type `exit` again to leave the interactive session and release the associated resources. Now that at least one node, node02, is powered on, you should be able to request an interactive session using VS Code again. 
 
 ### Other connection errors
 In case you have other issues connecting to Lorenz via VS Code, you can first check if you have too many jobs runnings. At present, the limit on the number of concurrent jobs is 3. Sometimes when VS Code instantiates a interactive job and doesn't connect correctly (patchy wifi, lost connection etc.), the job remains running for the allocated time requested. To check this, open a terminal (or PowerShell if using Windows), and type `ssh lorenz`. Once connected, type `squeue -u solisid` where solisid is replaced with your own solisid. If there are several interactive jobs running, you can terminate them using the command `scancel jobid` where jobid is the job you want to cancel.
 
 ## Jupyter Lab on a compute node
-Running a interactive Jupyter notebook is a great way to work, but is slightly involved to set up. Here, we use SSH tunneling. This method is particular cumbersome when working at home, since the UU firewall requires all connections to go through the gemini server. Obviously, the steps with gemini can be skipped when working at the office. 
+Running a interactive Jupyter notebook is a great way to work and can be easily done via VScode, which handles the SSH tunneling for you.
 
-### Instructions (once)
-<details>
-
-<u><summary>Toggle instructions</summary></u>
-
-1. (lorenz) `ssh-keygen`
-2. (lorenz) `ssh-copy-id localhost`
-
-These instructions enable automatic SSH authentication with the compute nodes.
-</details>
-
-### Instructions (always)
-
-#### Terminal 1.
-
-1. Request a compute node for a long enough time e.g.
-
-```srun -n 1 -t 8:00:00 --pty bash -il```
-
-Take note of the _compute node hostname_, probably something like `node02`. When unsure, type `hostname`. 
-
-2. Start the Jupyter server with 
-
-```jupyter lab --no-browser```. 
-
-Take note of the _jupyter portnumber_ that has been assigned (the four digits in the X's in `http://127.0.0.1:XXXX`) and the _token_ (the long string after `token=`).
-
-
-#### Terminal 2.
-
-Open a new terminal window or tab on your local computer. In this terminal we set up several consecutive SSH tunnels. 
-
-1. Pick a random number YYYY between 8000 and 9000. This will be our SSH port number for the tunnel. Try another number if something fails. 
-2. (local machine) `ssh -A -L YYYY:localhost:YYYY lorenz`
-4. (lorenz) `ssh -A -L YYYY:localhost:XXXX $hostname`
-, where `$hostname` is the compute node hostname, XXXX is the Jupyter portnumber from Terminal 1.
-5. Open a webbrowser on your local computer and go to `localhost:YYYY`, where YYYY is your chosen portnumber. When asked for a password/token, use the one that you noted in step 2.
-
-_NOTE: Step 2 assumes that you performed the workflow improvements under 'Connecting', at the top of this page._
-
+1. Connect to a compute note through VScode remote SSH.
+2. Run `conda activate ~/parcels_env` (assuming you followed the setup instructions before), and install Jupyter Lab if you haven't already (`conda install -c conda-forge jupyterlab`)
+3. `cd` into your folder of choice and run `jupyter lab`.
+4. Click the link printed in your terminal. This will open a browser on your local machine connected to the Jupyter Lab instance on the server.
 
 
 # Gemini
@@ -284,26 +246,16 @@ _NOTE: Step 2 assumes that you performed the workflow improvements under 'Connec
 * If you don't want to do this again every time, create a config-file in ~/.ssh/
 * To disconnect, type `exit`
 
-## Setting up parcels on gemini (simple)
-The easiest way to run the latest official release of parcels on gemini is to use the `module` command:
-```
-module load python/3.6
-module load parcels
-module load devtoolset/8.3.1
-```
-
-## Setting up parcels on gemini (advanced)
-If you want an even newer version of parcels, or one that you can change yourself, follow these steps in this order:
-* Make sure you _don't_ load the `parcels` module (this could be in your ~/.bashrc file; if so remove it, log out and log in again)
+## Setting up parcels on gemini
+You can create a conda environment, and set up parcels within it by completing the following steps:
 * Load miniconda by typing `module load miniconda/3`. Put this line into your ~/.bashrc such that it is executed automatically every time on startup. Make sure that your ~/.bash_profile says `source $HOME/.bashrc`
 *  git clone parcels into your home directory, i.e. go to your home directory and type `git clone https://github.com/OceanParcels/parcels.git`. You can also put it somewhere else of course, then you need to choose that path by setting the PYTHONPATH variable later
 * Go into the newly created parcels folder with `cd parcels`.
 * Install the needed environment (if it does not exist yet from previous parcels versions) by typing `conda env create -f environment.yml`. Note that you have very limited space on gemini, so you cannot have many environments. If you want to delete an old one, check out this [page](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file).
 * Activate the environment: `conda activate parcels`. To be able to use `conda activate` you might need to first initialize the conda commands by typing `conda init bash`.
-* Still in the parcels directory, type `python setup.py install`
-* Add this line to your ~/.bashrc: `export PYTHONPATH="$PYTHONPATH:$HOME/parcels"` (change to other path if parcels is not in your $HOME)
-* exit gemini and connect again for the .bashrc to be sourced
-* parcels is now set up. To run it, always activate the parcels environment first with `conda activate parcels`
+* Still in the parcels directory, type `pip install --no-build-isolation --no-deps -e .`
+
+parcels is now set up. To run it, always activate the parcels environment first with `conda activate parcels`
 
 ## Running jobs on gemini
 You can run your codes with python just as usual: python your_file.py. However, this will run the file on the front node, which is not good practice. You can use it for a very short test, but not for a large run. For larger runs, submit a job with qsub (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html), see this
@@ -371,16 +323,7 @@ There are two options to work with parcels on gemini: with your local parcels ve
 2. Use your local version, i.e. just as on your own computer. In order to do that, you need to add the parcels directory to your PYTHONPATH in your ~/.bashrc: `export PYTHONPATH="$PYTHONPATH:/home/staff/wichm003/parcels"`.
 
 ## Remote access via Jupyter and a browser
-It is possible to access the gemini node directly via Jupyter. This is based on [these steps](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md):
-```
-module load python/3.6
-module load parcels
-module load devtoolset/8.3.1
-jupyter notebook --no-browser --ip=`hostname`
-```
-And then follow [Step 3](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md#step-3) and [Step 4](https://github.com/UU-IMAU/Python-for-lunch-Notebooks/blob/master/PFL_02_Jupyter-notebooks/Jupyter_on_Gemini.md#step-4) from the Python for Lunch group how to access jupyter on Gemini from your browser.
-
-_* Note that there seems to be a problem with the installation of `cartopy` on gemini, so that `ax.coastlines()` does not work. However, explicitly adding a resolution (e.g. `ax.coastlines(resolution='50m')`) does seem to work *_
+Using Jupyter with Gemini can easily be done with VScode, [as detailed above](#jupyter-lab-on-a-compute-node) however this time you connect to Gemini instead of a Lorenz compute node.
 
 ## Access to gemini on windows
 [Bitvise Client](https://www.bitvise.com/ssh-client-download) is a program that helps to access gemini very easily on windows. It has a file browser and a terminal. Use host: `gemini.science.uu.nl` and port: `22` and log in with your solis-id password.
