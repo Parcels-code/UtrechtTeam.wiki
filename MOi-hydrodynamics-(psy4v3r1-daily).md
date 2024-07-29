@@ -17,7 +17,7 @@ data_path = '/storage/shared/oceanparcels/input_data/MOi/'
 ufiles = sorted(glob(data_path+'psy4v3r1/psy4v3r1-daily_U_*.nc'))
 vfiles = [f.replace('_U_', '_V_') for f in ufiles]
 wfiles = [f.replace('_U_', '_W_') for f in ufiles]
-mesh_mask = data_path + 'domain_ORCA0083-N006/coordinates.nc'
+mesh_mask = data_path + 'domain_ORCA0083-N006/PSY4V3R1_mesh_hgr.nc'
 
 filenames = {'U': {'lon': mesh_mask, 'lat': mesh_mask, 'depth': wfiles[0], 'data': ufiles},
              'V': {'lon': mesh_mask, 'lat': mesh_mask, 'depth': wfiles[0], 'data': vfiles}}
