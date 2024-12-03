@@ -2,7 +2,7 @@ Within the OceanParcels group we have made some datasets available on GEMINI and
 
 If you use a dataset, please add yourself to the "users" section in the page for the dataset. When making changes to any of the datasets, make sure that the metadata is up to date.
 
-To add new datasets, see the [adding new datasets section](#adding-new-datasets).
+To add new datasets, see the section on [adding new datasets](#adding-new-datasets).
 
 ## Velocity data
   - **GlobCurrent**
@@ -74,4 +74,4 @@ To add a new dataset, follow these steps:
 ```
 
 2. Add the new dataset to the list above, linking to the new page.
-3. Add a `README.md` file in new dataset folders on Gemini and Lorenz **containing only the link to the newly created wiki page**. This is important to ensure that information stays up-to-date, and centralised in one place.
+3. Add a `README.md` file in new dataset folders on Gemini and Lorenz. **This README on the servers should only contain the link to the newly created wiki page**. This is important to ensure that information stays up-to-date, and all information is centralised in one place.
