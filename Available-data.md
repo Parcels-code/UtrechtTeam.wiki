@@ -1,7 +1,10 @@
-# Index
+Within the OceanParcels group we have made some datasets available on GEMINI and LORENZ to use as input for Parcels simulations. Here they are listed with a brief description. For more detailed metadata, follow the links to the respective metadata pages.
 
-Within the OceanParcels group we have made some datasets available on GEMINI and LORENZ to use as input for Parcels simulations. Here they are listed with a brief description. For more detailed metadata, follow the links to the respective .md files
-### Velocity data
+If you use a dataset, please add yourself to the "users" section in the page for the dataset. When making changes to any of the datasets, make sure that the metadata is up to date.
+
+To add new datasets, see the [adding new datasets section](#adding-new-datasets).
+
+## Velocity data
   - **GlobCurrent**
     - [GlobCurrent v2p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v2p0)
     - [GlobCurrent v3p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v3p0)
@@ -14,9 +17,9 @@ Within the OceanParcels group we have made some datasets available on GEMINI and
   - [LLC4320_Galapagos](https://github.com/OceanParcels/UtrechtTeam/wiki/LLC4320) Eastern Pacific
   - [HYCOM GOFS 3.1](https://github.com/OceanParcels/UtrechtTeam/wiki/HYCOM) Global Surface Velocities (analysis) 01/01/2004 - 05/04/2013
 
-### Other Ocean Fields
+## Other Ocean Fields
   - [NEMO-MEDUSA BioGeoChemistry 1/12](https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.083-biogeochemistry)
-### TODO
+## TODO
   - [CESM](https://github.com/OceanParcels/UtrechtTeam/wiki/CESM) Arctic? Daan? 
   - **CMEMS**
     - [CERSAT-GLO-BLENDED_WIND]() Steffie
@@ -46,3 +49,29 @@ Within the OceanParcels group we have made some datasets available on GEMINI and
     - [ECMWF]() 01/2010 - 02/2019 
   - [WorldOceanAtlas]() Erik
 
+## Adding new datasets
+To add a new dataset, follow these steps:
+
+1. Create a new page with a suitable title, and fill out the template below. If a field isn't relevant, you can put `-`. Feel free to add additional information below as needed.
+
+```markdown
+- **Location on gemini**: /path/on/gemini/
+- **Location on lorenz**: /path/on/lorenz/
+- **Simulation**: -
+- **Region**: Global
+- **Period**: YYYY - YYYY
+- **Frequency**: x hours
+- **Variables**: 'eastward_eulerian_current_velocity', 'northward_eulerian_current_velocity'
+- **Vertical levels**: Surface
+- **Grid**: x degree
+- **Source**: 'http://www.example.com/data_source'
+- **Documentation**: 'http://www.example.com/data_source', 'https://doi.org/example'
+- **Used by**: John Doe, Jane Doe
+- **Links**: 
+    - https://example.com/additional-link
+
+<!-- You can add free form notes here if you need -->
+```
+
+2. Add the new dataset to the list above, linking to the new page.
+3. Add a `README.md` file in new dataset folders on Gemini and Lorenz **containing only the link to the newly created wiki page**. This is important to ensure that information stays up-to-date, and centralised in one place.
