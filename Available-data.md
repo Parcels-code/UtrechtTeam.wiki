@@ -52,9 +52,11 @@ To add new datasets, see the section on [adding new datasets](#adding-new-datase
 ## Adding new datasets
 To add a new dataset, follow these steps:
 
-1. Create a new page with a suitable title, and fill out the template below. If a field isn't relevant, you can put `-`. Feel free to add additional information below as needed.
+1. Create a new page with a suitable title, and fill out the template below. If a field isn't relevant or is unknown, you can put `-` or `?` respectively. Feel free to add additional information below as needed.
 
 ```markdown
+<!-- 1 sentence summary -->
+
 - **Location on gemini**: /path/on/gemini/ <!-- output from `pwd` -->
 - **Location on lorenz**: /path/on/lorenz/ <!-- output from `pwd` -->
 - **Simulation**: -
@@ -70,7 +72,7 @@ To add a new dataset, follow these steps:
 - **Links**: 
     - https://example.com/additional-link
 
-<!-- You can add free form notes here if you need -->
+<!-- You can add free form notes here if you need. e.g., instructions on how to download (a script etc). -->
 ```
 
 2. Add the new dataset to the list above, linking to the new page.
