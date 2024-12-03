@@ -1,4 +1,4 @@
-- **Location on lorenz**: /CMEMS/NWSHELF_REANALYSIS_WAV_004_015/
+- **Location on lorenz**: /storage/shared/oceanparcels/input_data/CMEMS/NWSHELF_REANALYSIS_WAV_004_015
 - **Simulation**: [NWSHELF_REANALYSIS_WAV_004_015](https://data.marine.copernicus.eu/product/NWSHELF_REANALYSIS_WAV_004_015/)
 - **Region**: NW European Shelf Atlantic (46°N to 62.75°N, 16°W to 13°E)
 - **Period**: 01/01/1990 - 31/12/2021

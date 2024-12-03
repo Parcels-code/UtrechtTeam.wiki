@@ -55,8 +55,8 @@ To add a new dataset, follow these steps:
 1. Create a new page with a suitable title, and fill out the template below. If a field isn't relevant, you can put `-`. Feel free to add additional information below as needed.
 
 ```markdown
-- **Location on gemini**: /path/on/gemini/
-- **Location on lorenz**: /path/on/lorenz/
+- **Location on gemini**: /path/on/gemini/ <!-- output from `pwd` -->
+- **Location on lorenz**: /path/on/lorenz/ <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: Global
 - **Period**: YYYY - YYYY
