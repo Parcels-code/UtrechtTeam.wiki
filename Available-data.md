@@ -57,8 +57,8 @@ To add a new dataset, follow these steps:
 ```markdown
 <!-- 1 sentence summary -->
 
-- **Location on gemini**: /path/on/gemini/ <!-- output from `pwd` -->
 - **Location on lorenz**: /path/on/lorenz/ <!-- output from `pwd` -->
+- **Location on gemini**: /path/on/gemini/ <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: Global
 - **Period**: YYYY - YYYY
@@ -67,8 +67,10 @@ To add a new dataset, follow these steps:
 - **Vertical levels**: Surface
 - **Grid**: x degree
 - **Source**: 'http://www.example.com/data_source'
-- **Documentation**: 'http://www.example.com/data_source', 'https://doi.org/example'
-- **Used by**: John Doe, Jane Doe
+- **DOI**: 'https://doi.org/example'
+- **Documentation**: 'http://www.example.com/data_source'
+- **Used by (name and/or repo)**: John Doe (in https://github.com/.../repo), Jane Doe
+- **Has Parcels modulefile**: Yes/No
 - **Links**: 
     - https://example.com/additional-link
 
