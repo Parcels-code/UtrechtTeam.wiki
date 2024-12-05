@@ -1,8 +1,10 @@
-Within the OceanParcels group we have made some datasets available on GEMINI and LORENZ to use as input for Parcels simulations. Here they are listed with a brief description. For more detailed metadata, follow the links to the respective metadata pages.
+Within the OceanParcels group we have made some datasets available on LORENZ and GEMINI to use as input for Parcels simulations. Here they are listed with a brief description. For more detailed metadata, follow the links to the respective metadata pages.
 
 If you use a dataset, please add yourself to the "users" section in the page for the dataset. When making changes to any of the datasets, make sure that the metadata is up to date.
 
 To add new datasets, see the section on [adding new datasets](#adding-new-datasets).
+
+If you're on LORENZ, you can look at the readme in a folder to find the link to the metadata page for that dataset. You can also do `cd /storage/shared/oceanparcels/input_data/` and `find . -maxdepth 4 -name README.md | xargs -I{} sh -c 'echo "{}: $(cat {})"'` to get a list of all datasets with their metadata links.
 
 ## Velocity data
   - **GlobCurrent**
@@ -70,7 +72,7 @@ To add a new dataset, follow these steps:
 - **DOI**: 'https://doi.org/example'
 - **Documentation**: 'http://www.example.com/data_source'
 - **Used by (name and/or repo)**: John Doe (in https://github.com/.../repo), Jane Doe
-- **Has Parcels modulefile**: Yes/No
+- **Has Parcels modulefile (in Lorenz folder)**: Yes/No
 - **Links**: 
     - https://example.com/additional-link
 
