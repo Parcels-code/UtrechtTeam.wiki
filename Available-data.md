@@ -21,6 +21,33 @@ If you're on LORENZ, you can look at the readme in a folder to find the link to 
 
 ## Other Ocean Fields
   - [NEMO-MEDUSA BioGeoChemistry 1/12](https://github.com/OceanParcels/UtrechtTeam/wiki/NEMO-MEDUSA-0.083-biogeochemistry)
+
+## UNCATEGORIZED (please fill metadata and categorize)
+
+- [CMEMS/GLOBAL_ANALYSIS_FORECAST_PHY_001_024_SMOC](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CMEMS_GLOBAL_ANALYSIS_FORECAST_PHY_001_024_SMOC)
+- [CMEMS/NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CMEMS_NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013)
+- [CMEMS/NORTHWESTSHELF_ANALYSIS_FORECAST_WAV_004_014](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CMEMS_NORTHWESTSHELF_ANALYSIS_FORECAST_WAV_004_014)
+- [CESM/Hist_LR](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CESM_Hist_LR)
+- [CESM/PI-control_LR](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CESM_PI-control_LR)
+- [CESM/iHESP_HR_CESM](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CESM_iHESP_HR_CESM)
+- [ERA5](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-ERA5)
+- [ESA_WorldOceanCirculation/NorthAtlantic](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-ESA_WorldOceanCirculation_NorthAtlantic)
+- [ESA_WorldOceanCirculation/TropicalAtlantic](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-ESA_WorldOceanCirculation_TropicalAtlantic)
+- [FES2014Data](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-FES2014Data)
+- [GlobalFishingWatch](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-GlobalFishingWatch)
+- [InternalTidalMixing](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-InternalTidalMixing)
+- [LLC4320_Galapagos](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-LLC4320_Galapagos)
+- [MITgcm_Channel](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MITgcm_Channel)
+- [MOi](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MOi)
+- [MatroosWaddenSea](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MatroosWaddenSea)
+- [Miron_etal_2020](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-Miron_etal_2020)
+- [NEMO-MEDUSA](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO-MEDUSA)
+- [NEMO16_CMCC](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO16_CMCC)
+- [NEMO4p2_CMCC](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO4p2_CMCC)
+- [NEMO_Ensemble](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO_Ensemble)
+- [NorKyst](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NorKyst)
+- [eNATL60](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-eNATL60)
+
 ## TODO
   - [CESM](https://github.com/OceanParcels/UtrechtTeam/wiki/CESM) Arctic? Daan? 
   - **CMEMS**
