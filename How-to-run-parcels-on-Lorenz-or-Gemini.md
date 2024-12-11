@@ -30,7 +30,11 @@ Host lorenz
 ```
 3. Save file and exit. 
 
-From now on, you can connect with just `ssh lorenz`. The connection will be routed through gemini automatically, thanks to [ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump).
+From now on, you can connect with just `ssh lorenz`. The connection will be routed through gemini automatically, thanks to [ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump). *NOTE: If you use an application like `ncview`, you should add the following two lines to each of the Hosts listed above:
+```
+ForwardX11 yes
+ForwardX11Trusted yes
+```
 
 #### Workflow improvement 2: automated SSH authentication
 
