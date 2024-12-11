@@ -107,4 +107,4 @@ To add a new dataset, follow these steps:
 ```
 
 2. Add the new dataset to the list above, linking to the new page.
-3. Add a `README.md` file in new dataset folders on Gemini and Lorenz. **This README on the servers should only contain the link to the newly created wiki page**. This is important to ensure that information stays up-to-date, and all information is centralised in one place.
+3. Add a `README.txt` file in new dataset folders on Gemini and Lorenz. **This README on the servers should only contain the link to the newly created wiki page**. This is important to ensure that information stays up-to-date, and all information is centralised in one place.
