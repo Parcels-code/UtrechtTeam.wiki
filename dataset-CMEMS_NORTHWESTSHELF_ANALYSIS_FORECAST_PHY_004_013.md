@@ -3,7 +3,7 @@
 - **Location on lorenz**: /storage/shared/oceanparcels/input_data/CMEMS/NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013 <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: North-West European Shelf (46-63°N, 16°W-13°E)
-- **Period**: (SSH, U, V): 01/01/2019 - 12/11/2023, (U, V, salinity, water potential temperature): 01/09/2023-11/05/2024
+- **Period**: (SSH, U, V): 01/01/2019 - 12/11/2023; (U, V, salinity, water potential temperature): 01/09/2023-11/05/2024
 - **Frequency**: 1 hour
 - **Variables**: SSH: 'zos', U: 'uo', V: 'vo', salinity: 'so', potential temperature: 'thetao'
 - **Vertical levels**: hybrid sigma coordinate, 51 levels
@@ -14,7 +14,7 @@
 - **Used by (name and/or repo)**: Meike Bos, Jimena Medina Rubio, Marc Schneiter
 - **Has Parcels modulefile (in Lorenz folder)**: Yes/No
 - **Links**: 
-    - 
+    - [User Manual](https://documentation.marine.copernicus.eu/PUM/CMEMS-NWS-PUM-004-013.pdf)
 
 <!-- You can add free form notes here if you need. e.g., instructions on how to download (a script etc). -->
 CMS dataset also contains detided ocean currents, and instantaneous surface currents with 15min temporal resolution
