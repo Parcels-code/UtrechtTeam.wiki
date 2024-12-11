@@ -2,7 +2,6 @@
 Sterl et al. (2020)
 
 - **Location on lorenz**: /storage/shared/oceanparcels/input_data/FES2014Data <!-- output from `pwd` -->
-- **Location on gemini**: ? <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: ?
 - **Period**: ???? - ????

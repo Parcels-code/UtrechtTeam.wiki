@@ -87,7 +87,6 @@ To add a new dataset, follow these steps:
 <!-- 1 sentence summary -->
 
 - **Location on lorenz**: /path/on/lorenz/ <!-- output from `pwd` -->
-- **Location on gemini**: /path/on/gemini/ <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: Global
 - **Period**: YYYY - YYYY
@@ -104,6 +103,8 @@ To add a new dataset, follow these steps:
     - https://example.com/additional-link
 
 <!-- You can add free form notes here if you need. e.g., instructions on how to download (a script etc). -->
+
+<!-- See https://github.com/OceanParcels/UtrechtTeam/wiki/Available-data#adding-new-datasets for more info -->
 ```
 
 2. Add the new dataset to the list above, linking to the new page.

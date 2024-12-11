@@ -1,7 +1,6 @@
 <!-- 1 sentence summary -->
 
 - **Location on lorenz**: /storage/shared/oceanparcels/input_data/NEMO4p2_CMCC <!-- output from `pwd` -->
-- **Location on gemini**: ? <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: ?
 - **Period**: ???? - ????

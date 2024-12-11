@@ -1,7 +1,6 @@
 <!-- 1 sentence summary -->
 
 - **Location on lorenz**: /storage/shared/oceanparcels/input_data/CMEMS/NORTHWESTSHELF_ANALYSIS_FORECAST_WAV_004_014 <!-- output from `pwd` -->
-- **Location on gemini**: ? <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: ?
 - **Period**: ???? - ????

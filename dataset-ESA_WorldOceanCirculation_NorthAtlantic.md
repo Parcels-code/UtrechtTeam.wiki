@@ -1,7 +1,6 @@
 <!-- 1 sentence summary -->
 
 - **Location on lorenz**: /storage/shared/oceanparcels/input_data/ESA_WorldOceanCirculation/NorthAtlantic <!-- output from `pwd` -->
-- **Location on gemini**: ? <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: ?
 - **Period**: ???? - ????

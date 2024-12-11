@@ -2,7 +2,6 @@
 Files for internal tidal mixing data (Lavergne et al. (2020): A Parameterization of Local and Remote Tidal Mixing)
 
 - **Location on lorenz**: /storage/shared/oceanparcels/input_data/InternalTidalMixing <!-- output from `pwd` -->
-- **Location on gemini**: ? <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: ?
 - **Period**: ???? - ????
