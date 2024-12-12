@@ -17,7 +17,7 @@
     - [User Manual](https://documentation.marine.copernicus.eu/PUM/CMEMS-NWS-PUM-004-014.pdf)
 
 <!-- You can add free form notes here if you need. e.g., instructions on how to download (a script etc). -->
-Coupled to [NWS analysis & forecast hydrodynamical model](https://data.marine.copernicus.eu/product/NWSHELF_ANALYSISFORECAST_PHY_004_013/description)
+Coupled to [NWS analysis & forecast hydrodynamical model](https://data.marine.copernicus.eu/product/NWSHELF_ANALYSISFORECAST_PHY_004_013/description).
 Atmospheric forcing from [ERA5 atmospheric reanalysis](10.24381/cds.143582cf) by [ECMWF](https://cds.climate.copernicus.eu/datasets)
 
 <!-- See https://github.com/OceanParcels/UtrechtTeam/wiki/Available-data#adding-new-datasets for more info -->
