@@ -1,4 +1,5 @@
 <!-- 1 sentence summary -->
+Hydrodynamic model with tides from the North West Shelf providing temperature, salinity, currents, sea level and mixed layer depth.
 
 - **Location on lorenz**: /storage/shared/oceanparcels/input_data/CMEMS/NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013 <!-- output from `pwd` -->
 - **Simulation**: -
@@ -17,7 +18,7 @@
     - [User Manual](https://documentation.marine.copernicus.eu/PUM/CMEMS-NWS-PUM-004-013.pdf)
 
 <!-- You can add free form notes here if you need. e.g., instructions on how to download (a script etc). -->
-CMS dataset also contains detided ocean currents, and instantaneous surface currents with 15min temporal resolution
-Coupled to [NWS analysis & forecast wave model](https://data.marine.copernicus.eu/product/NWSHELF_ANALYSISFORECAST_WAV_004_014/description)
+CMS dataset also contains detided ocean currents (with Doodson filter), and instantaneous surface currents with 15min temporal resolution.
+Coupled to [NWS analysis & forecast wave model](https://data.marine.copernicus.eu/product/NWSHELF_ANALYSISFORECAST_WAV_004_014/description).
 Atmospheric forcing from [ERA5 atmospheric reanalysis](10.24381/cds.143582cf) by [ECMWF](https://cds.climate.copernicus.eu/datasets)
 <!-- See https://github.com/OceanParcels/UtrechtTeam/wiki/Available-data#adding-new-datasets for more info -->
