@@ -11,7 +11,7 @@
 - **Source**: ?
 - **DOI**: ?
 - **Documentation**: ?
-- **Used by (name and/or repo)**: ?
+- **Used by (name and/or repo)**: Reint Fischer, Delphine Lobelle
 - **Has Parcels modulefile (in Lorenz folder)**: Yes/No
 - **Links**: 
     - ?

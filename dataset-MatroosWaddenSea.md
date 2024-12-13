@@ -11,7 +11,7 @@
 - **Source**: ?
 - **DOI**: ?
 - **Documentation**: ?
-- **Used by (name and/or repo)**: ?
+- **Used by (name and/or repo)**: Marc Schneiter, Michael Denes
 - **Has Parcels modulefile (in Lorenz folder)**: Yes/No
 - **Links**: 
     - ?

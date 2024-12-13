@@ -12,7 +12,7 @@ Sterl et al. (2020)
 - **Source**: ?
 - **DOI**: doi.org/10.1029/2019JC015583
 - **Documentation**: ?
-- **Used by (name and/or repo)**: Miriam Sterl
+- **Used by (name and/or repo)**: Miriam Sterl, Meike Bos
 - **Has Parcels modulefile (in Lorenz folder)**: Yes/No
 - **Links**: 
     - ?
