@@ -1,7 +1,7 @@
 <!-- 1 sentence summary -->
 Hydrodynamic model with tides from the North West Shelf providing temperature, salinity, currents, sea level and mixed layer depth.
 
-- **Location on lorenz**: /storage/shared/oceanparcels/input_data/CMEMS/NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013 <!-- output from `pwd` -->
+- **Location on lorenz**: /storage/shared/oceanparcels/input_data/CopernicusMarineService/NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013 <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: North-West European Shelf (46-63°N, 16°W-13°E)
 - **Period**: (get SSH, U, V): 01/01/2019 - 12/11/2023; (U, V, salinity, water potential temperature): 01/09/2023-11/05/2024

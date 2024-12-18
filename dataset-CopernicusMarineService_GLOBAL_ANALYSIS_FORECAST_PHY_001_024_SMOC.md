@@ -1,6 +1,6 @@
 <!-- 1 sentence summary -->
 
-- **Location on lorenz**: /storage/shared/oceanparcels/input_data/CMEMS/GLOBAL_ANALYSIS_FORECAST_PHY_001_024_SMOC <!-- output from `pwd` -->
+- **Location on lorenz**: /storage/shared/oceanparcels/input_data/CopernicusMarineService/GLOBAL_ANALYSIS_FORECAST_PHY_001_024_SMOC <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: ?
 - **Period**: ???? - ????

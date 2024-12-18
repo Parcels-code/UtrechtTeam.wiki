@@ -24,9 +24,9 @@ If you're on LORENZ, you can look at the readme in a folder to find the link to 
 
 ## UNCATEGORIZED (please fill metadata and categorize)
 
-- [CMEMS/GLOBAL_ANALYSIS_FORECAST_PHY_001_024_SMOC](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CMEMS_GLOBAL_ANALYSIS_FORECAST_PHY_001_024_SMOC)
-- [CMEMS/NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CMEMS_NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013)
-- [CMEMS/NORTHWESTSHELF_ANALYSIS_FORECAST_WAV_004_014](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CMEMS_NORTHWESTSHELF_ANALYSIS_FORECAST_WAV_004_014)
+- [CopernicusMarineService/GLOBAL_ANALYSIS_FORECAST_PHY_001_024_SMOC](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CopernicusMarineService_GLOBAL_ANALYSIS_FORECAST_PHY_001_024_SMOC)
+- [CopernicusMarineService/NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CopernicusMarineService_NORTHWESTSHELF_ANALYSIS_FORECAST_PHY_004_013)
+- [CopernicusMarineService/NORTHWESTSHELF_ANALYSIS_FORECAST_WAV_004_014](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CopernicusMarineService_NORTHWESTSHELF_ANALYSIS_FORECAST_WAV_004_014)
 - [CESM/Hist_LR](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CESM_Hist_LR)
 - [CESM/PI-control_LR](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CESM_PI-control_LR)
 - [CESM/iHESP_HR_CESM](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-CESM_iHESP_HR_CESM)

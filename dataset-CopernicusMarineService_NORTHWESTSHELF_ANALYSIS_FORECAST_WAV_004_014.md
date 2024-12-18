@@ -1,7 +1,7 @@
 <!-- 1 sentence summary -->
 Wave model from the North West Shelf, derived from the 2D wave spectrum (frequency, direction), providing wave height, period, and directional characteristics for overall sea-state, wind-sea, and swell components.
 
-- **Location on lorenz**: /storage/shared/oceanparcels/input_data/CMEMS/NORTHWESTSHELF_ANALYSIS_FORECAST_WAV_004_014 <!-- output from `pwd` -->
+- **Location on lorenz**: /storage/shared/oceanparcels/input_data/CopernicusMarineService/NORTHWESTSHELF_ANALYSIS_FORECAST_WAV_004_014 <!-- output from `pwd` -->
 - **Simulation**: -
 - **Region**: North-West European Shelf (46-63°N, 16°W-13°E)
 - **Period**: 01/01/2019 - 22/04/2023; 01/09/2023-30/04/2024
