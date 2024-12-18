@@ -40,7 +40,6 @@ If you're on LORENZ, you can look at the readme in a folder to find the link to 
 - [MITgcm_Channel](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MITgcm_Channel)
 - [MOi](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MOi)
 - [MatroosWaddenSea](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MatroosWaddenSea)
-- [Miron_etal_2020](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-Miron_etal_2020)
 - [NEMO-MEDUSA](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO-MEDUSA)
 - [NEMO16_CMCC](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO16_CMCC)
 - [NEMO4p2_CMCC](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO4p2_CMCC)
