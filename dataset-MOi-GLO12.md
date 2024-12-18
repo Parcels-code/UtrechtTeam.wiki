@@ -13,7 +13,13 @@
 - **DOI**: N/A
 - **Documentation**: https://www.mercator-ocean.eu/en/solutions-expertise/accessing-digital-data/product-details/?offer=4217979b-2662-329a-907c-602fdc69c3a3&system=d35404e4-40d3-59d6-3608-581c9495d86a
 - **Used by (name and/or repo)**: Michael Denes, Claudio Pierard, Daan Reijnders
-- **Has Parcels modulefile (in Lorenz folder)**: Yes/No
+- **Has Parcels modulefile (in Lorenz folder)**: Yes
+
+Load this data using (in 2D):
+```python
+import parcels
+fieldset = parcels.FieldSet.from_modulefile('/storage/shared/oceanparcels/input_data/MOi/psy4v3r1/create_fieldset2D.py')
+```
 
 
 <!-- You can add free form notes here if you need. e.g., instructions on how to download (a script etc). -->
