@@ -1,5 +1,7 @@
-Output from a regional high-resolution coupled ocean-wave model configuration and a complementary stand-alone ocean model configuration for the Mediterranean Sea based on the Mediterranean Sea Physical Analysis and Forecast system developed in the framework of Copernicus Marine Service (MedFS), which was re-run for the IMMERSE H2020 project (https://immerse-ocean.eu/) with updated model code including advanced representations of wave-current interactions but without data assimilation and without tides in hindcast mode. 
 IMPORTANT: not all data is published and can be used without permission from the creators, please contact Siren Rühs (siren.ruehs@gmail.com) before using the data.
+
+Output from a regional high-resolution coupled ocean-wave model configuration and a complementary stand-alone ocean model configuration for the Mediterranean Sea based on the Mediterranean Sea Physical Analysis and Forecast system developed in the framework of Copernicus Marine Service (MedFS), which was re-run for the IMMERSE H2020 project (https://immerse-ocean.eu/) with updated model code including advanced representations of wave-current interactions but without data assimilation and without tides in hindcast mode. 
+
 
 - **Location on lorenz**: /storage/shared/oceanparcels/input_data/NEMO4p2_CMCC
 - **Simulation**: NEMOv4.2 ocean and WWW3v6.07 wave model; configuration based on operational Copernicus Marine Service
