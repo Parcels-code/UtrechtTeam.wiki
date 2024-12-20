@@ -1,7 +1,7 @@
 <!-- 1 sentence summary -->
 
-- **Location on lorenz**: /storage/shared/oceanparcels/input_data/MOi/GLO12 <!-- output from `pwd` -->
-- **location of _coordinates_ on lorenz**: /storage/shared/oceanparcels/input_data/MOi/domain_ORCA0083-N006
+- **Location on lorenz**: `/storage/shared/oceanparcels/input_data/MOi/GLO12` <!-- output from `pwd` -->
+- **location of _coordinates_ on lorenz**: `/storage/shared/oceanparcels/input_data/MOi/domain_ORCA0083-N006`
 - **Simulation**: [NEMO Global 1/12° Analysis & Forecast psy4v3r1-daily (GLO12)](https://www.mercator-ocean.fr/en/solutions-expertise/accessing-digital-data/product-details/?offer=4217979b-2662-329a-907c-602fdc69c3a3&system=d35404e4-40d3-59d6-3608-581c9495d86a)
 - **Region**: Global
 - **Period**: 2007/01/01 - 2023/03/15 (can be updated if required)
