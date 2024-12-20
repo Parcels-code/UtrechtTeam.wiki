@@ -4,7 +4,7 @@ If you use a dataset, please add yourself to the "users" section in the page for
 
 To add new datasets, see the section on [adding new datasets](#adding-new-datasets).
 
-If you're on LORENZ, you can look at the readme in a folder to find the link to the metadata page for that dataset. You can also do `cd /storage/shared/oceanparcels/input_data/` and `find . -maxdepth 4 -name README.txt | xargs -I{} sh -c 'echo "{}: $(cat {})"'` to get a list of all datasets with their metadata links.
+If you're on LORENZ, you can look at the readme in a folder to find the link to the metadata page for that dataset. You can also do `cd /storage/shared/oceanparcels/input_data/` and `find -L . -maxdepth 3 -name README.txt | xargs -I{} sh -c 'echo "{}: $(cat {})"'` to get a list of all datasets with their metadata links.
 
 ## Velocity data
   - **MOi** (native grid Copernicus Marine Service)
