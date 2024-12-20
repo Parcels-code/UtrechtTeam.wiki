@@ -38,7 +38,7 @@ If you're on LORENZ, you can look at the readme in a folder to find the link to 
 - [InternalTidalMixing](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-InternalTidalMixing)
 - [LLC4320_Galapagos](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-LLC4320_Galapagos)
 - [MITgcm_Channel](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MITgcm_Channel)
-- [MOi](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MOi)
+- [MOi](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MOi-GLO12)
 - [MatroosWaddenSea](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MatroosWaddenSea)
 - [NEMO-MEDUSA](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO-MEDUSA)
 - [NEMO16_CMCC](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO16_CMCC)
