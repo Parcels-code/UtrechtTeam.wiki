@@ -7,6 +7,8 @@ To add new datasets, see the section on [adding new datasets](#adding-new-datase
 If you're on LORENZ, you can look at the readme in a folder to find the link to the metadata page for that dataset. You can also do `cd /storage/shared/oceanparcels/input_data/` and `find . -maxdepth 4 -name README.txt | xargs -I{} sh -c 'echo "{}: $(cat {})"'` to get a list of all datasets with their metadata links.
 
 ## Velocity data
+  - **MOi** (native grid Copernicus Marine Service)
+    - [GLO12](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MOi-GLO12)
   - **GlobCurrent**
     - [GlobCurrent v2p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v2p0)
     - [GlobCurrent v3p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v3p0)
@@ -38,7 +40,6 @@ If you're on LORENZ, you can look at the readme in a folder to find the link to 
 - [InternalTidalMixing](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-InternalTidalMixing)
 - [LLC4320_Galapagos](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-LLC4320_Galapagos)
 - [MITgcm_Channel](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MITgcm_Channel)
-- [MOi](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MOi-GLO12)
 - [MatroosWaddenSea](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MatroosWaddenSea)
 - [NEMO-MEDUSA](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO-MEDUSA)
 - [NEMO16_CMCC](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-NEMO16_CMCC)
