@@ -21,6 +21,12 @@ import parcels
 fieldset = parcels.FieldSet.from_modulefile('/storage/shared/oceanparcels/input_data/MOi/psy4v3r1/create_fieldset2D.py')
 ```
 
+Load this data using (in 3D):
+```python
+import parcels
+fieldset = parcels.FieldSet.from_modulefile('/storage/shared/oceanparcels/input_data/MOi/psy4v3r1/create_fieldset3D.py')
+```
+
 
 <!-- You can add free form notes here if you need. e.g., instructions on how to download (a script etc). -->
 - This is the 'native-grid' (i.e. non-interpolated) version of https://doi.org/10.48670/moi-00021
