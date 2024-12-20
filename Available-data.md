@@ -8,7 +8,7 @@ If you're on LORENZ, you can look at the readme in a folder to find the link to 
 
 ## Velocity data
   - **MOi** (native grid Copernicus Marine Service)
-    - [GLO12](https://github.com/OceanParcels/UtrechtTeam/wiki/dataset-MOi-GLO12)
+    - [GLO12](https://github.com/OceanParcels/UtrechtTeam/wiki/MOi-GLO12)
   - **GlobCurrent**
     - [GlobCurrent v2p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v2p0)
     - [GlobCurrent v3p0](https://github.com/OceanParcels/UtrechtTeam/wiki/GlobCurrent-v3p0)
