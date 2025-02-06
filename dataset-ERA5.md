@@ -10,7 +10,7 @@
 - **Grid**: ?
 - **Source**: ?
 - **DOI**: ?
-- **Documentation**: ?
+- **Documentation**: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview
 - **Used by (name and/or repo)**: Michael Denes, Jimena Medina Rubio
 - **Has Parcels modulefile (in Lorenz folder)**: Yes/No
 - **Links**: 
