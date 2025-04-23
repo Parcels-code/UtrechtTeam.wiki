@@ -210,7 +210,7 @@ Host lorenz-short
 	User 1234567
 ```
 Make sure to choose the right user name (replace 1234567).
-*NOTE: If you are on a Windows machine, remove the backslash before $SLURM_NODELIST in the above config lines.
+*NOTE: If you are on a Windows machine, remove the backslash before $SLURM_NODELIST in the above config lines. Alternatively, you can use `ssh` via Git Bash which will work as expected.
 
 Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz. Note that in the above example, a memory restriction of 64GB is set, and you'll run on one CPU (you can change this if you need multiple CPUs).
 
