@@ -189,7 +189,7 @@ To use VS Code on Lorenz:
  1. Install VS Code on your own computer.
  2. Set-up SSH authentication properly. See instructions for at the top of this page, under '[Connecting](#connecting)' (`Workflow improvement 1: store SSH hostnames` and `Workflow improvement 2: automated SSH authentication`).
  3. In VS Code, install the [Remote - SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh). 
- 4. On the bottom-left, there is now a green `remote connection` button. If you click on it, a menu pops up, where you can click `Connect to Host`. This will be used to connect to the compute nodes later.
+ 4. On the bottom-left, there is now `remote connection` button that has a symbol like `><`. If you click on it, a menu pops up, where you can click `Connect to Host`. This will be used to connect to the compute nodes later.
  5. For Python development, install the `Python`, `Pylance`, and `Jupyter` extensions. Optionally install the `GitHub Copilot` AI extension.
  6. It is important to always use VS Code on a compute node, so that adequate resources are reserved for you, and you don't slow down the main login node. You need to add the interactive nodes as an available host to your SSH Config. 
     In VS Code, open the command palette (`CMD/CTRL + SHIFT + P`) and type `ssh config`. 
