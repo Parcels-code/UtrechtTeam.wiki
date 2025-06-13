@@ -99,18 +99,11 @@ This setup will give you access to the latest `master` branch of parcels, and yo
 The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik know. See [here](https://github.com/OceanParcels/UtrechtTeam/wiki/MOi-hydrodynamics-(psy4v3r1-daily)) for information how to use the MOi data, including some example code for creating a `FieldSet`.
 
 ## Automatic GitHub authentication
-GitHub facilitates basic interaction with repositories (pull/push) over two different protocols: SSH and HTTPS. The following instructions set you up for automatic authentication for HTTPS repo's, for SSH (using ssh keys) see [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent). 
+You can authenticate with GitHub via HTTPS or via SSH. SSH is the more common authentication method and it easier to set up.
 
-1. generate a Personal Access Token (PAS) on [this page](https://github.com/settings/tokens). Name it "lorenz". Regarding options, select  "repo", “read:org” and “workflow". Copy the resulting token to your clipboard. 
-2. on Lorenz, load parcels-dev if you haven't already (`module load parcels-dev`). You'll need this for the `gh` command in step 3.
-3. login using your new PAS using `gh auth login`. Choose the options Github.com, HTTPS, Github Credentials, Authentication Token. In the last step, paste the token from step 1. 
-4. From now on, authentication should be automatic (read: no passwords required) when interacting with Github HTTPS repositories, for instance the Parcels clone that you made in the preceding section. 
-5. In case it still doesn't work, you may need to add the following lines to the file `~/.gitconfig`:
-
-```
-[credential "https://github.com"]
-        helper = !gh auth git-credential
-```
+- Log into Lorenz
+- Follow the instructions [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) to create your SSH keys and add them to GitHub. **Make sure to follow the Linux instructions - as that is the platform for Lorenz.** When adding the public key to GitHub you can call it "Lorenz".
+- Now you can clone your Git repositories and push them. When cloning make sure you use the SSH url and not the HTTPS one (GitHub repo home page -> `<> Code` -> SSH -> Copy this link)
 
 
 ## Running interactive jobs
