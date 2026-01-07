@@ -18,13 +18,13 @@
 Load this data using (in 2D):
 ```python
 import parcels
-fieldset = parcels.FieldSet.from_modulefile('/storage/shared/oceanparcels/input_data/MOi/psy4v3r1/create_fieldset2D.py')
+fieldset = parcels.FieldSet.from_modulefile('/storage/shared/oceanparcels/input_data/MOi/GLO12/create_fieldset2D.py')
 ```
 
 Load this data using (in 3D):
 ```python
 import parcels
-fieldset = parcels.FieldSet.from_modulefile('/storage/shared/oceanparcels/input_data/MOi/psy4v3r1/create_fieldset3D.py')
+fieldset = parcels.FieldSet.from_modulefile('/storage/shared/oceanparcels/input_data/MOi/GLO12/create_fieldset3D.py')
 ```
 
 
