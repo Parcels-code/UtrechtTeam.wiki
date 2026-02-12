@@ -88,7 +88,7 @@ Host lorenz
    user yoursolisid
 ```
 
-Now we can just do `ssh lorenz` which will connect to the Lorenz server without the need for a password.
+Now we can just do `ssh lorenz` which will connect to the Lorenz server without the need for a password or typing out the full path to the server.
 
 
 *NOTE: If you use an application like `ncview`, you should add the following two lines to each of the Hosts listed above:
