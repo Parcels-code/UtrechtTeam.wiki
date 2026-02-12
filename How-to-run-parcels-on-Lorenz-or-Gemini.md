@@ -1,56 +1,101 @@
 # Lorenz
 [Lorenz](https://github.com/IMAU-oceans/Lorenz) is the IMAU oceanography group's server and the preferred machine for running Parcels simulations. 
 
-## Connecting
-When working at the university, go directly to step 2.
+## Create a set of SSH keys
+To connect to UU's systems, you should first create an SSH key for your local machine.
 
-1. In a terminal, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password. 
-2. On gemini, type `ssh yoursolisid@lorenz.science.uu.nl` and enter your solis-password.
+An SSH key is a way of authenticating that's used instead of passwords.
+When generating a set of SSH keys, two keys are generated and placed in your `~/.ssh` folder:
+
+- A private key
+- A public key (this is named the same as the private key, but ends in `.pub`)
+
+The private key stays on your machine, and the public key is provided to servers you want to authenticate with (either by copying to the server or by adding it via a web interface).
+**Your private key should be kept secret and should stay on your machine!**
+
+It's ok to use the same set of keys to authenticate with different servers - just copy the same public key.
+
+
+
+- Generating an SSH key (on Mac/Linux)
+  - Open a terminal
+  - Run `ssh-keygen -C "UU keys"` (this `-C` flag just provides a comment)
+  - It will ask which file to save the key as (you can choose the default option)
+  - Enter a passphrase for your key
+
+This will generate your keys and save them. From here on let's refer to your generated keys as `my_key` (private key) and `my_key.pub`.
+
+For more in depth instructions (e.g., for other OSs, see [GitHub's documentation on generating keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)).
+
+From there, you can add your public key to:
+- GitHub (allowing you to push from your laptop to GitHub)
+  - https://github.com/settings/keys then click "New SSH key"
+  - copy and paste the contents of `my_key.pub`
+- UU Solis
+  - Open a web browser and go to https://mysolisid.uu.nl/ and login
+  - Navigate to the "Two-factor authentication" tab
+  - Click the "Settings" button and verify again with 2FA if required.
+  - Paste your SSH public key into the "SSH Public Keys" field.
+  - Click "Update"
+
+The above instructions consolidates and simplifies the instructions from GitHub and UU. If you want to see the original documentation pages, here is some additional reading:
+- [Betaport Wiki page](https://ict.science.uu.nl/index.php?title=SSH_via_Betaport)
+- [GitHub docs on adding SSH keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
+
+## Connecting
+
+Connecting to Lorenz must be done via the `betaport.science.uu.nl` jumphost. When SSHing, your computer will first connect to this server then through that connect to Lorenz. You can think of this jumphost as a public facing secure gateway that you should first pass through, before you can connect with Lorenz which exists on the internal UU network.
+
+Authentication with `betaport.science.uu.nl` is done via the SSH key that we uploaded to the UU portal in the previous section.
+
+Here, after replacing `yoursolisid` with your solis ID, we can now do.
+
+1. In a terminal, type `ssh -J yoursolisid@betaport.science.uu.nl yoursolisid@lorenz.science.uu.nl`
+2. enter your solis-password to authenticate with Lorenz
 3. To disconnect, type `exit` once (at the office) or twice (at home). 
 
-Unfortunately, this login procedure is rather cumbersome, especially from home. Luckily it's possible to store most details, saving keystrokes and human memory use. Read more on these workflow improvements below.
+Rather than having to specify `-J ...` every time, we can update our SSH config so that everytime we try connecting to `*.science.uu.nl` servers it uses `betaport.science.uu.nl` as a jumphost.
 
-### Automated SSH login steps
+Update `~/.ssh/config` with the following:
 
-You can automate the login procedure with the following two steps
+```
+Host *.science.uu.nl !betaport.science.uu.nl
+   ProxyJump yoursolisid@betaport.science.uu.nl
+   ServerAliveInterval 40
+   ForwardAgent yes
+```
 
-#### Workflow improvement 1: store SSH hostnames
+Now we can just do `ssh yoursolisid@lorenz.science.uu.nl` and type our password.
 
-1. On your local machine, edit the file `~/.ssh/config`, create if it doesn't exist.
-2. Add the following lines:
+---
+
+Let's make this process simpler.
+
+Copy your SSH public key to the Lorenz server
+
+`ssh-copy-id -i path_to_your_public_key.pub lorenz.science.uu.nl`
+
+Add the following to your SSH config (`~/.ssh/config`)
+
 ```
 Host gemini
    hostname gemini.science.uu.nl
-   user <yoursolisid>
+   user yoursolisid
 
 Host lorenz
    hostname lorenz.science.uu.nl
-   user <yoursolisid>
-   ProxyJump gemini
+   user yoursolisid
 ```
-3. Save file and exit. 
 
-From now on, you can connect with just `ssh lorenz`. The connection will be routed through gemini automatically, thanks to [ProxyJump](https://man.openbsd.org/ssh_config#ProxyJump). *NOTE: If you use an application like `ncview`, you should add the following two lines to each of the Hosts listed above:
+Now we can just do `ssh lorenz` which will connect to the Lorenz server without the need for a password.
+
+
+*NOTE: If you use an application like `ncview`, you should add the following two lines to each of the Hosts listed above:
 ```
 ForwardX11 yes
 ForwardX11Trusted yes
 ```
-
-#### Workflow improvement 2: automated SSH authentication
-
-If you don't want to enter your password every time, add your public ssh key to `~/.ssh/authorized_keys`  on lorenz, or follow these instructions (Linux/OSX): 
-
-1. On your local machine, type `ssh-keygen` (default filename `id_rsa` is OK, passphrase is optional).
-2. Type `ssh-copy-id gemini`, enter your solis-password when asked.
-3. Type `ssh-copy-id lorenz`, enter your solis-password when asked.
-
-Windows users may want to use [PuttyGen](https://www.puttygen.com/). Alternatively, if you use Windows 10, you can follow these instructions:
-
-1. On your local machine, open PowerShell (in Administrator mode) and type `ssh-keygen` (default filename `id_rsa` is OK, passphrase is optional).
-2. Type `cat ~/.ssh/id_rsa.pub` and copy the output.
-3. Type `ssh gemini`, and once connected type `nano ~/.ssh/authorized_keys` (or create the file if necessary).
-4. Paste the output from step (2).
-5. Repeat steps (3) and (4), replacing `gemini` with `lorenz`.
 
 ## Setting up parcels
 
@@ -98,12 +143,11 @@ This setup will give you access to the latest `master` branch of parcels, and yo
 ## Hydrodynamic data
 The hydrodynamic data on lorenz is stored at `/storage/shared/oceanparcels`. If you need access to more datasets there, let Erik know. See [here](https://github.com/OceanParcels/UtrechtTeam/wiki/MOi-hydrodynamics-(psy4v3r1-daily)) for information how to use the MOi data, including some example code for creating a `FieldSet`.
 
-## Automatic GitHub authentication
-You can authenticate with GitHub via HTTPS or via SSH. SSH is the more common authentication method and it easier to set up.
+### Automatic GitHub authentication
 
-- Log into Lorenz
-- Follow the instructions [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) to create your SSH keys and add them to GitHub. **Make sure to follow the Linux instructions - as that is the platform for Lorenz.** When adding the public key to GitHub you can call it "Lorenz".
-- Now you can clone your Git repositories and push them. When cloning make sure you use the SSH url and not the HTTPS one (GitHub repo home page -> `<> Code` -> SSH -> Copy this link)
+To push and pull between Lorenz and GitHub, you can follow the steps in the [Create a set of SSH keys](#create-a-set-of-ssh-keys) section but this time on the Lorenz server. When adding the key in GitHub you can call it "Lorenz server".
+
+When cloning make sure you use the SSH url and not the HTTPS one (GitHub repo home page -> `<> Code` -> SSH -> Copy this link)
 
 
 ## Running interactive jobs
@@ -194,15 +238,15 @@ Host lorenz-compute
 	StrictHostKeyChecking no
 	UserKnownHostsFile=/dev/null
 	ProxyCommand ssh lorenz "/opt/slurm/bin/salloc --nodes=1 --mem=64G --cpus-per-task=1 --partition=normal --time=8:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
-	User 1234567
+	User yoursolisid
 Host lorenz-short
 	ForwardAgent yes
 	StrictHostKeyChecking no
 	UserKnownHostsFile=/dev/null
 	ProxyCommand ssh lorenz "/opt/slurm/bin/salloc --nodes=1 --mem=64G --cpus-per-task=1 --partition=short --time=3:00:00 /bin/bash -c 'nc \$SLURM_NODELIST 22'"
-	User 1234567
+	User yoursolisid
 ```
-Make sure to choose the right user name (replace 1234567).
+Make sure to choose the right user name (replace `yoursolisid`).
 *NOTE: If you are on a Windows machine, remove the backslash before $SLURM_NODELIST in the above config lines. Alternatively, you can use `ssh` via Git Bash which will work as expected.
 
 Now you can choose the compute nodes on the normal and short partition as available hosts in Lorenz. Note that in the above example, a memory restriction of 64GB is set, and you'll run on one CPU (you can change this if you need multiple CPUs).
