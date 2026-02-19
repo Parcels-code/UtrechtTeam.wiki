@@ -63,7 +63,7 @@ Rather than having to specify `-J ...` every time, we can update our SSH config 
 Update (or, if it doesn't exist, create) `~/.ssh/config` with the following:
 
 ```
-Host *.science.uu.nl !betaport.science.uu.nl
+Host lorenz gemini *.science.uu.nl !betaport.science.uu.nl
    ProxyJump yoursolisid@betaport.science.uu.nl
    ServerAliveInterval 40
    ForwardAgent yes
