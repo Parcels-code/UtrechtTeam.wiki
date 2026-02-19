@@ -22,6 +22,9 @@ It's ok to use the same set of keys to authenticate with different servers - jus
   - Run `ssh-keygen -C "UU keys"` (this `-C` flag just provides a comment)
   - It will ask which file to save the key as (you can choose the default option)
   - Enter a passphrase for your key
+- Add your key to the SSH agent
+  - Start the agent `eval "$(ssh-agent -s)"`
+  - Add the key `ssh-add -i path_to_your_public_key.pub` (replacing the path name with the path to your key)
 
 This will generate your keys and save them. From here on let's refer to your generated keys as `my_key` (private key) and `my_key.pub`.
 
@@ -57,7 +60,7 @@ Here, after replacing `yoursolisid` with your solis ID, we can now do.
 
 Rather than having to specify `-J ...` every time, we can update our SSH config so that everytime we try connecting to `*.science.uu.nl` servers it uses `betaport.science.uu.nl` as a jumphost.
 
-Update `~/.ssh/config` with the following:
+Update (or, if it doesn't exist, create) `~/.ssh/config` with the following:
 
 ```
 Host *.science.uu.nl !betaport.science.uu.nl
