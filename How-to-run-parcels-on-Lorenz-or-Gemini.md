@@ -17,9 +17,9 @@ It's ok to use the same set of keys to authenticate with different servers - jus
 
 
 
-- Generating an SSH key (on Mac/Linux)
+- Generating an SSH key **(on Mac/Linux)**
   - Open a terminal
-  - Run `ssh-keygen -C "UU keys"` (this `-C` flag just provides a comment)
+  - Run `ssh-keygen -C "UU-keys"` (this `-C` flag just provides a comment, this comment shouldn't have spaces)
   - It will ask which file to save the key as (you can choose the default option)
   - Enter a passphrase for your key
 - Add your key to the SSH agent
@@ -28,7 +28,7 @@ It's ok to use the same set of keys to authenticate with different servers - jus
 
 This will generate your keys and save them. From here on let's refer to your generated keys as `my_key` (private key) and `my_key.pub`.
 
-For more in depth instructions (e.g., for other OSs, see [GitHub's documentation on generating keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)).
+For more in depth instructions (e.g., **for other OSs**, see [GitHub's documentation on generating keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)).
 
 From there, you can add your public key to:
 - GitHub (allowing you to push from your laptop to GitHub)
