@@ -1,5 +1,5 @@
 > Spider is a dynamic, flexible and customisable platform hosted locally at SURF. It is optimised for collaboration and supported by an ecosystem of tools that allow data-intensive projects to be launched quickly and easily.
-> - [SURF: High-performance data processing](https://www.surf.nl/en/services/compute/high-performance-data-processing)
+> \- [SURF: High-performance data processing](https://www.surf.nl/en/services/compute/high-performance-data-processing)
 
 The Parcels team also uses Spider, an HPC system from SURF. Access to the system is similar in some ways to accessing and working with Lorenz (in terms of creating and uploading an SSH key, and using SLURM commands). 
 
