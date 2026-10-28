@@ -1,5 +1,3 @@
-# Parcels on Spider
-
 > Spider is a dynamic, flexible and customisable platform hosted locally at SURF. It is optimised for collaboration and supported by an ecosystem of tools that allow data-intensive projects to be launched quickly and easily.
 > - [SURF: High-performance data processing](https://www.surf.nl/en/services/compute/high-performance-data-processing)
 
