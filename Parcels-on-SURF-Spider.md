@@ -53,7 +53,7 @@ From: ghcr.io/prefix-dev/pixi:latest
   exec /bin/bash -c '. /app/activate.sh && exec "$@"' bash "$@"
 ```
 
-Then build the container with `apptainer build --fakeroot parcels.sif parcels.def​`.
+Then build the container with `apptainer build --fakeroot parcels.sif parcels.def`.
 
 > [!NOTE]
 > Building a container might take a few minutes.
