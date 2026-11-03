@@ -50,8 +50,7 @@ From: ghcr.io/prefix-dev/pixi:latest
   pixi shell-hook -s bash > /app/activate.sh
 
 %runscript
-  . /app/activate.sh
-  exec "$@"
+  exec /bin/bash -c '. /app/activate.sh && exec "$@"' bash "$@"
 ```
 
 Then build the container with `apptainer build --fakeroot parcels.sif parcels.def​`.
