@@ -83,7 +83,7 @@ Add the following to your SSH config (`~/.ssh/config`)
 
 ```
 Host gemini
-   hostname gemini.science.uu.nl
+   hostname gemini2.science.uu.nl
    user yoursolisid
 
 Host lorenz
@@ -286,7 +286,7 @@ Running a interactive Jupyter notebook is a great way to work and can be easily 
 [Gemini](https://ict.science.uu.nl/index.php/Gemini_FAQ) is the name of the UU ssh-server that can be used by students and staff to run simulations.
 
 ## How to connect to gemini?
-* In your terminal/command prompt, type `ssh yoursolisid@gemini.science.uu.nl` and enter your solis-password
+* In your terminal/command prompt, type `ssh yoursolisid@gemini2.science.uu.nl` and enter your solis-password
 * If you don't want to do this again every time, create a config-file in ~/.ssh/
 * To disconnect, type `exit`
 
@@ -302,39 +302,7 @@ You can create a conda environment, and set up parcels within it by completing t
 parcels is now set up. To run it, always activate the parcels environment first with `conda activate parcels`
 
 ## Running jobs on gemini
-You can run your codes with python just as usual: python your_file.py. However, this will run the file on the front node, which is not good practice. You can use it for a very short test, but not for a large run. For larger runs, submit a job with qsub (http://gridscheduler.sourceforge.net/htmlman/htmlman1/qsub.html), see this
-[example](files/examplejob.sh "examplejob.sh"). To submit a job, use `qsub -V examplejob.sh` (the `-V` is necessary!).
-
-Sometimes, you may need to adapt the parameters of *qsub* to run larger experiments. A more advanced script can look like this:
-```
-#!/bin/bash
-# SGE Options
-#$ -S /bin/bash
-# Shell environment forwarding
-#$ -V
-# Job Name
-#$ -N <YOUR_EXPERIMENT_NAME_HERE>
-# Notifications
-#$ -M <YOUR_UU_MAIL_ADDRESS_HERE>
-# When notified (b : begin, e : end, s : error)
-#$ -m es
-# Set memory limit (important when you a lot of field- or particle data(
-#  Guideline: try with 20G - if you get a mail with subject "Job <some_number_here> (<EXPERIMENT_NAME>) Aborted",
-#  then check the output line "Max vmem". If that is bigger that what you typed in here, your experiment ran
-#  out of memory. In that case, raise this number a bit.
-#  (1) 'h_vmem' cannot be >256G (hard limit); (2) Do not start with with 200G or more - remember that you
-#  share this computer with your next-door-neighbour and colleague.
-#$ -l h_vmem=20G
-# Set runtime limit
-#$ -l h_rt=24:00:00
-# run the job on the queue for long-running processes: $ -q long.q
-
-echo 'Running Stommel example ...'
-cd ${HOME}/parcels/parcels/examples
-python3 example_stommel.py
-echo 'Finished computation.'
-```
-You can put this directly into a shell script, e.g. `experiment.sh`, replace `python example_stommel.py` with your own experiment and the placeholders with your own information, and then run it via `qsub -V experiment.sh`.
+You can run your codes with python just as usual: python your_file.py. However, this will run the file on the front node, which is not good practice. You can use it for a very short test, but not for a large run. For larger runs, submit a job using SLURM
 
 Warning for windows users: If you create a shell script on your own windows device, the job subscription might return an error starting with "failed searching requested shell because:". If so, make sure the line endings in your shell script do not include the "^M" character. To check this you can use vim as described [here](https://stackoverflow.com/questions/3860519/see-line-breaks-and-carriage-returns-in-editor/3860538) and solve the problem with the answers [here](https://stackoverflow.com/questions/82726/convert-dos-line-endings-to-linux-line-endings-in-vim)
 
@@ -370,7 +338,7 @@ There are two options to work with parcels on gemini: with your local parcels ve
 Using Jupyter with Gemini can easily be done with VScode, [as detailed above](#jupyter-lab-on-a-compute-node) however this time you connect to Gemini instead of a Lorenz compute node.
 
 ## Access to gemini on windows
-[Bitvise Client](https://www.bitvise.com/ssh-client-download) is a program that helps to access gemini very easily on windows. It has a file browser and a terminal. Use host: `gemini.science.uu.nl` and port: `22` and log in with your solis-id password.
+[Bitvise Client](https://www.bitvise.com/ssh-client-download) is a program that helps to access gemini very easily on windows. It has a file browser and a terminal. Use host: `gemini2.science.uu.nl` and port: `22` and log in with your solis-id password.
 
 ## In case of problems
 If you have problems, ask the other people in the group. If they don't know, ask Carel van der Werf.
