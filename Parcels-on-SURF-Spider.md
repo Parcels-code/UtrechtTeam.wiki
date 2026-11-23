@@ -60,4 +60,7 @@ Then build the container with `apptainer build --fakeroot parcels.sif parcels.de
 
 Then you can run the container with `apptainer run parcels.sif python your_script.py​`.
 
+> [!NOTE]
+> If you want to also access the `/project/parcels` directory, add the following to the run command: `--bind /project/parcels:/project/parcels`
+
 If you're iterating on your scripts, you don't need to update the container (as they're stored outside the container). If you change the dependencies in `pixi.toml`, you will need to rebuild your container.
