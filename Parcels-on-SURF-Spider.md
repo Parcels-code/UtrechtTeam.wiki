@@ -64,3 +64,51 @@ Then you can run the container with `apptainer run parcels.sif python your_scrip
 > If you want to also access the `/project/parcels` directory, add the following to the run command: `--bind /project/parcels:/project/parcels`
 
 If you're iterating on your scripts, you don't need to update the container (as they're stored outside the container). If you change the dependencies in `pixi.toml`, you will need to rebuild your container.
+
+## Running on a GPU on Spider
+
+To run on the NVIDIA GPUs on Spider, install CuPy in the container and request a GPU through SLURM. 
+
+Add CuPy and CUDA to `pixi.toml`, using the conda-forge channel:
+
+```toml
+[workspace]
+name = "parcels-gpu"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.14.*"
+cuda-version = "12.*"
+cupy = ">=14.1"
+
+[pypi-dependencies]
+parcels = ">=4.0.5"
+```
+
+If you already have a `pixi.toml`, add the dependencies to its existing sections instead. Use the conda-forge `cupy` package, rather than the PyPI source package, to avoid compiling CuPy yourself.
+
+Update the lockfile and build the container using the `parceld.def` file above:
+
+```bash
+pixi lock
+apptainer build --fakeroot parcels-gpu.sif parcels.def
+```
+
+Submit a job such as the following with `sbatch gpu-job.sh`. Adjust the partition, GPU type, memory and time to your needs:
+
+```bash
+#!/bin/bash
+#SBATCH --job-name=parcels-gpu
+#SBATCH --partition=gpu_a100_22c
+#SBATCH --gres=gpu:a100:1
+#SBATCH --cpus-per-task=6
+#SBATCH --mem=8G
+#SBATCH --time=01:00:00
+
+set -euo pipefail
+cd "$SLURM_SUBMIT_DIR"
+
+apptainer run --nv --bind /project/parcels:/project/parcels \
+  parcels-gpu.sif python your_script.py
+```
