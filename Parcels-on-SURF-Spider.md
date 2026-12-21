@@ -30,7 +30,13 @@ Host spider-short
 
 Note that `spider.surf.nl` (and hence also the `spider` alias) is a UI node (or a "head" node in Lorenz terms). This node shouldn't be used for computations.
 
-## Setting up an experiment
+## Managing data on Spider
+
+Home directories on Spider have a relatively small quota, so avoid storing much data there. 
+
+Instead, use `/project/parcels/Share/`. Create a subdirectory with your name there for shoring input and output data.
+
+## Running Parcels on Spider
 
 To set up an experiment, first enter a compute node (e.g., by using `ssh spider-short` to enter a short partition as defined above), then create a `pixi.toml` file (e.g., using `pixi init`) and run `pixi lock` to create the lockfile.
 
